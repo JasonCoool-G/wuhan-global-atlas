@@ -1,0 +1,5539 @@
+[
+  {
+    "iso2": "FR",
+    "nameZh": "法国",
+    "nameEn": "France",
+    "continent": "Europe",
+    "capitalZh": "巴黎",
+    "capitalEn": "Paris",
+    "lat": 48.8566,
+    "lng": 2.3522,
+    "intro": "从巴黎塞纳河畔的艺术殿堂到普罗旺斯薰衣草与蔚蓝海岸，浪漫与生活美学无处不在。",
+    "details": "法国拥有卢浮宫、凡尔赛宫、圣米歇尔山等世界级人文地标，同时坐拥阿尔卑斯勃朗峰、卢瓦尔河谷城堡群与南法地中海风情。高铁TGV网络高效串连各城，法餐、甜点与葡萄酒文化深入街巷。旺季住宿与餐饮消费偏高，适合偏爱博物馆、美食、时尚与精致自驾的旅行者，错峰春秋季性价比更佳。",
+    "score": {
+      "overall": 9.4,
+      "scenery": 9.1,
+      "culture": 9.8,
+      "value": 7.1,
+      "food": 9.7,
+      "transitEase": 9.2
+    },
+    "archetype": "风景与人文兼备",
+    "avgDailyBudgetRmb": 780,
+    "visaForChinaPassport": {
+      "type": "贴纸签",
+      "summary": "需提前办理申根短期旅游签证（可覆盖29个申根国），通过TLScontact递交材料并录指纹，常规审理约1-2周。"
+    },
+    "wuhanAccess": {
+      "intro": "经北京、上海、广州或香港一次转机直达巴黎戴高乐机场最为便捷。",
+      "details": "目前武汉往返巴黎主要依靠国航、东航、南航及国泰在京沪穗港中转，或乘法航/阿联酋航空经欧洲与中东枢纽抵达，总耗时约14-18小时；也可先乘武汉直飞伦敦航线再转欧洲之星火车进入巴黎。",
+      "flightHours": "约14-18小时",
+      "roundTripRmbRange": [
+        4600,
+        8200
+      ],
+      "transferHubs": [
+        "北京首都",
+        "上海浦东",
+        "广州白云",
+        "香港"
+      ]
+    },
+    "seasons": {
+      "bestSeason": "5-6月 / 9-10月",
+      "spring": {
+        "intro": "樱花与花园苏醒，巴黎公园和卢瓦尔河谷气候宜人。",
+        "details": "4-5月日均12-20°C，偶有阵雨，游客少于盛夏，非常适合城市漫步与博物馆打卡。"
+      },
+      "summer": {
+        "intro": "日照超长、南法薰衣草盛开，但人潮与物价同步走高。",
+        "details": "6月底至7月中普罗旺斯花期最佳，7-8月蔚蓝海岸热浪明显且巴黎部分小店歇业休假。"
+      },
+      "autumn": {
+        "intro": "酒庄采收与金黄树影交织，是全年最优雅舒适的窗口。",
+        "details": "9-10月气温12-22°C，勃艮第、波尔多秋色迷人，机票与酒店价格较暑期回落。"
+      },
+      "winter": {
+        "intro": "圣诞集市氛围浓郁，阿尔卑斯进入黄金滑雪季。",
+        "details": "11-2月巴黎湿冷多雨（3-9°C），但博物馆免排长队、冬季打折季吸引力强。"
+      }
+    },
+    "simSummary": "Free/Orange/Bouygues实体卡或欧标eSIM约10-20欧/15-30GB，机场及街边Tabac烟草店易于购买。",
+    "foreignerRestrictionsSummary": "中国驾照需配法国宣誓翻译件或合法公证件方可租车自驾；巴黎地铁站与热门景区扒手活跃需防盗；部分城市设Crit'Air环保限行贴标。",
+    "planSlugs": [],
+    "imageQuery": "France Paris Eiffel Tower Provence Mont Saint Michel",
+    "referenceUrl": "https://zh.wikivoyage.org/wiki/France"
+  },
+  {
+    "iso2": "IT",
+    "nameZh": "意大利",
+    "nameEn": "Italy",
+    "continent": "Europe",
+    "capitalZh": "罗马",
+    "capitalEn": "Rome",
+    "lat": 41.9028,
+    "lng": 12.4964,
+    "intro": "步步皆古罗马遗迹与文艺复兴杰作，托斯卡纳丘陵、多洛米蒂峰林与阿马尔菲海岸同样惊艳。",
+    "details": "意大利是全球世界遗产数量最多的国家之一，从罗马斗兽场、佛罗伦萨圣母百花大教堂到威尼斯水城，艺术密度举世无双。北部的阿尔卑斯多洛米蒂与南部的西西里风情截然不同，意面、披萨、浓缩咖啡和冰淇淋既地道又亲民。高速铁路意铁与Italo覆盖主流城市，物价在西欧中相对友好。",
+    "score": {
+      "overall": 9.5,
+      "scenery": 9.3,
+      "culture": 9.9,
+      "value": 7.6,
+      "food": 9.6,
+      "transitEase": 8.7
+    },
+    "archetype": "风景与人文兼备",
+    "avgDailyBudgetRmb": 650,
+    "visaForChinaPassport": {
+      "type": "贴纸签",
+      "summary": "需提前在意大利签证中心办理申根旅游签，旺季预约较紧建议提前2个月准备行程、酒店与申根保险。"
+    },
+    "wuhanAccess": {
+      "intro": "从武汉经京沪穗或中东枢纽一次转机飞抵罗马、米兰最省时。",
+      "details": "常见路线为东航/国航/南航经上海浦东、北京首都、广州白云转机，或卡塔尔/阿联酋航空经多哈、迪拜衔接罗马FCO或米兰MXP，全程约13-17小时。",
+      "flightHours": "约13-17小时",
+      "roundTripRmbRange": [
+        4400,
+        7800
+      ],
+      "transferHubs": [
+        "上海浦东",
+        "北京首都",
+        "迪拜/多哈"
+      ]
+    },
+    "seasons": {
+      "bestSeason": "4-6月 / 9-10月",
+      "spring": {
+        "intro": "托斯卡纳绿野如毯，罗马与佛罗伦萨温和少汗。",
+        "details": "4-5月气温15-24°C，花草繁盛且避开暑期热浪，注意复活节前后游客较多。"
+      },
+      "summer": {
+        "intro": "多洛米蒂徒步与海岛度假黄金期，但罗马南部酷热。",
+        "details": "7-8月南部常超35°C，景区排队极长；建议主攻北部山区或提早清晨游览古迹。"
+      },
+      "autumn": {
+        "intro": "葡萄丰收、气候清朗，是摄影与美食之旅的高峰。",
+        "details": "9-10月海温尚暖、托斯卡纳晨雾与白松露季令人陶醉，整体体验最佳。"
+      },
+      "winter": {
+        "intro": "淡季逛古迹清净实惠，威尼斯2月狂欢节热闹非凡。",
+        "details": "12-2月北部阴冷、山区大雪适合滑雪，中南部6-14°C较舒适，部分海岸小镇歇业。"
+      }
+    },
+    "simSummary": "TIM/Vodafone/Iliad当地卡或欧洲通用eSIM约10-20欧，机场与火车站柜台便利但需护照实名登记。",
+    "foreignerRestrictionsSummary": "租车需中国驾照配意大利语宣誓翻译件或公证认证；古城普遍设ZTL电子限行区，误闯罚单高昂；火车需注意提前打票及站台防盗。",
+    "planSlugs": [],
+    "imageQuery": "Italy Rome Colosseum Florence Tuscany Dolomites",
+    "referenceUrl": "https://zh.wikivoyage.org/wiki/Italy"
+  },
+  {
+    "iso2": "ES",
+    "nameZh": "西班牙",
+    "nameEn": "Spain",
+    "continent": "Europe",
+    "capitalZh": "马德里",
+    "capitalEn": "Madrid",
+    "lat": 40.4168,
+    "lng": -3.7038,
+    "intro": "高迪的魔幻曲线、摩尔宫殿与热烈弗拉门戈，加上全欧难得的明媚阳光与亲民物价。",
+    "details": "西班牙兼具巴塞罗那先锋建筑、马德里普拉多艺术宝库、安达卢西亚阿尔罕布拉宫与加那利火山海岛。Tapas小食、伊比利亚火腿与海鲜饭构成了越夜越热闹的街区饮食生态，高铁AVE连通核心城市。相比法瑞英等国，西班牙吃住性价比出众，是初次欧洲深度游的热门之选。",
+    "score": {
+      "overall": 9.3,
+      "scenery": 9.0,
+      "culture": 9.5,
+      "value": 8.2,
+      "food": 9.4,
+      "transitEase": 8.9
+    },
+    "archetype": "人文与体验兼备",
+    "avgDailyBudgetRmb": 560,
+    "visaForChinaPassport": {
+      "type": "贴纸签",
+      "summary": "需通过BLS国际签证中心申请申根签证，提供在职、银行流水、保险及往返行程单，审理通常约1-3周。"
+    },
+    "wuhanAccess": {
+      "intro": "经北京、上海、杭州或中东航司一次转机直达马德里或巴塞罗那。",
+      "details": "国航/东航/南航及伊比利亚航空等提供京沪中转航线，阿联酋/卡塔尔航空经迪拜或多哈衔接也很稳定，总飞行含转机约14-18小时。",
+      "flightHours": "约14-18小时",
+      "roundTripRmbRange": [
+        4300,
+        7600
+      ],
+      "transferHubs": [
+        "北京首都",
+        "上海浦东",
+        "迪拜/多哈"
+      ]
+    },
+    "seasons": {
+      "bestSeason": "4-6月 / 9-10月",
+      "spring": {
+        "intro": "塞维利亚四月节与科尔多瓦庭院节活力十足。",
+        "details": "春季16-26°C，日照充沛且鲜少酷热，南部安达卢西亚花香满城。"
+      },
+      "summer": {
+        "intro": "地中海海滩与海岛沸腾，但内陆城市极度干热。",
+        "details": "7-8月马德里、塞维利亚常见38-42°C，午后适合避暑，北部圣塞巴斯蒂安较凉爽。"
+      },
+      "autumn": {
+        "intro": "秋高气爽，葡萄酒产区与古城漫游黄金季。",
+        "details": "9-10月海温适宜、人群渐退，圣家堂及各大博物馆游览舒适度高。"
+      },
+      "winter": {
+        "intro": "南欧暖冬优势明显，加那利群岛四季如春。",
+        "details": "12-2月南部白天14-18°C仍可穿风衣逛街，马德里早晚偏冷但晴天比例高。"
+      }
+    },
+    "simSummary": "Vodafone/Orange/Movistar旅游卡或eSIM约10-20欧/20GB以上，便利店与运营商门店均可实名购买。",
+    "foreignerRestrictionsSummary": "自驾需中国驾照配西班牙宣誓翻译件（或领馆认证）；巴塞罗那兰布拉大道与地铁扒手较多；晚餐通常20:30后开始，午后部分商户午休。",
+    "planSlugs": [],
+    "imageQuery": "Spain Barcelona Sagrada Familia Alhambra Seville",
+    "referenceUrl": "https://zh.wikivoyage.org/wiki/Spain"
+  },
+  {
+    "iso2": "PT",
+    "nameZh": "葡萄牙",
+    "nameEn": "Portugal",
+    "continent": "Europe",
+    "capitalZh": "里斯本",
+    "capitalEn": "Lisbon",
+    "lat": 38.7223,
+    "lng": -9.1393,
+    "intro": "叮当作响的复古电车、蓝色花砖老街与大西洋尽头的壮丽悬崖，西欧最松弛的宝藏国度。",
+    "details": "葡萄牙面积精巧却风貌多样，里斯本山城与辛特拉童话宫殿、波尔图杜罗河酒庄、阿尔加维海蚀崖洞和亚速尔火山岛各有魅力。物价在西欧属于第一梯队的友好水平，蛋挞、烤沙丁鱼与海鲜饭便宜美味。城际火车与长途巴士FlixBus/Rede Expressos衔接流畅，非常适宜慢旅行。",
+    "score": {
+      "overall": 9.0,
+      "scenery": 9.0,
+      "culture": 9.1,
+      "value": 8.6,
+      "food": 8.9,
+      "transitEase": 8.4
+    },
+    "archetype": "风景与人文兼备",
+    "avgDailyBudgetRmb": 480,
+    "visaForChinaPassport": {
+      "type": "贴纸签",
+      "summary": "属申根区国家，需提前办理葡萄牙申根签或持其他申根国签发的多国行程有效签证入境。"
+    },
+    "wuhanAccess": {
+      "intro": "通常需经北京、上海、法兰克福或巴黎中转前往里斯本。",
+      "details": "首都航线经北京首都（首都航空部分季节执飞）或经巴黎、马德里、迪拜转机赴里斯本LIS/波尔图OPO，总时长约15-20小时。",
+      "flightHours": "约15-20小时",
+      "roundTripRmbRange": [
+        4600,
+        8200
+      ],
+      "transferHubs": [
+        "北京首都",
+        "巴黎",
+        "马德里",
+        "迪拜"
+      ]
+    },
+    "seasons": {
+      "bestSeason": "4-6月 / 9-10月",
+      "spring": {
+        "intro": "阳光明媚、蓝花楹盛放，里斯本坡道徒步不累。",
+        "details": "4-5月气温15-23°C，偶有大西洋微风与阵雨，景色清新透亮。"
+      },
+      "summer": {
+        "intro": "阿尔加维海滩戏水旺季，几乎天天湛蓝无云。",
+        "details": "7-8月内陆偏热（28-35°C），但沿海海风凉爽，住宿建议提早预订。"
+      },
+      "autumn": {
+        "intro": "杜罗河谷梯田转黄，海水仍温暖且人流下降。",
+        "details": "9-10月气温17-26°C，是酒庄品酒与海岸自驾的高性价比时段。"
+      },
+      "winter": {
+        "intro": "西欧罕见的柔和冬日，里斯本偶雨但少霜雪。",
+        "details": "12-2月日均10-16°C，适合古城漫步、听法朵民谣与避寒旅行。"
+      }
+    },
+    "simSummary": "Vodafone/MEO/NOS游客卡或eSIM约10-15欧/10-20GB，里斯本机场抵达厅即可购得。",
+    "foreignerRestrictionsSummary": "租车需中国驾照配公证件或当地认可翻译件，高速多为电子无杆收费（Via Verde）需提前确认绑定；里斯本28路电车扒手集中；石板坡路多建议穿防滑鞋。",
+    "planSlugs": [],
+    "imageQuery": "Portugal Lisbon tram Porto Douro Valley Algarve cliffs",
+    "referenceUrl": "https://zh.wikivoyage.org/wiki/Portugal"
+  },
+  {
+    "iso2": "DE",
+    "nameZh": "德国",
+    "nameEn": "Germany",
+    "continent": "Europe",
+    "capitalZh": "柏林",
+    "capitalEn": "Berlin",
+    "lat": 52.52,
+    "lng": 13.405,
+    "intro": "童话新天鹅堡、中世纪木筋小镇与工业设计美学并存，欧洲最硬核的自驾与博物馆枢纽。",
+    "details": "德国从南部的巴伐利亚阿尔卑斯湖光山色、浪漫之路小镇，延伸到莱茵河古堡、黑森林与现代先锋的柏林博物馆岛。德铁ICE及不限速高速Autobahn构成强大交通网，尽管近年德铁准点率略降仍很便利。啤酒园肘子与香肠分量扎实，整体餐饮住宿性价比优于法瑞。",
+    "score": {
+      "overall": 8.9,
+      "scenery": 8.7,
+      "culture": 9.2,
+      "value": 7.7,
+      "food": 8.1,
+      "transitEase": 9.1
+    },
+    "archetype": "风景与人文兼备",
+    "avgDailyBudgetRmb": 600,
+    "visaForChinaPassport": {
+      "type": "贴纸签",
+      "summary": "需提前通过德国签证中心（VFS）办理申根签证，材料审核较为严谨，务必保证行程与酒店真实一致。"
+    },
+    "wuhanAccess": {
+      "intro": "经北京、上海、广州或香港转机直抵法兰克福、慕尼黑最为顺畅。",
+      "details": "汉莎航空、国航、东航、南航广泛覆盖京沪穗港至FRA/MUC航线，再换乘城际铁路直达柏林或科隆，总时长约13-16小时。",
+      "flightHours": "约13-16小时",
+      "roundTripRmbRange": [
+        4300,
+        7600
+      ],
+      "transferHubs": [
+        "北京首都",
+        "上海浦东",
+        "广州白云",
+        "香港"
+      ]
+    },
+    "seasons": {
+      "bestSeason": "5-9月 / 12月(圣诞集市)",
+      "spring": {
+        "intro": "莱茵河谷与南德草甸复苏，樱花大道点缀街头。",
+        "details": "4-5月气温10-20°C，波恩樱花与户外啤酒花园陆续开启，体感舒适。"
+      },
+      "summer": {
+        "intro": "白昼漫长，巴伐利亚湖泊与黑森林自驾黄金期。",
+        "details": "6-8月平均18-28°C，偶有雷阵雨，9月下旬慕尼黑啤酒节氛围最盛但房价暴涨。"
+      },
+      "autumn": {
+        "intro": "国王湖与新天鹅堡彩林斑斓，层次感极强。",
+        "details": "9-10月秋色绝美，气温7-18°C，户外徒步与摄影体验极佳。"
+      },
+      "winter": {
+        "intro": "纽伦堡、德累斯顿等传统圣诞集市宛如童话。",
+        "details": "11月底至12月氛围感拉满；1-2月湿冷阴天多，日照短但冬季滑雪场热闹。"
+      }
+    },
+    "simSummary": "Telekom/Vodafone/O2预付卡或eSIM约10-20欧，超市Aldi/Lidl或机场购买后需在线视频实名激活。",
+    "foreignerRestrictionsSummary": "中国驾照需配经法院宣誓翻译或ADAC认可的德文翻译件，且仅在入境前6个月有效；周日多数商超关门；城市中心设环保低排放区；现金与Girocard仍常见。",
+    "planSlugs": [],
+    "imageQuery": "Germany Neuschwanstein Castle Berlin Munich Bavaria",
+    "referenceUrl": "https://zh.wikivoyage.org/wiki/Germany"
+  },
+  {
+    "iso2": "CH",
+    "nameZh": "瑞士",
+    "nameEn": "Switzerland",
+    "continent": "Europe",
+    "capitalZh": "伯尔尼",
+    "capitalEn": "Bern",
+    "lat": 46.948,
+    "lng": 7.4474,
+    "intro": "雪山、冰川、翡翠湖泊与准点到秒的全景火车，把阿尔卑斯美学做到极致。",
+    "details": "瑞士浓缩了马特洪峰、少女峰、琉森湖与拉沃梯田葡萄园等明信片级自然奇观，同时拥有全球顶尖的黄金/冰川观景列车与缆车基础设施。几乎零难度的交通换乘让任何年龄段都能轻松抵达海拔3000米冰川观景台。唯一门槛是极高的食宿与餐饮物价，合理使用瑞士通票或半价卡可大幅省钱。",
+    "score": {
+      "overall": 9.3,
+      "scenery": 9.9,
+      "culture": 8.4,
+      "value": 4.9,
+      "food": 7.6,
+      "transitEase": 9.8
+    },
+    "archetype": "风景为主",
+    "avgDailyBudgetRmb": 1350,
+    "visaForChinaPassport": {
+      "type": "贴纸签",
+      "summary": "属申根区国家，需提前在瑞士签证中心（VFS）申请申根签，通常可与其他申根邻国连游办理。"
+    },
+    "wuhanAccess": {
+      "intro": "经北京、上海、香港或中东转机飞苏黎世/日内瓦，再无缝转火车。",
+      "details": "瑞士航空、国航、东航、国泰等执飞京沪港至ZRH/GVA航线，总时长约13-17小时；苏黎世与日内瓦机场地下即是SBB国家铁路枢纽。",
+      "flightHours": "约13-17小时",
+      "roundTripRmbRange": [
+        4600,
+        8400
+      ],
+      "transferHubs": [
+        "北京首都",
+        "上海浦东",
+        "香港",
+        "迪拜"
+      ]
+    },
+    "seasons": {
+      "bestSeason": "6-9月 / 1-2月(滑雪)",
+      "spring": {
+        "intro": "山下繁花湖碧，高海拔雪峰仍覆厚雪，反差鲜明。",
+        "details": "4-5月部分高山步道积雪未融、缆车检修期，但城市与日内瓦湖区清幽宜人。"
+      },
+      "summer": {
+        "intro": "徒步、滑翔伞与高山湖泊的巅峰季节。",
+        "details": "6-9月日均15-25°C，全线高山缆车与徒步径开放，适合因特拉肯与采尔马特。"
+      },
+      "autumn": {
+        "intro": "金色落叶松配蓝冰雪山，游客锐减风景绝美。",
+        "details": "10月拉沃葡萄园金黄、恩嘎丁彩林震撼，11月进入淡季雨雪增多。"
+      },
+      "winter": {
+        "intro": "顶级滑雪与冰川快车赏雪季，圣诞气息浓郁。",
+        "details": "12-2月山地雪景纯粹，但日照短、天气多变且滑雪住宿极贵。"
+      }
+    },
+    "simSummary": "Sunrise/Salt/Swisscom预付卡或欧洲eSIM约15-30瑞郎，注意很多欧盟廉价卡不含瑞士漫游。",
+    "foreignerRestrictionsSummary": "租车需中国驾照配公证/宣誓翻译件并购买年度高速贴纸；采尔马特等无车小镇须换乘火车；物价极高、餐厅饮水通常收费且部分商店周日歇业。",
+    "planSlugs": [],
+    "imageQuery": "Switzerland Matterhorn Jungfrau Lucerne Alps lake",
+    "referenceUrl": "https://zh.wikivoyage.org/wiki/Switzerland"
+  },
+  {
+    "iso2": "AT",
+    "nameZh": "奥地利",
+    "nameEn": "Austria",
+    "continent": "Europe",
+    "capitalZh": "维也纳",
+    "capitalEn": "Vienna",
+    "lat": 48.2082,
+    "lng": 16.3738,
+    "intro": "古典音乐殿堂、哈布斯堡皇宫与仙境哈尔施塔特湖村，人文与湖山优雅平衡。",
+    "details": "奥地利兼具维也纳的金色大厅、艺术史博物馆、咖啡馆文化与萨尔茨堡的巴洛克老城，往西延伸则是萨尔茨卡默古特湖区和因斯布鲁克阿尔卑斯峰林。国铁ÖBB高效舒适，治安极佳，物价明显比瑞士亲民而风景毫不逊色，非常适宜和捷克、匈牙利或德国南线串联。",
+    "score": {
+      "overall": 9.1,
+      "scenery": 9.2,
+      "culture": 9.4,
+      "value": 7.4,
+      "food": 8.0,
+      "transitEase": 9.3
+    },
+    "archetype": "风景与人文兼备",
+    "avgDailyBudgetRmb": 650,
+    "visaForChinaPassport": {
+      "type": "贴纸签",
+      "summary": "属申根区，需提前在奥地利签证中心提交申根旅游签材料并录指纹，可与其他申根国联签。"
+    },
+    "wuhanAccess": {
+      "intro": "经北京、上海、法兰克福或迪拜转机飞往维也纳最便捷。",
+      "details": "国航、奥地利航空、东航及阿联酋/卡塔尔航空经京沪或中东枢纽衔接维也纳VIE，全程约13-17小时。",
+      "flightHours": "约13-17小时",
+      "roundTripRmbRange": [
+        4500,
+        7900
+      ],
+      "transferHubs": [
+        "北京首都",
+        "上海浦东",
+        "迪拜/多哈"
+      ]
+    },
+    "seasons": {
+      "bestSeason": "5-9月 / 12月",
+      "spring": {
+        "intro": "宫廷花园郁金香绽放，湖区空气清冽人少。",
+        "details": "4-5月维也纳12-20°C，适合听音乐会与轻徒步，高海拔公路5月后陆续通行。"
+      },
+      "summer": {
+        "intro": "萨尔茨堡音乐节与高山湖区避暑旺季。",
+        "details": "6-8月湖水凉爽宜划船，白天18-27°C舒适，哈尔施塔特客流较密集。"
+      },
+      "autumn": {
+        "intro": "红叶映照阿尔卑斯木屋与瓦豪河谷葡萄园。",
+        "details": "9-10月气候温和、色彩层次丰富，秋收品酒体验绝佳。"
+      },
+      "winter": {
+        "intro": "维也纳市政厅圣诞集市浪漫，蒂罗尔滑雪天堂。",
+        "details": "12-2月寒凉多雪（-2至5°C），室内博物馆与金色大厅演出正当时。"
+      }
+    },
+    "simSummary": "A1/Magenta/Spusu预付卡或欧盟eSIM约10-20欧，机场与Billa超市可买，开通需护照验证。",
+    "foreignerRestrictionsSummary": "租车需中国驾照配公证或宣誓德文翻译件，上高速必须贴Vignette电子/纸质通行贴；周日绝大多数商超关门；哈尔施塔特等小镇有无人机禁飞及限流提示。",
+    "planSlugs": [],
+    "imageQuery": "Austria Vienna Hallstatt Salzburg Alps",
+    "referenceUrl": "https://zh.wikivoyage.org/wiki/Austria"
+  },
+  {
+    "iso2": "GB",
+    "nameZh": "英国",
+    "nameEn": "United Kingdom",
+    "continent": "Europe",
+    "capitalZh": "伦敦",
+    "capitalEn": "London",
+    "lat": 51.5074,
+    "lng": -0.1278,
+    "intro": "武汉可直飞的欧洲老牌门户，从大英博物馆与西区剧场一路驶向苏格兰高地荒原。",
+    "details": "英国浓缩了世界顶级免费博物馆群、伦敦金融与创意街区、牛津剑桥学院风光、科茨沃尔德蜂蜜色乡村与苍凉壮阔的苏格兰天空岛。武汉天河机场直飞伦敦希思罗大幅省去转机精力，全境铁路发达且语言沟通零障碍，唯一短板是伦敦住宿餐饮较贵以及阴雨多变天气。",
+    "score": {
+      "overall": 9.2,
+      "scenery": 9.0,
+      "culture": 9.7,
+      "value": 6.6,
+      "food": 7.4,
+      "transitEase": 9.3
+    },
+    "archetype": "风景与人文兼备",
+    "avgDailyBudgetRmb": 860,
+    "visaForChinaPassport": {
+      "type": "贴纸签",
+      "summary": "英国独立签证（不含在申根内），在线填表后前往武汉英国签证中心递签录指纹，常规给2年多次往返。"
+    },
+    "wuhanAccess": {
+      "intro": "武汉天河机场设有伦敦希思罗直飞航线，也可经京沪港中转。",
+      "details": "武汉（WUH）—伦敦（LHR）直飞航程约12小时，是华中飞往西欧最省心的直达通道；若选班期外日期，经北京、上海、广州或香港转机约14-17小时，亦常见特价票。",
+      "flightHours": "约12小时(直飞) / 14-17小时(中转)",
+      "roundTripRmbRange": [
+        4500,
+        8600
+      ],
+      "transferHubs": [
+        "武汉直飞",
+        "北京首都",
+        "上海浦东",
+        "香港"
+      ]
+    },
+    "seasons": {
+      "bestSeason": "5-9月",
+      "spring": {
+        "intro": "樱花、水仙与蓝铃花铺满伦敦公园及乡间。",
+        "details": "4-5月日照渐长、气温10-18°C，降雨相对适中，是避开暑期旺季的佳选。"
+      },
+      "summer": {
+        "intro": "日落晚至21:30，爱丁堡艺术节与高地自驾巅峰。",
+        "details": "6-8月平均15-24°C，全英最舒适，但苏格兰高地夏蚊(midge)较扰人。"
+      },
+      "autumn": {
+        "intro": "科茨沃尔德与湖区秋色浓烈，学院氛围拉满。",
+        "details": "9-10月气候微凉多变，建议分层防风防水穿搭，机酒渐趋平缓。"
+      },
+      "winter": {
+        "intro": "圣诞灯光秀、西区音乐剧与博物馆室内漫游季。",
+        "details": "11-2月日照极短（16点天黑）、湿冷多风，适合主攻伦敦都市人文。"
+      }
+    },
+    "simSummary": "giffgaff/EE/Three/Vodafone预付卡或eSIM约10-20英镑/15-30GB，国内也可提前网购即插即用。",
+    "foreignerRestrictionsSummary": "英签与申根签不通用（不能直通爱尔兰常规入境，但部分行程符合BIVS规则）；右舵靠左行驶，中国驾照可合法自驾12个月；伦敦地铁与餐厅几乎全非接触刷卡，无须多备现金。",
+    "planSlugs": [],
+    "imageQuery": "United Kingdom London Tower Bridge Edinburgh Scottish Highlands",
+    "referenceUrl": "https://zh.wikivoyage.org/wiki/United_Kingdom"
+  },
+  {
+    "iso2": "IE",
+    "nameZh": "爱尔兰",
+    "nameEn": "Ireland",
+    "continent": "Europe",
+    "capitalZh": "都柏林",
+    "capitalEn": "Dublin",
+    "lat": 53.3498,
+    "lng": -6.2603,
+    "intro": "大西洋拍击的翡翠海岸线、莫赫悬崖与黑啤吉他酒馆，纯粹野性的凯尔特岛屿。",
+    "details": "爱尔兰拥有“野性大西洋之路”自驾走廊、莫赫悬崖、圣三一学院图书馆和浓厚的传统音乐酒馆文化。当地人热情友善，英语通用，节奏松弛。消费虽高于南欧但略低于伦敦，配合英国签证还可关注英爱签证互通体系（BIVS）合规入境方式。",
+    "score": {
+      "overall": 8.6,
+      "scenery": 9.1,
+      "culture": 8.5,
+      "value": 6.8,
+      "food": 7.4,
+      "transitEase": 7.8
+    },
+    "archetype": "风景为主",
+    "avgDailyBudgetRmb": 720,
+    "visaForChinaPassport": {
+      "type": "贴纸签",
+      "summary": "需单独申请爱尔兰签证；若已持标注BIVS的英国短期访问签且首次从英国入境，可免签进入爱尔兰（务必核验签注）。"
+    },
+    "wuhanAccess": {
+      "intro": "优先乘武汉直飞伦敦航线，再换乘约1.5小时短途航班抵达都柏林。",
+      "details": "也可经北京、上海、香港或迪拜/多哈转机前往都柏林DUB，全程约14-18小时。",
+      "flightHours": "约14-18小时",
+      "roundTripRmbRange": [
+        4800,
+        8600
+      ],
+      "transferHubs": [
+        "伦敦",
+        "迪拜/多哈",
+        "北京首都",
+        "上海浦东"
+      ]
+    },
+    "seasons": {
+      "bestSeason": "5-9月",
+      "spring": {
+        "intro": "草木返翠，野羊与羔羊散落绿丘间。",
+        "details": "4-5月气温8-15°C，天气一天四季切换，降雨少于冬季。"
+      },
+      "summer": {
+        "intro": "超长白昼与海崖绿意达到顶峰，最适合环岛自驾。",
+        "details": "6-8月均温12-20°C，极度舒爽避暑，但热门海岸民宿紧俏。"
+      },
+      "autumn": {
+        "intro": "高威海岸与基拉尼国家公园染上琥珀色调。",
+        "details": "9-10月仍有柔和晴天，风浪渐起却极具电影感。"
+      },
+      "winter": {
+        "intro": "大西洋风暴频繁、白昼短，适合窝在酒馆听民谣。",
+        "details": "11-2月湿冷多风（3-8°C），部分西部小景点缩短开放时间。"
+      }
+    },
+    "simSummary": "Three/Vodafone/Eir当地卡或eSIM约15-20欧/不限量流量，都柏林机场便利店即买即开。",
+    "foreignerRestrictionsSummary": "爱尔兰独立于申根区，持申根签不可入境；右舵靠左行驶，西部乡村道路窄且多石墙；须随身备防风冲锋衣。",
+    "planSlugs": [],
+    "imageQuery": "Ireland Cliffs of Moher Dublin Trinity College",
+    "referenceUrl": "https://zh.wikivoyage.org/wiki/Ireland"
+  },
+  {
+    "iso2": "NL",
+    "nameZh": "荷兰",
+    "nameEn": "Netherlands",
+    "continent": "Europe",
+    "capitalZh": "阿姆斯特丹",
+    "capitalEn": "Amsterdam",
+    "lat": 52.3676,
+    "lng": 4.9041,
+    "intro": "运河屋倒影、梵高与伦勃朗杰作、春日郁金香花海与全球最自由的骑行友好国度。",
+    "details": "荷兰地势平坦、铁路极度密集，阿姆斯特丹、鹿特丹现代建筑、代尔夫特青花与羊角村一日即可轻松串联。国民英语普及率极高，博物馆体系精致（国立博物馆、梵高博物馆、安妮之家）。缺点是阿姆斯特丹酒店昂贵，住周边卫星城如乌得勒支或哈勒姆性价比更高。",
+    "score": {
+      "overall": 8.9,
+      "scenery": 8.5,
+      "culture": 9.3,
+      "value": 6.8,
+      "food": 7.5,
+      "transitEase": 9.6
+    },
+    "archetype": "人文与体验兼备",
+    "avgDailyBudgetRmb": 740,
+    "visaForChinaPassport": {
+      "type": "贴纸签",
+      "summary": "属申根区，需通过VFS荷兰签证中心递签并录指纹，可覆盖申根29国行程。"
+    },
+    "wuhanAccess": {
+      "intro": "经北京、上海、广州、香港或厦门中转直飞阿姆斯特丹史基浦机场。",
+      "details": "荷航、南航、东航及厦航频繁执飞京沪穗港/厦门至AMS航线，总时长约13-17小时；史基浦机场直通火车站，20分钟进城。",
+      "flightHours": "约13-17小时",
+      "roundTripRmbRange": [
+        4500,
+        7900
+      ],
+      "transferHubs": [
+        "北京首都",
+        "上海浦东",
+        "广州白云",
+        "香港"
+      ]
+    },
+    "seasons": {
+      "bestSeason": "4-5月(郁金香) / 6-9月",
+      "spring": {
+        "intro": "库肯霍夫郁金香花田如调色盘般铺展。",
+        "details": "4月中旬至5月初花期巅峰，气温9-16°C，提前预订门票与住宿至关重要。"
+      },
+      "summer": {
+        "intro": "运河露台、音乐节与超长白昼最惬意。",
+        "details": "6-8月日均15-23°C，气候凉爽舒适，羊角村划船体验极佳。"
+      },
+      "autumn": {
+        "intro": "运河边梧桐泛黄，博物馆观展氛围宁静。",
+        "details": "9-10月风多偶雨，房价回落，室内外体验均衡。"
+      },
+      "winter": {
+        "intro": "运河灯光节与暖黄窗景充满北欧感。",
+        "details": "11-2月阴冷多雨（1-7°C），注意防风保暖。"
+      }
+    },
+    "simSummary": "KPN/Vodafone/Odido或欧洲eSIM约10-20欧，火车站及电子店购买方便。",
+    "foreignerRestrictionsSummary": "租车需中国驾照配公证/宣誓翻译件，老城停车极贵且严查自行车道礼让；多数商铺拒收大额现金仅收银行卡；红灯区严禁对着橱窗拍照。",
+    "planSlugs": [],
+    "imageQuery": "Netherlands Amsterdam canals Keukenhof tulips Giethoorn",
+    "referenceUrl": "https://zh.wikivoyage.org/wiki/Netherlands"
+  },
+  {
+    "iso2": "BE",
+    "nameZh": "比利时",
+    "nameEn": "Belgium",
+    "continent": "Europe",
+    "capitalZh": "布鲁塞尔",
+    "capitalEn": "Brussels",
+    "lat": 50.8503,
+    "lng": 4.3517,
+    "intro": "中世纪童话古城布鲁日与根特、顶级巧克力华夫饼与超过千种风味的修道院精酿啤酒。",
+    "details": "比利时国土虽小但城际铁路1小时内可通达布鲁塞尔、布鲁日、根特、安特卫普四座风格迥异的历史名城，极适合与法荷德串联。广场夜景、漫画墙、钻石设计及浓郁的美食酒文化使其成为西欧高密度精品目的地，性价比高于阿姆斯特丹和巴黎。",
+    "score": {
+      "overall": 8.5,
+      "scenery": 8.3,
+      "culture": 8.9,
+      "value": 7.4,
+      "food": 8.8,
+      "transitEase": 9.3
+    },
+    "archetype": "人文与体验兼备",
+    "avgDailyBudgetRmb": 630,
+    "visaForChinaPassport": {
+      "type": "贴纸签",
+      "summary": "属申根区，需提前申请比利时申根签或持有效申根签证经邻国火车入境。"
+    },
+    "wuhanAccess": {
+      "intro": "经北京、上海或香港转机飞布鲁塞尔，或经巴黎/阿姆斯特丹乘高铁抵达。",
+      "details": "海南航空与国航等有北京/上海至布鲁塞尔BRU航线；若飞巴黎CDG或阿姆斯特丹AMS再搭Eurostar高铁仅需1.5-2小时。",
+      "flightHours": "约13-17小时",
+      "roundTripRmbRange": [
+        4500,
+        7800
+      ],
+      "transferHubs": [
+        "北京首都",
+        "上海浦东",
+        "巴黎",
+        "阿姆斯特丹"
+      ]
+    },
+    "seasons": {
+      "bestSeason": "5-9月",
+      "spring": {
+        "intro": "布鲁日运河花开，蓝风铃森林如梦似幻。",
+        "details": "4月底哈勒森林蓝风铃盛开，5月气温10-19°C，游览舒适度高。"
+      },
+      "summer": {
+        "intro": "白昼漫长、音乐节众多，气候清爽宜人。",
+        "details": "6-8月日均15-24°C，露天啤酒座热闹非凡，偶有阵雨。"
+      },
+      "autumn": {
+        "intro": "古城爬山虎转红，巧克力和炖菜季开启。",
+        "details": "9-10月秋意浓郁、游客适中，布鲁日摄影极佳。"
+      },
+      "winter": {
+        "intro": "布鲁塞尔大广场灯光秀与圣诞集市氛围满分。",
+        "details": "12-2月湿冷阴沉（2-7°C），建议主攻室内美术馆与精酿酒馆。"
+      }
+    },
+    "simSummary": "Proximus/Orange/Base或欧盟通用eSIM约10-20欧，机场与火车站便利购买。",
+    "foreignerRestrictionsSummary": "跨荷语区（北部）与法语区（南部）路牌地名拼写不同需留意；布鲁塞尔南站及部分地铁夜间治安偏弱，需看管背包。",
+    "planSlugs": [],
+    "imageQuery": "Belgium Bruges canal Brussels Grand Place Ghent",
+    "referenceUrl": "https://zh.wikivoyage.org/wiki/Belgium"
+  },
+  {
+    "iso2": "LU",
+    "nameZh": "卢森堡",
+    "nameEn": "Luxembourg",
+    "continent": "Europe",
+    "capitalZh": "卢森堡市",
+    "capitalEn": "Luxembourg",
+    "lat": 49.6116,
+    "lng": 6.1319,
+    "intro": "建于峡谷堡垒之上的袖珍大公国，全国公交火车全免费堪称欧洲旅行彩蛋。",
+    "details": "卢森堡市拥有令人惊叹的垂直峡谷观景台、博克地下要塞与高空全景电梯，城外还有菲安登城堡和“小瑞士”森林步道。全境实施全球罕见的免费公共交通政策，非常适宜从布鲁塞尔、巴黎或法兰克福出发安排1-2日顺路深度游。",
+    "score": {
+      "overall": 8.0,
+      "scenery": 8.3,
+      "culture": 8.0,
+      "value": 6.9,
+      "food": 7.6,
+      "transitEase": 9.6
+    },
+    "archetype": "风景与人文兼备",
+    "avgDailyBudgetRmb": 720,
+    "visaForChinaPassport": {
+      "type": "贴纸签",
+      "summary": "属申根区，持任意申根有效签证即可入境，无需单独另办。"
+    },
+    "wuhanAccess": {
+      "intro": "飞法兰克福、巴黎或布鲁塞尔后转乘高铁/跨城巴士最为便捷。",
+      "details": "武汉出发经北京/上海/香港至FRA、CDG或BRU（约13-16小时），再换乘2-3小时铁路或巴士直达卢森堡市。",
+      "flightHours": "约15-19小时",
+      "roundTripRmbRange": [
+        4700,
+        8200
+      ],
+      "transferHubs": [
+        "法兰克福",
+        "巴黎",
+        "布鲁塞尔"
+      ]
+    },
+    "seasons": {
+      "bestSeason": "5-9月",
+      "spring": {
+        "intro": "峡谷新绿满眼，城堡花园清幽。",
+        "details": "4-5月气温8-18°C，适合徒步穆勒塔尔森林步道。"
+      },
+      "summer": {
+        "intro": "凉爽舒朗，欧洲夏季徒步理想之地。",
+        "details": "6-8月均温14-24°C，街区与河谷景观清晰通透。"
+      },
+      "autumn": {
+        "intro": "峡谷枫林红黄交错，摩泽尔河酒香四溢。",
+        "details": "9-10月秋色绝美，游客稀少，拍照极出片。"
+      },
+      "winter": {
+        "intro": "城堡雪影古朴，圣诞集市小而精致。",
+        "details": "12-2月湿冷（0-6°C），适合快速打卡古城与要塞。"
+      }
+    },
+    "simSummary": "POST/Tango/Orange卡或欧标eSIM通用，欧盟漫游卡均可直接使用。",
+    "foreignerRestrictionsSummary": "全国二等座火车、公交及电车均免费（一等座仍需购票）；住宿和餐饮价位较高，适合与邻国串联减少过夜成本。",
+    "planSlugs": [],
+    "imageQuery": "Luxembourg City Grund canyon Vianden Castle",
+    "referenceUrl": "https://zh.wikivoyage.org/wiki/Luxembourg"
+  },
+  {
+    "iso2": "IS",
+    "nameZh": "冰岛",
+    "nameEn": "Iceland",
+    "continent": "Europe",
+    "capitalZh": "雷克雅未克",
+    "capitalEn": "Reykjavik",
+    "lat": 64.1466,
+    "lng": -21.9426,
+    "intro": "冰川、火山、极光、黑沙滩与地热温泉齐聚一岛，最接近外星球地貌的环岛自驾殿堂。",
+    "details": "冰岛是一号公路串起的地质奇迹博物馆，从黄金圈间歇泉、钻石冰沙滩、蓝湖温泉到冬季蓝冰洞与极光舞动，每一百公里都像切换电影场景。治安堪称全球典范，自然风光震撼力满分，但物价极高且极度依赖自驾或本地小团。",
+    "score": {
+      "overall": 9.3,
+      "scenery": 10.0,
+      "culture": 7.6,
+      "value": 4.8,
+      "food": 7.0,
+      "transitEase": 7.5
+    },
+    "archetype": "风景为主",
+    "avgDailyBudgetRmb": 1450,
+    "visaForChinaPassport": {
+      "type": "贴纸签",
+      "summary": "属申根区，需提前申请冰岛申根签（VFS受理）或持其他申根国签发的多国有效签证入境。"
+    },
+    "wuhanAccess": {
+      "intro": "武汉先飞伦敦直飞或经欧洲枢纽（哥本哈根/阿姆斯特丹/法兰克福）转机赴雷克雅未克。",
+      "details": "常见联程为武汉直飞/中转至伦敦LHR或哥本哈根CPH/阿姆斯特丹AMS/赫尔辛基HEL，再搭冰岛航空等约3小时抵凯夫拉维克KEF，全程约16-22小时。",
+      "flightHours": "约16-22小时",
+      "roundTripRmbRange": [
+        5800,
+        10800
+      ],
+      "transferHubs": [
+        "伦敦",
+        "哥本哈根",
+        "阿姆斯特丹",
+        "赫尔辛基"
+      ]
+    },
+    "seasons": {
+      "bestSeason": "6-8月(环岛/高地) / 10-3月(极光/冰洞)",
+      "spring": {
+        "intro": "冰雪渐融，极光尾声与瀑布丰水期并存。",
+        "details": "4-5月日照快速拉长，5月下旬海鹦归巢，路面较冬季好开且房价相对低。"
+      },
+      "summer": {
+        "intro": "午夜阳光下全天环岛，内陆F级高地公路开启。",
+        "details": "6-8月均温9-15°C，色彩最丰沛，露营与观鲸绝佳，但无极光且机酒最贵。"
+      },
+      "autumn": {
+        "intro": "极光季回归，苔原泛金黄且路况尚未进入严冬。",
+        "details": "9-10月白天适宜自驾，夜晚已有极光爆发概率，公认性价比平衡季。"
+      },
+      "winter": {
+        "intro": "蓝冰洞与极光巅峰，风雪封路风险同步上升。",
+        "details": "11-2月白昼仅4-6小时，必须实时查road.is与vedur.is预警，建议四驱车或跟专业团。"
+      }
+    },
+    "simSummary": "Siminn/Vodafone预付卡或冰岛可用eSIM约2000-3500冰岛克朗，凯夫拉维克机场免税店及超市可购。",
+    "foreignerRestrictionsSummary": "租车需中国驾照配英文公证件或IDP，冬季强烈建议购全险（含砂石与风吹车门险）；F级高地公路禁普通轿车；刷卡覆盖率近100%几乎无须现金，严禁越野碾压苔原。",
+    "planSlugs": [],
+    "imageQuery": "Iceland aurora Kirkjufell black sand beach glacier lagoon",
+    "referenceUrl": "https://zh.wikivoyage.org/wiki/Iceland"
+  },
+  {
+    "iso2": "NO",
+    "nameZh": "挪威",
+    "nameEn": "Norway",
+    "continent": "Europe",
+    "capitalZh": "奥斯陆",
+    "capitalEn": "Oslo",
+    "lat": 59.9139,
+    "lng": 10.7522,
+    "intro": "刀削般的峡湾飞瀑、罗弗敦群岛尖峰与北极圈特罗姆瑟极光，极致纯净的北欧山水。",
+    "details": "挪威拥有盖朗厄尔、松恩等世界级峡湾，以及布道石、恶魔之舌等震撼徒步路线，罗弗敦红木屋雪峰更是无数摄影师的朝圣地。北部特罗姆瑟和斯瓦尔巴群岛带来顶级极光与鲸鱼体验。公路轮渡设施完善，治安极佳，但餐饮住宿消费位居全球前列。",
+    "score": {
+      "overall": 9.2,
+      "scenery": 9.9,
+      "culture": 8.1,
+      "value": 5.0,
+      "food": 7.4,
+      "transitEase": 8.3
+    },
+    "archetype": "风景为主",
+    "avgDailyBudgetRmb": 1300,
+    "visaForChinaPassport": {
+      "type": "贴纸签",
+      "summary": "属申根区，需提前通过挪威签证中心申请申根签；注意斯瓦尔巴群岛本身虽对缔约国免签，但从挪威本土转机仍需双次/多次申根签。"
+    },
+    "wuhanAccess": {
+      "intro": "经北京、上海、香港、哥本哈根或赫尔辛基中转前往奥斯陆或卑尔根。",
+      "details": "常见走法为经北京/上海/多哈/迪拜赴奥斯陆OSL（总计14-18小时），若前往罗弗敦或特罗姆瑟需再接挪威国内航班。",
+      "flightHours": "约14-18小时",
+      "roundTripRmbRange": [
+        5200,
+        9500
+      ],
+      "transferHubs": [
+        "北京首都",
+        "上海浦东",
+        "哥本哈根",
+        "多哈"
+      ]
+    },
+    "seasons": {
+      "bestSeason": "6-8月(峡湾徒步) / 11-2月(极光)",
+      "spring": {
+        "intro": "融雪汇成狂暴瀑布，苹果花与雪山同框。",
+        "details": "5月峡湾山水极壮观，但高海拔景观公路和部分徒步步道仍积雪封闭。"
+      },
+      "summer": {
+        "intro": "午夜阳光照耀罗弗敦，全境三大奇石徒步开放。",
+        "details": "6-8月南部15-22°C、北部10-16°C，是全年峡湾自驾与观光的黄金时段。"
+      },
+      "autumn": {
+        "intro": "北极圈苔原红如火焰，极光初现游客骤减。",
+        "details": "9月性价比极高，10月渐转雨雪且部分轮渡缩减班次。"
+      },
+      "winter": {
+        "intro": "特罗姆瑟极光与出海追鲸季，极夜蓝调迷人。",
+        "details": "11-2月北部极夜适合极光和雪地项目，路面结冰须防滑并慎选自驾。"
+      }
+    },
+    "simSummary": "Telenor/Telia/MyCall或含挪威漫游的eSIM约200-350挪威克朗，购买需实名验证。",
+    "foreignerRestrictionsSummary": "租车需中国驾照配公证英文翻译件，高速与峡湾轮渡普遍电子车牌扣费（AutoPASS）；刷卡无处不在；山区天气骤变，徒步必须携带专业保暖冲锋装。",
+    "planSlugs": [],
+    "imageQuery": "Norway Geirangerfjord Lofoten Islands Tromso aurora",
+    "referenceUrl": "https://zh.wikivoyage.org/wiki/Norway"
+  },
+  {
+    "iso2": "SE",
+    "nameZh": "瑞典",
+    "nameEn": "Sweden",
+    "continent": "Europe",
+    "capitalZh": "斯德哥尔摩",
+    "capitalEn": "Stockholm",
+    "lat": 59.3293,
+    "lng": 18.0686,
+    "intro": "由14座岛屿组成的斯德哥尔摩老城、极简家居美学、松林湖泊与拉普兰冰酒店。",
+    "details": "瑞典兼具斯德哥尔摩的市政厅、瓦萨沉船博物馆与精致咖啡馆“Fika”文化，北部阿比斯库国家公园则是全欧洲极光晴天率最高的观测地之一。城际火车SJ舒适整洁，环境优雅安全，消费较挪威瑞士略温和。",
+    "score": {
+      "overall": 8.6,
+      "scenery": 8.7,
+      "culture": 8.6,
+      "value": 6.4,
+      "food": 7.5,
+      "transitEase": 9.0
+    },
+    "archetype": "风景与人文兼备",
+    "avgDailyBudgetRmb": 920,
+    "visaForChinaPassport": {
+      "type": "贴纸签",
+      "summary": "属申根区，需提前申请瑞典申根旅游签或持有效申根签证入境。"
+    },
+    "wuhanAccess": {
+      "intro": "经北京、上海、香港或赫尔辛基/哥本哈根转机直抵斯德哥尔摩。",
+      "details": "国航、东航、芬兰航空等经京沪或赫尔辛基衔接斯德哥尔摩ARN，全程约13-17小时。",
+      "flightHours": "约13-17小时",
+      "roundTripRmbRange": [
+        4800,
+        8600
+      ],
+      "transferHubs": [
+        "北京首都",
+        "上海浦东",
+        "赫尔辛基",
+        "哥本哈根"
+      ]
+    },
+    "seasons": {
+      "bestSeason": "6-8月 / 12-2月(阿比斯库极光)",
+      "spring": {
+        "intro": "樱花映衬老城石桥，白昼明显拉长。",
+        "details": "4-5月国王花园樱花盛开，气温6-16°C，城市清朗宁静。"
+      },
+      "summer": {
+        "intro": "群岛帆船、仲夏节与森林采莓最迷人。",
+        "details": "6-8月均温15-24°C，晚22点后仍亮，适合群岛跳岛与自驾。"
+      },
+      "autumn": {
+        "intro": "公园枫叶染金，Fika咖啡甜点暖心惬意。",
+        "details": "9-10月北部拉普兰秋色绚烂且极光活跃。"
+      },
+      "winter": {
+        "intro": "阿比斯库极光晴夜率极高，圣诞市集温馨。",
+        "details": "12-2月南部湿冷（-4至2°C），北部严寒达-20°C但雪上项目极丰富。"
+      }
+    },
+    "simSummary": "Comviq/Tele2/Telia预付卡或欧盟eSIM约100-250瑞典克朗，7-Eleven及Pressbyrån便利店有售。",
+    "foreignerRestrictionsSummary": "全境高度无现金化，几乎所有餐厅、公厕与小摊均拒收纸币只刷卡/手机支付；租车须配英文公证件并全天开启车灯。",
+    "planSlugs": [],
+    "imageQuery": "Sweden Stockholm Gamla Stan Abisko aurora Lapland",
+    "referenceUrl": "https://zh.wikivoyage.org/wiki/Sweden"
+  },
+  {
+    "iso2": "FI",
+    "nameZh": "芬兰",
+    "nameEn": "Finland",
+    "continent": "Europe",
+    "capitalZh": "赫尔辛基",
+    "capitalEn": "Helsinki",
+    "lat": 60.1699,
+    "lng": 24.9384,
+    "intro": "千湖之国与圣诞老人的故乡，在零下20℃的拉普兰玻璃穹顶屋里追极光、蒸桑拿。",
+    "details": "芬兰南部拥有赫尔辛基设计街区与纯净波罗的海群岛，北部罗瓦涅米及萨利色尔卡则是冬季童话代名词——狗拉雪橇、驯鹿雪橇、破冰船漂浮与正统木柴桑拿跳冰湖令人终生难忘。铁路VR连接顺畅，治安出色，冬季冰雪体验无与伦比。",
+    "score": {
+      "overall": 8.8,
+      "scenery": 9.1,
+      "culture": 8.1,
+      "value": 5.8,
+      "food": 7.2,
+      "transitEase": 8.8
+    },
+    "archetype": "体验为主",
+    "avgDailyBudgetRmb": 1050,
+    "visaForChinaPassport": {
+      "type": "贴纸签",
+      "summary": "属申根区，需提前通过芬兰签证中心申请申根签，旺季冬季玻璃屋出行建议提前2-3个月办签。"
+    },
+    "wuhanAccess": {
+      "intro": "经上海、北京或香港搭乘芬兰航空等转机飞抵赫尔辛基最快捷。",
+      "details": "上海/北京/广州/香港赴赫尔辛基HEL飞行距离较西欧更短，总含转机时间约13-16小时；再飞罗瓦涅米或乘夜卧火车直达北极圈。",
+      "flightHours": "约13-16小时",
+      "roundTripRmbRange": [
+        4700,
+        8800
+      ],
+      "transferHubs": [
+        "上海浦东",
+        "北京首都",
+        "香港"
+      ]
+    },
+    "seasons": {
+      "bestSeason": "12-3月(极光圣诞) / 6-8月(湖区)",
+      "spring": {
+        "intro": "3月积雪尚厚且日照延长，极光与雪地摩托兼得。",
+        "details": "4-5月冰融期景色过渡，赫尔辛基逐渐回暖。"
+      },
+      "summer": {
+        "intro": "午夜阳光与湖畔木屋桑拿避暑时光。",
+        "details": "6-8月均温15-23°C，非常适合森林采浆果、划艇与群岛骑行。"
+      },
+      "autumn": {
+        "intro": "拉普兰“Ruska”秋彩与早季极光同时登场。",
+        "details": "9月森林金红交织，气温清爽宜人，游客远少于圣诞旺季。"
+      },
+      "winter": {
+        "intro": "圣诞老人村、玻璃屋极光与破冰船巅峰旺季。",
+        "details": "12-2月北部气温-10至-25°C，务必配齐专业防寒靴与分层羽绒装备，住宿需提前半年抢订。"
+      }
+    },
+    "simSummary": "DNA/Elisa/Telia预付卡或欧盟eSIM约10-20欧/不限量流量，R-kioski便利店即买即用。",
+    "foreignerRestrictionsSummary": "租车需注意北极圈暗冰与驯鹿突然穿路，冬季强制雪地胎；极光与圣诞季住宿价格翻倍；严寒下手机相机电池掉电极快需贴身保暖。",
+    "planSlugs": [],
+    "imageQuery": "Finland Lapland Rovaniemi glass igloo aurora Helsinki",
+    "referenceUrl": "https://zh.wikivoyage.org/wiki/Finland"
+  },
+  {
+    "iso2": "DK",
+    "nameZh": "丹麦",
+    "nameEn": "Denmark",
+    "continent": "Europe",
+    "capitalZh": "哥本哈根",
+    "capitalEn": "Copenhagen",
+    "lat": 55.6761,
+    "lng": 12.5683,
+    "intro": "新港彩色木屋、安徒生童话故乡与全球幸福感“Hygge”生活美学的策源地。",
+    "details": "丹麦将童话气息与先锋北欧设计完美揉合，哥本哈根的自行车道、蒂沃利乐园、阿美琳堡与新北欧料理闻名全球。全境地势平坦小巧，火网畅通，还可轻松跨海大桥抵达瑞典马尔默或以此为中转赴冰岛、法罗群岛及格陵兰。",
+    "score": {
+      "overall": 8.6,
+      "scenery": 8.1,
+      "culture": 8.9,
+      "value": 6.0,
+      "food": 8.4,
+      "transitEase": 9.5
+    },
+    "archetype": "人文与体验兼备",
+    "avgDailyBudgetRmb": 1000,
+    "visaForChinaPassport": {
+      "type": "贴纸签",
+      "summary": "属申根区，需申请丹麦申根签；若拟前往格陵兰或法罗群岛，须在签证申请时特别注明并在贴纸签上加注对应许可。"
+    },
+    "wuhanAccess": {
+      "intro": "经北京、上海、香港或中东转机飞抵哥本哈根机场最省心。",
+      "details": "国航/北欧航空/东航/卡塔尔航空经京沪、香港或多哈衔接CPH，总计约13-17小时；机场地铁15分钟直达新港市中心。",
+      "flightHours": "约13-17小时",
+      "roundTripRmbRange": [
+        4600,
+        8400
+      ],
+      "transferHubs": [
+        "北京首都",
+        "上海浦东",
+        "香港",
+        "多哈"
+      ]
+    },
+    "seasons": {
+      "bestSeason": "5-9月",
+      "spring": {
+        "intro": "樱花与水仙花开，城市重焕明亮暖意。",
+        "details": "4-5月日均8-16°C，海风渐柔，博物馆与咖啡座氛围惬意。"
+      },
+      "summer": {
+        "intro": "白昼长达17小时，运河游泳与海滩野餐盛行。",
+        "details": "6-8月均温15-22°C，气候清爽无酷暑，体验最佳。"
+      },
+      "autumn": {
+        "intro": "蒂沃利万圣节装饰迷人，童话小镇秋意盎然。",
+        "details": "9-10月风渐大偶雨，建议带防风外套，游客明显少于暑期。"
+      },
+      "winter": {
+        "intro": "蒂沃利圣诞集市点亮“Hygge”暖冬。",
+        "details": "11-2月湿冷阴沉、日照极短（0-5°C），主攻室内设计馆与烘焙店。"
+      }
+    },
+    "simSummary": "Lebara/Lycamobile/TDC卡或欧盟eSIM约100-150丹麦克朗，便利店易购无需繁琐激活。",
+    "foreignerRestrictionsSummary": "租车须遵守自行车优先原则，停路边留意收费时限；刷卡普及度极高几乎全无现金场景；去法罗群岛/格陵兰必须另外确认特别签注。",
+    "planSlugs": [],
+    "imageQuery": "Denmark Copenhagen Nyhavn Tivoli colorful houses",
+    "referenceUrl": "https://zh.wikivoyage.org/wiki/Denmark"
+  },
+  {
+    "iso2": "FO",
+    "nameZh": "法罗群岛",
+    "nameEn": "Faroe Islands",
+    "continent": "Europe",
+    "capitalZh": "托尔斯港",
+    "capitalEn": "Torshavn",
+    "lat": 62.0079,
+    "lng": -6.791,
+    "intro": "北大西洋遗世孤岛的翠绿绝壁、悬浮湖与海鹦群落，小众风光的终极秘境。",
+    "details": "法罗群岛隶属丹麦王国自治领地，18座火山岛由海底隧道与大桥相连，拥有卡卢尔灯塔、姆拉弗瑟瀑布与草顶小木屋等超现实景致。游客远少于冰岛，原始荒野感极强，但天气瞬息万变、物价高昂且极度依赖自驾。",
+    "score": {
+      "overall": 8.9,
+      "scenery": 9.8,
+      "culture": 7.4,
+      "value": 4.9,
+      "food": 7.3,
+      "transitEase": 6.8
+    },
+    "archetype": "风景为主",
+    "avgDailyBudgetRmb": 1250,
+    "visaForChinaPassport": {
+      "type": "贴纸签",
+      "summary": "不在申根区内！必须向丹麦使领馆申请明确标注“Valid for the Faroe Islands”的特别签证签注，普通申根签不可入境。"
+    },
+    "wuhanAccess": {
+      "intro": "需先从武汉中转至哥本哈根或雷克雅未克，再转乘约2小时航班抵达。",
+      "details": "先飞哥本哈根CPH（约13-17小时），换乘大西洋航空或北欧航空飞往沃格岛机场FAE，全程含衔接约18-24小时。",
+      "flightHours": "约18-24小时",
+      "roundTripRmbRange": [
+        7200,
+        12500
+      ],
+      "transferHubs": [
+        "哥本哈根",
+        "雷克雅未克"
+      ]
+    },
+    "seasons": {
+      "bestSeason": "5-8月",
+      "spring": {
+        "intro": "草坡转绿、海鹦陆续回归悬崖筑巢。",
+        "details": "5月日照迅速延长，风力渐缓，游人极少。"
+      },
+      "summer": {
+        "intro": "全年最稳定、最适合徒步观鸟与渡轮跳岛的窗口。",
+        "details": "6-8月日均10-14°C，白昼极长，仍常遇大雾阵雨需备全套冲锋装备。"
+      },
+      "autumn": {
+        "intro": "云雾缭绕极具末世史诗感，风浪逐渐加强。",
+        "details": "9-10月部分渡轮停航或缩减，但光影戏剧感极强。"
+      },
+      "winter": {
+        "intro": "北大西洋风暴频繁，日照仅5小时左右。",
+        "details": "11-2月天气严苛、航班延误率高，不推荐初次前往。"
+      }
+    },
+    "simSummary": "Føroya Tele/Nema当地预付卡约150-200丹麦克朗；普通欧盟漫游卡大多不含法罗群岛，须提前确认！",
+    "foreignerRestrictionsSummary": "切记法罗群岛不属于欧盟/申根，普通申根签及欧盟流量包通常无效；多条海底隧道收自动过路费；部分徒步路线归属私人牧场须缴纳环保徒步费；羊只随时横穿公路。",
+    "planSlugs": [],
+    "imageQuery": "Faroe Islands Mulafossur waterfall Kalsoy cliff",
+    "referenceUrl": "https://zh.wikivoyage.org/wiki/Faroe_Islands"
+  },
+  {
+    "iso2": "GR",
+    "nameZh": "希腊",
+    "nameEn": "Greece",
+    "continent": "Europe",
+    "capitalZh": "雅典",
+    "capitalEn": "Athens",
+    "lat": 37.9838,
+    "lng": 23.7275,
+    "intro": "爱琴海蓝白穹顶日落、雅典卫城千年柱廊与悬崖修道院梅黛奥拉，神话照进现实。",
+    "details": "希腊集西方文明发源地与顶级海岛度假于一体：大陆有雅典卫城、德尔菲、迈锡尼和天空之城梅黛奥拉，海上有圣托里尼、米科诺斯、克里特与扎金索斯沉船湾。渡轮体系发达，烤肉卷Gyros与海鲜餐价格实惠，是欧洲高颜值且性价比出色的经典目的地。",
+    "score": {
+      "overall": 9.3,
+      "scenery": 9.6,
+      "culture": 9.5,
+      "value": 8.0,
+      "food": 8.6,
+      "transitEase": 8.2
+    },
+    "archetype": "风景与人文兼备",
+    "avgDailyBudgetRmb": 590,
+    "visaForChinaPassport": {
+      "type": "贴纸签",
+      "summary": "属申根区，需提前在希腊签证中心办理申根旅游签并录指纹，可与其他申根国串联。"
+    },
+    "wuhanAccess": {
+      "intro": "经北京、上海、迪拜、多哈或伊斯坦布尔一次转机飞抵雅典。",
+      "details": "国航/吉祥/南航有京沪赴雅典ATH航线，阿联酋/卡塔尔/土航转机班次极密，总耗时约13-17小时；再乘内陆航班或蓝星渡轮跳岛。",
+      "flightHours": "约13-17小时",
+      "roundTripRmbRange": [
+        4500,
+        8200
+      ],
+      "transferHubs": [
+        "北京首都",
+        "上海浦东",
+        "迪拜/多哈",
+        "伊斯坦布尔"
+      ]
+    },
+    "seasons": {
+      "bestSeason": "4-6月 / 9-10月",
+      "spring": {
+        "intro": "野花开满古城废墟，海风清凉房价适中。",
+        "details": "4-5月气温18-26°C，非常适合雅典卫城和大陆古迹环线，5月底可下海。"
+      },
+      "summer": {
+        "intro": "海水湛蓝热力十足，但7-8月酷热拥挤且岛上房价巅峰。",
+        "details": "6-8月常达34-39°C，基克拉泽斯群岛风大防晒极重要，热门悬崖酒店需早订。"
+      },
+      "autumn": {
+        "intro": "全年体验最佳，海水温暖且圣托里尼人流趋缓。",
+        "details": "9-10月日均20-28°C，日落通透柔美，性价比显著高于盛夏。"
+      },
+      "winter": {
+        "intro": "雅典古迹免排队且物价低，但绝大多数小海岛歇业。",
+        "details": "11-3月大陆温和多雨（10-16°C），圣托里尼等渡轮大幅缩减。"
+      }
+    },
+    "simSummary": "Cosmote/Vodafone/Nova预付卡或欧盟eSIM约12-20欧/20GB，雅典市区门店购买最划算。",
+    "foreignerRestrictionsSummary": "租车需中国驾照配公证/宣誓翻译件，山城海岛陡坡窄路多；夏季雅典及热门海岛警惕烈日与野火预警；雅典宪法广场与地铁注意防盗。",
+    "planSlugs": [],
+    "imageQuery": "Greece Santorini Oia Athens Acropolis Meteora",
+    "referenceUrl": "https://zh.wikivoyage.org/wiki/Greece"
+  },
+  {
+    "iso2": "CZ",
+    "nameZh": "捷克",
+    "nameEn": "Czechia",
+    "continent": "Europe",
+    "capitalZh": "布拉格",
+    "capitalEn": "Prague",
+    "lat": 50.0755,
+    "lng": 14.4378,
+    "intro": "百塔之城布拉格的琥珀色夕阳与CK童话小镇，中欧最梦幻的高性价比古典画卷。",
+    "details": "捷克保存了未经战火摧毁的完整中世纪街区：查理大桥晨雾、布拉格城堡、天文钟、克鲁姆洛夫红顶河湾与温泉城卡罗维发利令人流连。啤酒比矿泉水还便宜，猪肘烤鸭分量豪爽，消费远低于西欧，是串连奥地利与匈牙利的“奥捷匈黄金铁三角”核心。",
+    "score": {
+      "overall": 9.1,
+      "scenery": 9.0,
+      "culture": 9.4,
+      "value": 8.9,
+      "food": 8.3,
+      "transitEase": 9.2
+    },
+    "archetype": "风景与人文兼备",
+    "avgDailyBudgetRmb": 420,
+    "visaForChinaPassport": {
+      "type": "贴纸签",
+      "summary": "属申根区，需提前办理捷克申根签或凭其他申根国签发的有效签证入境。"
+    },
+    "wuhanAccess": {
+      "intro": "经北京、迪拜、多哈或法兰克福/维也纳转机至布拉格最为方便。",
+      "details": "海南航空/国航及阿联酋/卡塔尔航空衔接布拉格PRG约13-17小时；也可先飞维也纳再乘4小时舒适火车直达。",
+      "flightHours": "约13-17小时",
+      "roundTripRmbRange": [
+        4300,
+        7600
+      ],
+      "transferHubs": [
+        "北京首都",
+        "维也纳",
+        "法兰克福",
+        "迪拜"
+      ]
+    },
+    "seasons": {
+      "bestSeason": "5-6月 / 9-10月",
+      "spring": {
+        "intro": "伏尔塔瓦河畔繁花初开，游客密度适中。",
+        "details": "4-5月气温11-20°C，适合清晨拍无人的查理大桥与城堡。"
+      },
+      "summer": {
+        "intro": "音乐节与露天啤酒花园活跃，昼长夜短。",
+        "details": "6-8月日均18-27°C，CK小镇与老城广场白天非常拥挤。"
+      },
+      "autumn": {
+        "intro": "金黄秋叶掩映红瓦尖塔，布拉格最诗意季节。",
+        "details": "9-10月微凉通透，秋色摄影与温泉体验绝佳。"
+      },
+      "winter": {
+        "intro": "圣诞集市与热红酒氛围浓厚，雪后城堡如童话。",
+        "details": "12-2月常在-2至4°C，清晨路面易滑，游客减少住宿极实惠。"
+      }
+    },
+    "simSummary": "Vodafone/T-Mobile/O2卡或欧标eSIM约250-400捷克克朗，火车站与市区门店易买。",
+    "foreignerRestrictionsSummary": "使用独立货币捷克克朗，务必避开街边高手续费黑心换汇店（直接ATM取现或刷卡）；布拉格老城打车建议用Bolt/Uber防绕路；公交票进站须打孔。",
+    "planSlugs": [],
+    "imageQuery": "Czechia Prague Charles Bridge Cesky Krumlov",
+    "referenceUrl": "https://zh.wikivoyage.org/wiki/Czechia"
+  },
+  {
+    "iso2": "HU",
+    "nameZh": "匈牙利",
+    "nameEn": "Hungary",
+    "continent": "Europe",
+    "capitalZh": "布达佩斯",
+    "capitalEn": "Budapest",
+    "lat": 47.4979,
+    "lng": 19.0402,
+    "intro": "多瑙河两岸璀璨的国会大厦夜景、百年温泉浴场与复古废墟酒吧，中欧浪漫之巅。",
+    "details": "布达佩斯被誉为“多瑙河明珠”，渔人堡日出、链子桥与夜幕下黄金般发光的国会大厦令人屏息，塞切尼露天温泉和废墟酒吧则增添十足烟火气。炖牛肉汤Goulash配贵腐酒价廉物美，整体消费在欧盟中心地带堪称惊喜，公共交通密集高效。",
+    "score": {
+      "overall": 9.1,
+      "scenery": 9.0,
+      "culture": 9.2,
+      "value": 9.0,
+      "food": 8.6,
+      "transitEase": 9.2
+    },
+    "archetype": "风景与人文兼备",
+    "avgDailyBudgetRmb": 390,
+    "visaForChinaPassport": {
+      "type": "贴纸签",
+      "summary": "属申根区，需提前申请匈牙利申根签（VFS受理）或持有效申根签入境。"
+    },
+    "wuhanAccess": {
+      "intro": "经北京、上海、广州或中东转机直飞布达佩斯最便捷。",
+      "details": "国航、东航、南航均开设京沪穗至布达佩斯BUD航线（如上海浦东/北京/广州/西安等），总时长约13-16小时，机票经常有高性价比促销。",
+      "flightHours": "约13-16小时",
+      "roundTripRmbRange": [
+        4000,
+        7200
+      ],
+      "transferHubs": [
+        "北京首都",
+        "上海浦东",
+        "广州白云"
+      ]
+    },
+    "seasons": {
+      "bestSeason": "4-6月 / 9-10月",
+      "spring": {
+        "intro": "多瑙河两岸新绿与温暖微风，户外体验极佳。",
+        "details": "4-5月气温13-22°C，逛城堡山、乘游船舒适度满分。"
+      },
+      "summer": {
+        "intro": "岛屿音乐节与露天咖啡狂欢，夜生活极丰富。",
+        "details": "6-8月日均20-30°C，偶有闷热午后，多瑙河畔夜晚微凉。"
+      },
+      "autumn": {
+        "intro": "金秋葡萄酒季与红叶映照渔人堡。",
+        "details": "9-10月气温10-20°C，温泉与城市摄影双双渐入佳境。"
+      },
+      "winter": {
+        "intro": "寒冬里泡热气腾腾的室外塞切尼温泉最过瘾。",
+        "details": "12-2月日均-1至5°C，圣诞集市与灯饰电车极富节日氛围。"
+      }
+    },
+    "simSummary": "Telekom/Vodafone/Yettel预付卡或欧盟eSIM约3000-5000福林，机场与购物中心可实名办理。",
+    "foreignerRestrictionsSummary": "使用福林而非欧元，警惕换汇店汇率陷阱；布达佩斯地铁查票极严，务必保留打孔纸票或扫码电子票；打车统一用Bolt避免街头黑车。",
+    "planSlugs": [],
+    "imageQuery": "Hungary Budapest Parliament Danube night Fisherman's Bastion",
+    "referenceUrl": "https://zh.wikivoyage.org/wiki/Hungary"
+  },
+  {
+    "iso2": "PL",
+    "nameZh": "波兰",
+    "nameEn": "Poland",
+    "continent": "Europe",
+    "capitalZh": "华沙",
+    "capitalEn": "Warsaw",
+    "lat": 52.2297,
+    "lng": 21.0122,
+    "intro": "浴火重生的彩色古城、厚重二战历史遗迹与极高性价比的牛奶吧美食体验。",
+    "details": "波兰兼具华沙的顽强历史、克拉科夫完整中世纪广场、维利奇卡地下盐矿与奥斯威辛纪念地，南端塔特拉山脉扎科帕内则是极佳的徒步滑雪胜地。当地消费亲民、街道整洁安全、铁路PKP连通良好，是中欧被低估的深度宝藏。",
+    "score": {
+      "overall": 8.6,
+      "scenery": 8.4,
+      "culture": 9.1,
+      "value": 9.1,
+      "food": 8.2,
+      "transitEase": 8.8
+    },
+    "archetype": "人文为主",
+    "avgDailyBudgetRmb": 340,
+    "visaForChinaPassport": {
+      "type": "贴纸签",
+      "summary": "属申根区，需提前办理波兰申根签或持其他申根国有效签证入境。"
+    },
+    "wuhanAccess": {
+      "intro": "经北京、上海、法兰克福或伊斯坦布尔转机抵达华沙。",
+      "details": "国航/波兰航空等有北京至华沙WAW航线，亦可经慕尼黑/法兰克福/迪拜转机，全程约13-17小时。",
+      "flightHours": "约13-17小时",
+      "roundTripRmbRange": [
+        4200,
+        7400
+      ],
+      "transferHubs": [
+        "北京首都",
+        "法兰克福",
+        "伊斯坦布尔"
+      ]
+    },
+    "seasons": {
+      "bestSeason": "5-9月",
+      "spring": {
+        "intro": "公园繁花与温和气候，非常适合历史徒步。",
+        "details": "4-5月日均10-19°C，城市清幽舒适。"
+      },
+      "summer": {
+        "intro": "塔特拉山区避暑徒步与格但斯克波罗的海海岸最佳。",
+        "details": "6-8月平均17-26°C，白昼极长，户外市集活跃。"
+      },
+      "autumn": {
+        "intro": "克拉科夫城堡与南部森林秋色浓郁。",
+        "details": "9-10月秋高气爽，性价比极高。"
+      },
+      "winter": {
+        "intro": "圣诞市场温馨，扎科帕内雪场热闹实惠。",
+        "details": "11-2月干冷多雪（-4至3°C），日照短需重保暖。"
+      }
+    },
+    "simSummary": "Orange/Play/T-Mobile卡或欧盟eSIM约15-30波兰兹罗提，Żabka便利店可买并现场护照实名注册。",
+    "foreignerRestrictionsSummary": "使用独立货币兹罗提，刷卡非常普及；参观奥斯威辛须提前实名预约并遵守肃穆礼仪；部分城际快车须对号入座。",
+    "planSlugs": [],
+    "imageQuery": "Poland Krakow Old Town Warsaw Tatra Mountains",
+    "referenceUrl": "https://zh.wikivoyage.org/wiki/Poland"
+  },
+  {
+    "iso2": "HR",
+    "nameZh": "克罗地亚",
+    "nameEn": "Croatia",
+    "continent": "Europe",
+    "capitalZh": "萨格勒布",
+    "capitalEn": "Zagreb",
+    "lat": 45.815,
+    "lng": 15.9819,
+    "intro": "亚得里亚海宝石杜布罗夫尼克君临城、十六湖翡翠阶梯瀑布与红顶海港斯普利特。",
+    "details": "克罗地亚坐拥千余座澄澈海岛与石灰岩海岸，兼具罗马戴克里先宫、十六湖国家公园和《权力的游戏》取景地杜布罗夫尼克古城墙。目前已全面启用欧元并加入申根区，旅游基础设施极其成熟，长途巴士及跳岛渡轮衔接顺畅。",
+    "score": {
+      "overall": 9.1,
+      "scenery": 9.6,
+      "culture": 8.9,
+      "value": 7.6,
+      "food": 8.5,
+      "transitEase": 8.3
+    },
+    "archetype": "风景与人文兼备",
+    "avgDailyBudgetRmb": 560,
+    "visaForChinaPassport": {
+      "type": "贴纸签",
+      "summary": "已正式加入申根区（2023年起），持有效申根签证即可自由通行，无须单独另办。"
+    },
+    "wuhanAccess": {
+      "intro": "经北京、上海、维也纳、法兰克福或伊斯坦布尔转机赴萨格勒布/杜布罗夫尼克。",
+      "details": "可乘航司联程至ZAG、SPU或DBV，或飞维也纳/布达佩斯后乘大巴入境，全程约14-18小时。",
+      "flightHours": "约14-18小时",
+      "roundTripRmbRange": [
+        4700,
+        8200
+      ],
+      "transferHubs": [
+        "伊斯坦布尔",
+        "维也纳",
+        "法兰克福",
+        "多哈"
+      ]
+    },
+    "seasons": {
+      "bestSeason": "5-6月 / 9-10月",
+      "spring": {
+        "intro": "十六湖水量充沛、翠绿清澈，避开邮轮拥堵。",
+        "details": "4-5月气温15-22°C，杜布罗夫尼克城墙漫步不晒。"
+      },
+      "summer": {
+        "intro": "海水透亮如玻璃，但杜城游轮人潮汹涌、房价翻倍。",
+        "details": "7-8月酷热（28-35°C），建议清晨上城墙或选小众海岛避暑。"
+      },
+      "autumn": {
+        "intro": "十六湖彩林如油画，海温仍宜人且人流大幅下降。",
+        "details": "9-10月是公认全年最高颜值与性价比时期。"
+      },
+      "winter": {
+        "intro": "萨格勒布曾多次获评欧洲最佳圣诞集市。",
+        "details": "11-3月沿海不少餐馆渡轮停航，十六湖雪景壮观但部分栈道关闭。"
+      }
+    },
+    "simSummary": "HT/A1/Telemach游客eSIM或实体卡约10-15欧/10天不限量流量，Tisak报刊亭即买。",
+    "foreignerRestrictionsSummary": "租车需中国驾照配公证英文件；杜布罗夫尼克及海边老城石阶多、严控私家车入城且停车昂贵；旺季船票与十六湖门票需提前网上预约。",
+    "planSlugs": [],
+    "imageQuery": "Croatia Dubrovnik Old Town Plitvice Lakes Split",
+    "referenceUrl": "https://zh.wikivoyage.org/wiki/Croatia"
+  },
+  {
+    "iso2": "SI",
+    "nameZh": "斯洛文尼亚",
+    "nameEn": "Slovenia",
+    "continent": "Europe",
+    "capitalZh": "卢布尔雅那",
+    "capitalEn": "Ljubljana",
+    "lat": 46.0569,
+    "lng": 14.5058,
+    "intro": "湖心教堂如画的布莱德湖、欧洲最大溶洞群与阿尔卑斯翡翠河谷，隐匿的绿色精灵国。",
+    "details": "斯洛文尼亚虽常被夹在意奥克之间忽略，却藏着童话般的布莱德湖、幽静野性的博希尼湖、波斯托伊纳钟乳洞与亚得里亚海港皮兰。整体节奏宁静环保、治安优异、消费明显比瑞士和意大利北部低，是小而美的自驾天堂。",
+    "score": {
+      "overall": 8.9,
+      "scenery": 9.4,
+      "culture": 8.3,
+      "value": 8.1,
+      "food": 8.0,
+      "transitEase": 8.4
+    },
+    "archetype": "风景为主",
+    "avgDailyBudgetRmb": 480,
+    "visaForChinaPassport": {
+      "type": "贴纸签",
+      "summary": "属申根区，持任意有效申根签证即可从意大利威尼斯/奥地利/克罗地亚顺路进入。"
+    },
+    "wuhanAccess": {
+      "intro": "经维也纳、法兰克福或伊斯坦布尔转机至卢布尔雅那，或飞威尼斯陆路直达。",
+      "details": "通常先飞威尼斯VCE、维也纳VIE或萨格勒布ZAG（约13-16小时），再乘2-3小时巴士或自驾进境，比直飞卢布尔雅那选择更多、价格更省。",
+      "flightHours": "约15-19小时",
+      "roundTripRmbRange": [
+        4600,
+        8000
+      ],
+      "transferHubs": [
+        "威尼斯",
+        "维也纳",
+        "伊斯坦布尔",
+        "法兰克福"
+      ]
+    },
+    "seasons": {
+      "bestSeason": "5-6月 / 9-10月",
+      "spring": {
+        "intro": "融雪汇入索察河呈现惊艳蒂芙尼蓝。",
+        "details": "4-5月气温10-20°C，湖山清新游客稀疏。"
+      },
+      "summer": {
+        "intro": "湖区划船、徒步朱利安阿尔卑斯山绝佳。",
+        "details": "6-8月日均18-27°C，清爽宜人，溶洞内常年10°C需外套。"
+      },
+      "autumn": {
+        "intro": "布莱德湖彩林倒影绝美，是摄影师最爱。",
+        "details": "9-10月层林尽染、晨雾浪漫，性价比出色。"
+      },
+      "winter": {
+        "intro": "雪中湖心岛安静祥和，克兰斯卡戈拉可滑雪。",
+        "details": "12-2月湿冷有雪（-2至5°C），部分高山垭口封路。"
+      }
+    },
+    "simSummary": "Telekom Slovenije/A1/Telemach卡或欧盟eSIM约10-15欧，通用性强。",
+    "foreignerRestrictionsSummary": "租车上高速必须提前购买电子高速通行证e-Vinjeta，违规罚款极重；卢布尔雅那老城为步行区；溶洞严禁闪光灯。",
+    "planSlugs": [],
+    "imageQuery": "Slovenia Lake Bled Ljubljana Piran Julian Alps",
+    "referenceUrl": "https://zh.wikivoyage.org/wiki/Slovenia"
+  },
+  {
+    "iso2": "RS",
+    "nameZh": "塞尔维亚",
+    "nameEn": "Serbia",
+    "continent": "Europe",
+    "capitalZh": "贝尔格莱德",
+    "capitalEn": "Belgrade",
+    "lat": 44.7866,
+    "lng": 20.4489,
+    "intro": "中国护照欧洲首家免签国，多瑙河畔狂野不夜城、厚重南斯拉夫记忆与极致性价比。",
+    "details": "塞尔维亚对中国游客无比友好——机场随处可见中文标识，说走就走的30天免签让它成为国人欧洲入门与深度游热点。贝尔格莱德卡莱梅格丹城堡、诺维萨德彩色街区、木头村与多瑙河畔船屋酒吧独具魅力，烤肉与咖啡香飘满街，日均消费不到西欧一半。",
+    "score": {
+      "overall": 8.6,
+      "scenery": 8.1,
+      "culture": 8.8,
+      "value": 9.3,
+      "food": 8.4,
+      "transitEase": 8.0
+    },
+    "archetype": "人文与体验兼备",
+    "avgDailyBudgetRmb": 300,
+    "visaForChinaPassport": {
+      "type": "免签",
+      "summary": "中国普通护照免签！每180天内累计可停留不超过30天（实际单次不超过30天），需备返程机票与住宿证明。"
+    },
+    "wuhanAccess": {
+      "intro": "经北京、上海、广州或伊斯坦布尔转机直飞贝尔格莱德最省心。",
+      "details": "塞尔维亚航空与南航/海航开设京沪穗至贝尔格莱德BEG直航航线，亦可经伊斯坦布尔/迪拜转机，全程约13-17小时。",
+      "flightHours": "约13-17小时",
+      "roundTripRmbRange": [
+        4000,
+        7200
+      ],
+      "transferHubs": [
+        "北京首都",
+        "上海浦东",
+        "广州白云",
+        "伊斯坦布尔"
+      ]
+    },
+    "seasons": {
+      "bestSeason": "4-6月 / 9-10月",
+      "spring": {
+        "intro": "多瑙河畔绿意萌发，街头咖啡座生机勃勃。",
+        "details": "4-5月气温14-23°C，体感非常舒爽。"
+      },
+      "summer": {
+        "intro": "诺维萨德EXIT音乐节与河畔泳滩活力四射。",
+        "details": "6-8月晴热常见28-35°C，夜晚清风宜人。"
+      },
+      "autumn": {
+        "intro": "乌瓦茨峡湾与修道院秋色静美，气温舒适。",
+        "details": "9-10月早晚微凉、秋高气爽，非常适合租车自驾巴尔干环线。"
+      },
+      "winter": {
+        "intro": "科帕奥尼克性价比滑雪场与暖融融地热SPA。",
+        "details": "12-2月干冷有雪（-3至5°C），室内餐饮酒吧气氛热烈。"
+      }
+    },
+    "simSummary": "Yettel/A1/mts游客卡约300-600第纳尔（约20-40元）/10-20GB，机场及街边报刊亭即买即用。",
+    "foreignerRestrictionsSummary": "入境后24小时内须办理“白卡”住宿登记（正规酒店会代办，民宿务必向房东索要确认）；巴尔干租车跨境至波黑/黑山需提前买绿卡保险；室内酒吧餐厅仍多允许吸烟。",
+    "planSlugs": [],
+    "imageQuery": "Serbia Belgrade Kalemegdan Novi Sad Uvac canyon",
+    "referenceUrl": "https://zh.wikivoyage.org/wiki/Serbia"
+  },
+  {
+    "iso2": "BA",
+    "nameZh": "波黑",
+    "nameEn": "Bosnia and Herzegovina",
+    "continent": "Europe",
+    "capitalZh": "萨拉热窝",
+    "capitalEn": "Sarajevo",
+    "lat": 43.8563,
+    "lng": 18.4131,
+    "intro": "免签直入的巴尔干十字路口，萨拉热窝烟火古市与莫斯塔尔碧水古桥令人动容。",
+    "details": "波黑对中国普通护照实行互免签证政策，融合了奥斯曼清真寺、奥匈帝国街景与一战/波黑战争深刻历史。莫斯塔尔古桥翡翠碧波、拉丁桥以及布拉加伊悬崖清真寺如诗如画，餐饮物价甚至比塞尔维亚更实惠，是免签巴尔干连线绝对高光。",
+    "score": {
+      "overall": 8.6,
+      "scenery": 8.7,
+      "culture": 9.0,
+      "value": 9.4,
+      "food": 8.4,
+      "transitEase": 7.4
+    },
+    "archetype": "风景与人文兼备",
+    "avgDailyBudgetRmb": 260,
+    "visaForChinaPassport": {
+      "type": "免签",
+      "summary": "中波互免普通护照签证！每180天内累计可免签停留不超过90天。"
+    },
+    "wuhanAccess": {
+      "intro": "经伊斯坦布尔、迪拜或先飞免签贝尔格莱德再转机/大巴直达萨拉热窝。",
+      "details": "土航经伊斯坦布尔飞萨拉热窝SJJ最顺畅，亦可从贝尔格莱德乘约7小时风景山路大巴入境，总飞行约14-18小时。",
+      "flightHours": "约14-18小时",
+      "roundTripRmbRange": [
+        4500,
+        7900
+      ],
+      "transferHubs": [
+        "伊斯坦布尔",
+        "贝尔格莱德",
+        "维也纳",
+        "迪拜"
+      ]
+    },
+    "seasons": {
+      "bestSeason": "5-6月 / 9-10月",
+      "spring": {
+        "intro": "山谷溪水奔流、物价亲民且清净怡人。",
+        "details": "4-5月气温12-22°C，莫斯塔尔河水最碧绿。"
+      },
+      "summer": {
+        "intro": "莫斯塔尔跳桥大赛热闹非凡，但谷底极闷热。",
+        "details": "7-8月莫斯塔尔常超36°C，萨拉热窝海拔高相对凉爽。"
+      },
+      "autumn": {
+        "intro": "峡谷层林尽染，历史古城晨雾如电影。",
+        "details": "9-10月气候凉爽舒适，非常适合摄影与自驾。"
+      },
+      "winter": {
+        "intro": "冬奥滑雪胜地亚霍里纳雪质极佳且超级便宜。",
+        "details": "12-2月湿冷有雾（-3至5°C），山区雪景纯粹但注意防滑。"
+      }
+    },
+    "simSummary": "BH Telecom/m:tel/HT Eronet游客卡约5-10欧（10-20GB），报刊亭随处可购。",
+    "foreignerRestrictionsSummary": "切记切勿踏入偏远山区未开发草丛（部分地区仍存战争遗留地雷警示牌）；使用波黑马克，小店与长途车站仍重现金；跨国自驾须配跨境绿卡保险。",
+    "planSlugs": [],
+    "imageQuery": "Bosnia Mostar Old Bridge Sarajevo Blagaj",
+    "referenceUrl": "https://zh.wikivoyage.org/wiki/Bosnia_and_Herzegovina"
+  },
+  {
+    "iso2": "AL",
+    "nameZh": "阿尔巴尼亚",
+    "nameEn": "Albania",
+    "continent": "Europe",
+    "capitalZh": "地拉那",
+    "capitalEn": "Tirana",
+    "lat": 41.3275,
+    "lng": 19.8187,
+    "intro": "免签享有的地中海“马尔代夫”果冻海、千窗之城培拉特与欧洲最后一片野性山谷。",
+    "details": "阿尔巴尼亚凭借极低的物价、未受过度商业化的爱奥尼亚海果冻色海湾（萨兰达、科萨米尔）和吉诺卡斯特石城迅速走红。北部阿尔卑斯徒步线Theth至Valbona景观震撼，加上对中国公民免签，堪称欧洲性价比之王。",
+    "score": {
+      "overall": 8.4,
+      "scenery": 9.0,
+      "culture": 8.3,
+      "value": 9.5,
+      "food": 8.2,
+      "transitEase": 6.8
+    },
+    "archetype": "风景为主",
+    "avgDailyBudgetRmb": 260,
+    "visaForChinaPassport": {
+      "type": "免签",
+      "summary": "中阿互免普通护照签证！每180天内累计可免签停留不超过90天。"
+    },
+    "wuhanAccess": {
+      "intro": "经伊斯坦布尔、迪拜或欧洲枢纽一次转机抵达地拉那最便捷。",
+      "details": "常见经伊斯坦布尔转机赴地拉那TIA，亦可由塞尔维亚/黑山/希腊陆路大巴进入，全程飞行含衔接约14-19小时。",
+      "flightHours": "约14-19小时",
+      "roundTripRmbRange": [
+        4500,
+        8200
+      ],
+      "transferHubs": [
+        "伊斯坦布尔",
+        "维也纳",
+        "罗马",
+        "迪拜"
+      ]
+    },
+    "seasons": {
+      "bestSeason": "5-6月 / 9-10月",
+      "spring": {
+        "intro": "山花盛开、溪水丰沛，海边渐暖人少。",
+        "details": "5月已适合自驾海岸公路，南部气候温和舒适。"
+      },
+      "summer": {
+        "intro": "科萨米尔果冻海高光季，但沿海堵车偏严重。",
+        "details": "7-8月海边常超34°C，北部山谷徒步最凉爽。"
+      },
+      "autumn": {
+        "intro": "海水依然暖和，物价回落，古城最耐看。",
+        "details": "9-10月是南部海岸与培拉特黄金窗口。"
+      },
+      "winter": {
+        "intro": "雨季明显，北部Theth山路大雪封山。",
+        "details": "11-3月沿海小店多歇业，仅适合体验地拉那与历史古城。"
+      }
+    },
+    "simSummary": "Vodafone Albania/One旅游卡约10-15欧/30GB以上，地拉那机场即可购得，非欧盟漫游需单买。",
+    "foreignerRestrictionsSummary": "跨城公共交通多为无固定时刻表的小巴Furgon，强烈建议租车但须防山路乱超车与夜间少路灯；小餐馆与加油站现金列克或欧元更稳妥。",
+    "planSlugs": [],
+    "imageQuery": "Albania Ksamil turquoise beach Berat Gjirokaster",
+    "referenceUrl": "https://zh.wikivoyage.org/wiki/Albania"
+  },
+  {
+    "iso2": "ME",
+    "nameZh": "黑山",
+    "nameEn": "Montenegro",
+    "continent": "Europe",
+    "capitalZh": "波德戈里察",
+    "capitalEn": "Podgorica",
+    "lat": 42.4304,
+    "lng": 19.2594,
+    "intro": "科托尔峡湾中世纪海港与杜米托尔雪峰黑湖，微缩版“山海挪威+瑞士”。",
+    "details": "黑山国土仅相当于中国一个地级市，却集齐了亚得里亚海壮观峡湾科托尔、圣斯特凡岛红顶沙洲、欧洲最深塔拉河峡谷和杜米托尔冰川湖。消费远比邻近的克罗地亚杜布罗夫尼克亲民，一路沿海自驾视野极佳。",
+    "score": {
+      "overall": 8.7,
+      "scenery": 9.3,
+      "culture": 8.3,
+      "value": 8.5,
+      "food": 8.0,
+      "transitEase": 7.3
+    },
+    "archetype": "风景为主",
+    "avgDailyBudgetRmb": 360,
+    "visaForChinaPassport": {
+      "type": "贴纸签",
+      "summary": "个人自由行须提前办理黑山签证（持有效多次美签/英签/申根签或居留通常可享短期豁免；2026年底政策随欧盟入盟收紧，出发前务必复核领馆最新公告）。"
+    },
+    "wuhanAccess": {
+      "intro": "经伊斯坦布尔、维也纳或贝尔格莱德转机飞波德戈里察/蒂瓦特。",
+      "details": "先飞贝尔格莱德或伊斯坦布尔再接约1小时短途航班，也可由克罗地亚杜布罗夫尼克自驾/巴士1.5小时跨关抵达，总耗时约14-19小时。",
+      "flightHours": "约14-19小时",
+      "roundTripRmbRange": [
+        4600,
+        8200
+      ],
+      "transferHubs": [
+        "伊斯坦布尔",
+        "贝尔格莱德",
+        "杜布罗夫尼克"
+      ]
+    },
+    "seasons": {
+      "bestSeason": "5-6月 / 9-10月",
+      "spring": {
+        "intro": "峡湾清朗宁静，杜米托尔雪峰仍未全融。",
+        "details": "5月沿海20-24°C，游人远少于盛夏邮轮季。"
+      },
+      "summer": {
+        "intro": "科托尔海湾与布德瓦戏水狂欢，但老城停车极难。",
+        "details": "7-8月酷热拥挤，但杜米托尔高原清爽宜徒步。"
+      },
+      "autumn": {
+        "intro": "山林金黄与碧海呼应，光影极其通透。",
+        "details": "9-10月自驾与拍照体验最出色。"
+      },
+      "winter": {
+        "intro": "沿海阴雨多、小镇安静，扎布利亚克可滑雪。",
+        "details": "12-3月山区雪厚封路较多，适合淡季慢行峡湾。"
+      }
+    },
+    "simSummary": "One/Crnogorski Telekom/m:tel旅游卡约10-15欧/数百GB流量，非欧盟区须另买当地卡。",
+    "foreignerRestrictionsSummary": "入境24小时内须缴纳城市旅游税并登记白卡（酒店代办）；山路多急弯且夏季科托尔湾常堵车；虽非欧盟区但法定通用欧元。",
+    "planSlugs": [],
+    "imageQuery": "Montenegro Kotor Bay Durmitor Black Lake Sveti Stefan",
+    "referenceUrl": "https://zh.wikivoyage.org/wiki/Montenegro"
+  },
+  {
+    "iso2": "MK",
+    "nameZh": "北马其顿",
+    "nameEn": "North Macedonia",
+    "continent": "Europe",
+    "capitalZh": "斯科普里",
+    "capitalEn": "Skopje",
+    "lat": 41.9981,
+    "lng": 21.4254,
+    "intro": "欧洲最古老的奥赫里德湖波光与古修道院倒影，低调古朴的巴尔干隐世明珠。",
+    "details": "北马其顿拥有世界双遗产奥赫里德湖、悬崖圣约翰卡内奥教堂和马特卡峡谷皮划艇秘境，首都斯科普里则因巨量古典雕像与奥斯曼老市集碰撞出奇妙画面。物价堪称全欧洼地，人与湖泊同样宁静质朴。",
+    "score": {
+      "overall": 8.0,
+      "scenery": 8.6,
+      "culture": 8.2,
+      "value": 9.4,
+      "food": 8.0,
+      "transitEase": 7.1
+    },
+    "archetype": "风景与人文兼备",
+    "avgDailyBudgetRmb": 240,
+    "visaForChinaPassport": {
+      "type": "贴纸签",
+      "summary": "个人需提前办理签证；持有效多次申根、美、英、加签证通常可短期免签停留（单次≤15天），务必行前核验最新规定。"
+    },
+    "wuhanAccess": {
+      "intro": "经伊斯坦布尔、维也纳或贝尔格莱德转机飞抵斯科普里。",
+      "details": "土航经伊斯坦布尔航线最稳定，亦可从阿尔巴尼亚地拉那或塞尔维亚贝尔格莱德陆路大巴进入，总耗时约14-19小时。",
+      "flightHours": "约14-19小时",
+      "roundTripRmbRange": [
+        4600,
+        8200
+      ],
+      "transferHubs": [
+        "伊斯坦布尔",
+        "贝尔格莱德",
+        "维也纳"
+      ]
+    },
+    "seasons": {
+      "bestSeason": "5-6月 / 9-10月",
+      "spring": {
+        "intro": "马特卡峡谷水势翠绿，气候温和宜人。",
+        "details": "4-5月气温14-23°C，非常适合环湖与峡谷泛舟。"
+      },
+      "summer": {
+        "intro": "奥赫里德湖畔避暑度假高峰。",
+        "details": "7-8月斯科普里炎热，湖区则微风凉爽。"
+      },
+      "autumn": {
+        "intro": "红叶映衬百年修道院，游人稀少。",
+        "details": "9-10月最清幽舒适，湖面日落极美。"
+      },
+      "winter": {
+        "intro": "湖畔静谧阴冷，山区可滑雪。",
+        "details": "12-2月日均0-7°C，适合快速人文打卡。"
+      }
+    },
+    "simSummary": "Makedonski Telekom/A1卡约5-10欧，市区便利店可购。",
+    "foreignerRestrictionsSummary": "使用第纳尔货币，小餐馆及湖边游船现金结算更稳妥；入境后24小时内须完成住宿登记；山路自驾需留意无灯路段。",
+    "planSlugs": [],
+    "imageQuery": "North Macedonia Lake Ohrid Kaneo church Skopje",
+    "referenceUrl": "https://zh.wikivoyage.org/wiki/North_Macedonia"
+  },
+  {
+    "iso2": "BG",
+    "nameZh": "保加利亚",
+    "nameEn": "Bulgaria",
+    "continent": "Europe",
+    "capitalZh": "索非亚",
+    "capitalEn": "Sofia",
+    "lat": 42.6977,
+    "lng": 23.3219,
+    "intro": "玫瑰谷芬芳、里拉彩绘修道院与物美价廉的巴尔干雪山黑海海岸。",
+    "details": "保加利亚保留着宏伟绚丽的东正教里拉修道院、千年古城普罗夫迪夫、黑海内塞伯尔老城以及五月盛开的卡赞勒克玫瑰谷。作为欧盟内物价最低的国家之一，食宿、温泉和冬季班斯科滑雪性价比惊人。",
+    "score": {
+      "overall": 8.1,
+      "scenery": 8.4,
+      "culture": 8.5,
+      "value": 9.3,
+      "food": 8.1,
+      "transitEase": 7.7
+    },
+    "archetype": "风景与人文兼备",
+    "avgDailyBudgetRmb": 260,
+    "visaForChinaPassport": {
+      "type": "贴纸签",
+      "summary": "已加入申根区（含空海及陆路全面通行），持任意有效申根签证即可进入。"
+    },
+    "wuhanAccess": {
+      "intro": "经伊斯坦布尔、多哈、迪拜或欧洲枢纽转机前往索非亚。",
+      "details": "土航与汉莎/奥地利航空衔接索非亚SOF最便捷，总耗时约14-18小时。",
+      "flightHours": "约14-18小时",
+      "roundTripRmbRange": [
+        4500,
+        7900
+      ],
+      "transferHubs": [
+        "伊斯坦布尔",
+        "多哈",
+        "法兰克福",
+        "维也纳"
+      ]
+    },
+    "seasons": {
+      "bestSeason": "5-6月(玫瑰季) / 9-10月",
+      "spring": {
+        "intro": "5月底至6月初玫瑰谷采摘节香气扑鼻。",
+        "details": "气候宜人（14-24°C），里拉修道院绿意盎然。"
+      },
+      "summer": {
+        "intro": "黑海海滩度假与里拉七湖徒步最佳。",
+        "details": "6-8月内陆炎热但山地清凉，海边设施完善便宜。"
+      },
+      "autumn": {
+        "intro": "普罗夫迪夫老街与葡萄园秋意浓郁。",
+        "details": "9-10月温度适中、游客稀少。"
+      },
+      "winter": {
+        "intro": "班斯科雪场物价远低于西欧，是欧洲平价滑雪天堂。",
+        "details": "12-2月索非亚寒冷多雪，室内温泉体验舒适。"
+      }
+    },
+    "simSummary": "A1/Yettel/Vivacom预付卡或欧盟eSIM约10-15列弗（约40-60元），机场与商场易购。",
+    "foreignerRestrictionsSummary": "使用西里尔字母路牌，建议配合离线谷歌翻译与地图；注意当地传统点头表示“不是”、摇头表示“是”；高速须买电子Vignette。",
+    "planSlugs": [],
+    "imageQuery": "Bulgaria Rila Monastery Plovdiv Rose Valley",
+    "referenceUrl": "https://zh.wikivoyage.org/wiki/Bulgaria"
+  },
+  {
+    "iso2": "RO",
+    "nameZh": "罗马尼亚",
+    "nameEn": "Romania",
+    "continent": "Europe",
+    "capitalZh": "布加勒斯特",
+    "capitalEn": "Bucharest",
+    "lat": 44.4268,
+    "lng": 26.1025,
+    "intro": "特兰西瓦尼亚吸血鬼城堡传说、世界最美盘山公路之一与中世纪古镇锡比乌。",
+    "details": "罗马尼亚远比传闻更迷人：布朗城堡与佩莱什城堡美轮美奂，锡吉什瓦拉与锡比乌完整保存中世纪风貌，喀尔巴阡山脉间的Transfăgărășan公路宛如盘踞云端的巨龙。消费极低、自然风光原始壮阔，适合自驾探索。",
+    "score": {
+      "overall": 8.2,
+      "scenery": 8.7,
+      "culture": 8.5,
+      "value": 9.1,
+      "food": 7.9,
+      "transitEase": 7.3
+    },
+    "archetype": "风景与人文兼备",
+    "avgDailyBudgetRmb": 290,
+    "visaForChinaPassport": {
+      "type": "贴纸签",
+      "summary": "已加入申根区，持任意有效申根签证即可入境畅行。"
+    },
+    "wuhanAccess": {
+      "intro": "经伊斯坦布尔、多哈或欧洲枢纽转机前往布加勒斯特。",
+      "details": "可经伊斯坦布尔IST、法兰克福FRA、慕尼黑MUC或多哈DOH衔接布加勒斯特OTP，全程约14-18小时。",
+      "flightHours": "约14-18小时",
+      "roundTripRmbRange": [
+        4500,
+        7900
+      ],
+      "transferHubs": [
+        "伊斯坦布尔",
+        "多哈",
+        "法兰克福",
+        "巴黎"
+      ]
+    },
+    "seasons": {
+      "bestSeason": "6-10月",
+      "spring": {
+        "intro": "草甸花开、古镇清新，适合人文环线。",
+        "details": "4-5月注意Transfăgărășan高海拔公路仍大雪封闭，一般6月底全线通车。"
+      },
+      "summer": {
+        "intro": "全景盘山公路开放，山区避暑体验极佳。",
+        "details": "7-8月平原偏热但特兰西瓦尼亚森林凉爽，自驾风光震撼。"
+      },
+      "autumn": {
+        "intro": "喀尔巴阡山秋色层林尽染，城堡笼罩薄雾。",
+        "details": "9-10月是全年最出片的童话哥特氛围期。"
+      },
+      "winter": {
+        "intro": "积雪覆盖佩莱什城堡极具冬日电影感。",
+        "details": "11-2月干冷（-5至4°C），部分山路封闭。"
+      }
+    },
+    "simSummary": "Orange/Vodafone/Digi卡或欧盟eSIM约5-10欧/数十GB，欧洲最便宜流量之一。",
+    "foreignerRestrictionsSummary": "使用列伊货币，自驾须买电子Rovinieta高速费；喀尔巴阡山路棕熊活跃，严禁下车投喂或接近；铁路较慢，跨城租车或大巴更省时。",
+    "planSlugs": [],
+    "imageQuery": "Romania Peles Castle Bran Castle Transfagarasan Sibiu",
+    "referenceUrl": "https://zh.wikivoyage.org/wiki/Romania"
+  },
+  {
+    "iso2": "SK",
+    "nameZh": "斯洛伐克",
+    "nameEn": "Slovakia",
+    "continent": "Europe",
+    "capitalZh": "布拉迪斯拉发",
+    "capitalEn": "Bratislava",
+    "lat": 48.1486,
+    "lng": 17.1077,
+    "intro": "距离维也纳仅1小时的多瑙河小城，以及高塔特拉山脉和众多古堡废墟。",
+    "details": "斯洛伐克常常作为奥地利维也纳与匈牙利布达佩斯之间的轻松中转站，布拉迪斯拉发小巧精致、雕塑俏皮，东部斯皮什城堡和高塔特拉山国家公园则拥有丝毫不逊西欧的徒步雪山风光，消费非常亲民。",
+    "score": {
+      "overall": 8.0,
+      "scenery": 8.5,
+      "culture": 8.0,
+      "value": 8.9,
+      "food": 7.7,
+      "transitEase": 8.4
+    },
+    "archetype": "风景与人文兼备",
+    "avgDailyBudgetRmb": 340,
+    "visaForChinaPassport": {
+      "type": "贴纸签",
+      "summary": "属申根区，持任意有效申根签证即可从维也纳或布达佩斯轻松乘车/游船进入。"
+    },
+    "wuhanAccess": {
+      "intro": "飞维也纳后乘1小时大巴或火车直达布拉迪斯拉发最便捷。",
+      "details": "武汉经京沪或迪拜/多哈飞维也纳VIE（约13-16小时），机场门口就有每半小时一班的跨国大巴直达市区。",
+      "flightHours": "约14-18小时",
+      "roundTripRmbRange": [
+        4500,
+        7900
+      ],
+      "transferHubs": [
+        "维也纳",
+        "布达佩斯",
+        "北京首都"
+      ]
+    },
+    "seasons": {
+      "bestSeason": "5-9月",
+      "spring": {
+        "intro": "老城阳光柔和、古堡山野清幽。",
+        "details": "4-5月气温10-20°C，适合维也纳一日游或周边城堡。"
+      },
+      "summer": {
+        "intro": "高塔特拉山冰川湖徒步黄金季。",
+        "details": "6-8月日均16-26°C，非常适合避暑登山。"
+      },
+      "autumn": {
+        "intro": "喀尔巴阡秋叶与城堡群相互映衬。",
+        "details": "9-10月秋高气爽，游客稀少。"
+      },
+      "winter": {
+        "intro": "塔特拉山滑雪场性价比高，圣诞氛围纯粹。",
+        "details": "12-2月干冷有雪（-3至3°C），注意防滑保暖。"
+      }
+    },
+    "simSummary": "Orange/Telekom/O2卡或欧盟eSIM通用，约10-15欧。",
+    "foreignerRestrictionsSummary": "使用欧元；上高速必须买电子eznámka贴纸；高塔特拉山部分高海拔步道在11月至次年6月季节性封闭保护生态。",
+    "planSlugs": [],
+    "imageQuery": "Slovakia Bratislava Castle High Tatras Spis Castle",
+    "referenceUrl": "https://zh.wikivoyage.org/wiki/Slovakia"
+  },
+  {
+    "iso2": "EE",
+    "nameZh": "爱沙尼亚",
+    "nameEn": "Estonia",
+    "continent": "Europe",
+    "capitalZh": "塔林",
+    "capitalEn": "Tallinn",
+    "lat": 59.437,
+    "lng": 24.7536,
+    "intro": "波罗的海保存最完好的中世纪童话城墙老街，也是数字化程度极高的北欧感科技小国。",
+    "details": "塔林老城尖顶林立、鹅卵石蜿蜒，乘跨海渡轮2小时即可衔接芬兰赫尔辛基，非常适合一并规划。城外拉赫马国家公园湿地栈道幽静清冽，整体物价低于芬兰且数字化服务与英语普及率极高。",
+    "score": {
+      "overall": 8.4,
+      "scenery": 8.3,
+      "culture": 8.8,
+      "value": 8.2,
+      "food": 7.6,
+      "transitEase": 8.9
+    },
+    "archetype": "人文为主",
+    "avgDailyBudgetRmb": 450,
+    "visaForChinaPassport": {
+      "type": "贴纸签",
+      "summary": "属申根区，持任意有效申根签证即可从赫尔辛基乘渡轮或航空直达。"
+    },
+    "wuhanAccess": {
+      "intro": "先飞芬兰赫尔辛基，再乘2小时跨海游轮或短途航班抵达塔林最省力。",
+      "details": "武汉经京沪港飞赫尔辛基HEL（约13-16小时），码头乘Tallink/Viking Line渡轮即可横渡芬兰湾入塔林。",
+      "flightHours": "约15-19小时",
+      "roundTripRmbRange": [
+        4800,
+        8600
+      ],
+      "transferHubs": [
+        "赫尔辛基",
+        "斯德哥尔摩",
+        "法兰克福"
+      ]
+    },
+    "seasons": {
+      "bestSeason": "5-9月",
+      "spring": {
+        "intro": "冰雪初融、游客渐回，老城清透安静。",
+        "details": "4-5月气温6-16°C，非常适合漫步城墙观景台。"
+      },
+      "summer": {
+        "intro": "白夜近在眼前，中世纪集市与海岛最生动。",
+        "details": "6-8月均温15-23°C，极度舒适凉爽。"
+      },
+      "autumn": {
+        "intro": "泥炭沼泽森林转金红，摄影氛围绝佳。",
+        "details": "9-10月风渐大但景色浓郁。"
+      },
+      "winter": {
+        "intro": "塔林圣诞集市曾获评欧洲最美之一。",
+        "details": "12-2月严寒（-6至0°C），积雪红顶老城极其梦幻。"
+      }
+    },
+    "simSummary": "Telia/Elisa/Tele2预付卡或欧盟eSIM约5-10欧，全国免费Wi-Fi覆盖极广。",
+    "foreignerRestrictionsSummary": "刷卡/手机非接触支付极度普及；中世纪石板路拖大箱不便；冬季早晚路面结冰注意穿防滑鞋。",
+    "planSlugs": [],
+    "imageQuery": "Estonia Tallinn Old Town medieval roofs",
+    "referenceUrl": "https://zh.wikivoyage.org/wiki/Estonia"
+  },
+  {
+    "iso2": "LV",
+    "nameZh": "拉脱维亚",
+    "nameEn": "Latvia",
+    "continent": "Europe",
+    "capitalZh": "里加",
+    "capitalEn": "Riga",
+    "lat": 56.9496,
+    "lng": 24.1052,
+    "intro": "新艺术建筑博物馆之都里加、波罗的海白色松林海滩与锡古尔达枫叶城堡。",
+    "details": "拉脱维亚地处波罗的海三国核心，里加拥有全欧最密集的新艺术派立面建筑群与热闹中央市场，周边尤尔马拉海滩及“拉脱维亚瑞士”锡古尔达河谷赏秋堪称绝唱。物价亲民，适合波罗的海三国一路巴士串联。",
+    "score": {
+      "overall": 8.1,
+      "scenery": 8.2,
+      "culture": 8.5,
+      "value": 8.6,
+      "food": 7.6,
+      "transitEase": 8.5
+    },
+    "archetype": "风景与人文兼备",
+    "avgDailyBudgetRmb": 380,
+    "visaForChinaPassport": {
+      "type": "贴纸签",
+      "summary": "属申根区，持任意有效申根签证即可入境。"
+    },
+    "wuhanAccess": {
+      "intro": "经赫尔辛基、法兰克福、伊斯坦布尔或北京转机抵达里加。",
+      "details": "可经HEL/FRA/IST接波罗的海航空赴里加RIX，或与塔林、维尔纽斯之间搭Lux Express豪华巴士（约4小时）。",
+      "flightHours": "约14-19小时",
+      "roundTripRmbRange": [
+        4800,
+        8600
+      ],
+      "transferHubs": [
+        "赫尔辛基",
+        "法兰克福",
+        "伊斯坦布尔"
+      ]
+    },
+    "seasons": {
+      "bestSeason": "5-9月 / 10月初(赏秋)",
+      "spring": {
+        "intro": "河畔樱花与新艺术老街沐浴柔光。",
+        "details": "4-5月气温8-17°C，适合城中漫步。"
+      },
+      "summer": {
+        "intro": "尤尔马拉松林海滩避暑旺季，日照超长。",
+        "details": "6-8月日均15-24°C，音乐氛围极佳。"
+      },
+      "autumn": {
+        "intro": "锡古尔达河谷层林尽染堪称波罗的海秋色之最。",
+        "details": "9月底至10月中红黄交错，风景惊艳。"
+      },
+      "winter": {
+        "intro": "里加老城圣诞氛围温暖，但白昼极短。",
+        "details": "12-2月湿冷有雪（-5至1°C）。"
+      }
+    },
+    "simSummary": "LMT/Tele2/Bite预付卡或欧盟eSIM约5-10欧，报刊亭Narvesen可购。",
+    "foreignerRestrictionsSummary": "使用欧元，刷卡便利；波罗的海国家冬季严寒路面易滑；注意机场打车尽量用Bolt应用防宰客。",
+    "planSlugs": [],
+    "imageQuery": "Latvia Riga Old Town Art Nouveau Sigulda autumn",
+    "referenceUrl": "https://zh.wikivoyage.org/wiki/Latvia"
+  },
+  {
+    "iso2": "LT",
+    "nameZh": "立陶宛",
+    "nameEn": "Lithuania",
+    "continent": "Europe",
+    "capitalZh": "维尔纽斯",
+    "capitalEn": "Vilnius",
+    "lat": 54.6872,
+    "lng": 25.2797,
+    "intro": "巴洛克老城与“独立艺术家共和国”、湖心特拉凯红砖城堡与奇特震撼的十字架山。",
+    "details": "立陶宛拥有欧洲面积最大的巴洛克风格老城之一，维尔纽斯的对岸共和国Užupis充满创意幽默，郊外特拉凯湖心城堡如浮在碧波之上的油画，库尔斯沙嘴与十字架山极具视觉冲击力。物价在欧元区极其友好。",
+    "score": {
+      "overall": 8.2,
+      "scenery": 8.3,
+      "culture": 8.6,
+      "value": 8.7,
+      "food": 7.7,
+      "transitEase": 8.4
+    },
+    "archetype": "人文与体验兼备",
+    "avgDailyBudgetRmb": 360,
+    "visaForChinaPassport": {
+      "type": "贴纸签",
+      "summary": "属申根区，持其他申根国签发的有效签证即可轻松陆路或航空进入。"
+    },
+    "wuhanAccess": {
+      "intro": "经赫尔辛基、法兰克福、华沙或伊斯坦布尔转机赴维尔纽斯。",
+      "details": "也可飞华沙或里加后乘Lux Express跨国巴士抵达维尔纽斯，全程飞行含转机约14-19小时。",
+      "flightHours": "约14-19小时",
+      "roundTripRmbRange": [
+        4800,
+        8600
+      ],
+      "transferHubs": [
+        "华沙",
+        "赫尔辛基",
+        "法兰克福",
+        "伊斯坦布尔"
+      ]
+    },
+    "seasons": {
+      "bestSeason": "5-9月",
+      "spring": {
+        "intro": "特拉凯湖解冻映翠，城市清幽舒适。",
+        "details": "4-5月气温8-18°C，适合古城探访。"
+      },
+      "summer": {
+        "intro": "热气球飘过维尔纽斯上空，库尔斯沙嘴阳光宜人。",
+        "details": "6-8月日均15-24°C，全年最适宜户外。"
+      },
+      "autumn": {
+        "intro": "红砖古堡倒映彩林，光影极具古典韵味。",
+        "details": "9-10月人少景美，住宿性价比突出。"
+      },
+      "winter": {
+        "intro": "冰封湖面与雪中城堡安静纯粹。",
+        "details": "12-2月干冷（-6至1°C），白昼短注意防寒。"
+      }
+    },
+    "simSummary": "Telia/Bitė/Tele2预付卡或欧盟eSIM约5-10欧，便利店易购。",
+    "foreignerRestrictionsSummary": "使用欧元，刷卡普及；特拉凯湖夏可划船冬可冰上行走需听从安全提示；跨境大巴留意护照查验。",
+    "planSlugs": [],
+    "imageQuery": "Lithuania Vilnius Old Town Trakai Castle Hill of Crosses",
+    "referenceUrl": "https://zh.wikivoyage.org/wiki/Lithuania"
+  },
+  {
+    "iso2": "MT",
+    "nameZh": "马耳他",
+    "nameEn": "Malta",
+    "continent": "Europe",
+    "capitalZh": "瓦莱塔",
+    "capitalEn": "Valletta",
+    "lat": 35.8989,
+    "lng": 14.5146,
+    "intro": "地中海心脏的蜂蜜色骑士堡垒群、蓝湖玻璃水与全年超过300天的灿烂阳光。",
+    "details": "马耳他虽为弹丸岛国却历史纵深极厚，首都瓦莱塔整城列为世界遗产，圣约翰大教堂金碧辉煌，三蓝景观中的蓝湖和蓝洞海水澄澈见底。官方语言含英语，整体消费温和，冬暖夏长，既适合欧洲暖冬旅行又适合学潜水与跳岛。",
+    "score": {
+      "overall": 8.6,
+      "scenery": 8.9,
+      "culture": 8.7,
+      "value": 8.0,
+      "food": 8.1,
+      "transitEase": 8.2
+    },
+    "archetype": "风景与人文兼备",
+    "avgDailyBudgetRmb": 490,
+    "visaForChinaPassport": {
+      "type": "贴纸签",
+      "summary": "属申根区，持有效申根签证即可从欧洲各地低价航空直飞入境。"
+    },
+    "wuhanAccess": {
+      "intro": "经罗马、法兰克福、伊斯坦布尔或迪拜转机飞往马耳他最方便。",
+      "details": "武汉经京沪或中东飞罗马FCO/伊斯坦布尔IST/法兰克福FRA后再转1.5-2.5小时短途航班抵MLA，全程约15-20小时。",
+      "flightHours": "约15-20小时",
+      "roundTripRmbRange": [
+        4800,
+        8600
+      ],
+      "transferHubs": [
+        "罗马",
+        "伊斯坦布尔",
+        "法兰克福",
+        "迪拜"
+      ]
+    },
+    "seasons": {
+      "bestSeason": "4-6月 / 9-11月",
+      "spring": {
+        "intro": "满岛绿意野花，蓝洞波平太阳温柔。",
+        "details": "4-5月气温18-24°C，徒步古堡与沿海悬崖绝佳。"
+      },
+      "summer": {
+        "intro": "科米诺蓝湖浮潜巅峰，但极度暴晒干热。",
+        "details": "7-8月常达32-36°C，蓝湖游船爆满需抢早班。"
+      },
+      "autumn": {
+        "intro": "海温依然舒适，游客趋缓且降雨仍少。",
+        "details": "9-10月均温21-27°C，潜水及文化漫游黄金窗口。"
+      },
+      "winter": {
+        "intro": "欧洲顶级避寒地，阳光充沛绿草如茵。",
+        "details": "12-2月日均12-16°C，适合古城探秘与海边徒步。"
+      }
+    },
+    "simSummary": "Epic/GO/Melita游客卡或欧盟eSIM约10-15欧，机场与街头易购。",
+    "foreignerRestrictionsSummary": "英式右舵靠左行驶且街道坡陡极窄，公交网发达但高峰易堵；使用英标三脚插座；蓝湖旺季已推行预约控流提示。",
+    "planSlugs": [],
+    "imageQuery": "Malta Valletta skyline Blue Lagoon Gozo",
+    "referenceUrl": "https://zh.wikivoyage.org/wiki/Malta"
+  },
+  {
+    "iso2": "AD",
+    "nameZh": "安道尔",
+    "nameEn": "Andorra",
+    "continent": "Europe",
+    "capitalZh": "安道尔城",
+    "capitalEn": "Andorra la Vella",
+    "lat": 42.5063,
+    "lng": 1.5218,
+    "intro": "隐藏在比利牛斯山脊上的免税袖珍公国，冬季滑雪天堂与夏季高山湖徒步秘境。",
+    "details": "安道尔夹在西班牙与法国之间，没有机场和火车，正因如此保留了壮阔纯净的比利牛斯山谷、古老石屋教堂、巨大温泉水疗中心Caldea和免税购物街。非常适合从巴塞罗那出发安排2天1夜山间自驾或大巴之旅。",
+    "score": {
+      "overall": 7.9,
+      "scenery": 8.8,
+      "culture": 7.4,
+      "value": 7.8,
+      "food": 7.7,
+      "transitEase": 7.2
+    },
+    "archetype": "风景为主",
+    "avgDailyBudgetRmb": 520,
+    "visaForChinaPassport": {
+      "type": "贴纸签",
+      "summary": "安道尔本身无独立签证，但必须持两次或多次有效申根签证（因需出申根再返西/法，单次申根无法再次入境西法！）。"
+    },
+    "wuhanAccess": {
+      "intro": "先从武汉转机飞往巴塞罗那或图卢兹，再搭直达大巴3小时入山。",
+      "details": "武汉经京沪或迪拜/多哈飞巴塞罗那BCN（约14-18小时），机场及市区有高频直达巴士往返安道尔城。",
+      "flightHours": "约17-21小时",
+      "roundTripRmbRange": [
+        4600,
+        8200
+      ],
+      "transferHubs": [
+        "巴塞罗那",
+        "图卢兹"
+      ]
+    },
+    "seasons": {
+      "bestSeason": "12-3月(滑雪) / 6-9月(徒步)",
+      "spring": {
+        "intro": "融雪季山地清幽，免税购物与温泉正舒适。",
+        "details": "4-5月滑雪场陆续收尾，高山步道部分尚有残雪。"
+      },
+      "summer": {
+        "intro": "避开西班牙酷暑的高山清凉徒步乐园。",
+        "details": "6-9月均温14-24°C，高山冰川湖与缆车风景极佳。"
+      },
+      "autumn": {
+        "intro": "比利牛斯山彩林斑斓、空气凛冽通透。",
+        "details": "10月风景极美且住宿非常实惠。"
+      },
+      "winter": {
+        "intro": "南欧规模最大的滑雪胜地Grandvalira开板。",
+        "details": "12-3月雪质优良、阳光充足，吸引全欧滑雪客。"
+      }
+    },
+    "simSummary": "Andorra Telecom本地卡或慎用欧盟漫游（安道尔非欧盟！），避免产生天价漫游费。",
+    "foreignerRestrictionsSummary": "务必确认持两次或多次申根签，且欧盟漫游流量包在安道尔大多无效（建议离线地图或关闭漫游）；跨境免税品携带额有上限。",
+    "planSlugs": [],
+    "imageQuery": "Andorra Pyrenees mountains Andorra la Vella",
+    "referenceUrl": "https://zh.wikivoyage.org/wiki/Andorra"
+  },
+  {
+    "iso2": "MC",
+    "nameZh": "摩纳哥",
+    "nameEn": "Monaco",
+    "continent": "Europe",
+    "capitalZh": "摩纳哥城",
+    "capitalEn": "Monaco",
+    "lat": 43.7384,
+    "lng": 7.4246,
+    "intro": "悬崖上的地中海超级游艇港、蒙特卡洛宫殿赌场与F1最传奇街道赛弯道。",
+    "details": "摩纳哥面积仅2平方公里，却是全球富豪密度最高的微国家。蔚蓝海岸的悬崖花园、王宫换岗、海洋博物馆及蒙特卡洛歌剧院极具戏剧张力。从法国尼斯乘TER小火车或公交半小时即达，一日漫步打卡即可领略极致奢华景观。",
+    "score": {
+      "overall": 8.0,
+      "scenery": 8.7,
+      "culture": 7.9,
+      "value": 4.9,
+      "food": 8.1,
+      "transitEase": 9.2
+    },
+    "archetype": "体验为主",
+    "avgDailyBudgetRmb": 1200,
+    "visaForChinaPassport": {
+      "type": "贴纸签",
+      "summary": "虽非独立欧盟国，但与申根区无缝连通，持任意有效申根签证即可从法国直接进入。"
+    },
+    "wuhanAccess": {
+      "intro": "飞法国尼斯后乘30分钟海景火车或大巴直达摩纳哥。",
+      "details": "武汉经巴黎、北京、上海或迪拜飞尼斯NCE（约14-18小时），换乘TER海景列车25分钟直达摩纳哥蒙特卡洛站。",
+      "flightHours": "约15-19小时",
+      "roundTripRmbRange": [
+        4700,
+        8300
+      ],
+      "transferHubs": [
+        "巴黎",
+        "尼斯",
+        "迪拜"
+      ]
+    },
+    "seasons": {
+      "bestSeason": "4-6月 / 9-10月",
+      "spring": {
+        "intro": "花园繁花满山，5月F1大奖赛轰鸣沸腾全城。",
+        "details": "若不专程看F1请避开5月下旬赛事周，否则住宿与交通全面翻倍。"
+      },
+      "summer": {
+        "intro": "蔚蓝海岸巅峰阳光，游艇港派对云集。",
+        "details": "7-8月酷热暴晒（25-31°C），适合傍晚散步与打卡港湾夜景。"
+      },
+      "autumn": {
+        "intro": "阳光温和、人流舒缓，王宫观海视野通透。",
+        "details": "9-10月体验最为优雅从容。"
+      },
+      "winter": {
+        "intro": "地中海难得的温和暖冬，圣诞灯饰奢华。",
+        "details": "12-2月日均9-14°C，晴天率高，适合半日快闪。"
+      }
+    },
+    "simSummary": "摩纳哥使用Monaco Telecom，部分欧盟漫游卡已纳入或仅限高价套餐，入城留意短信资费提醒。",
+    "foreignerRestrictionsSummary": "强烈建议当日往返住尼斯以节省高昂住宿；进入蒙特卡洛赌场需出示护照原件并遵循正装礼仪；注意手机流量避免误触非欧盟高额漫游。",
+    "planSlugs": [],
+    "imageQuery": "Monaco Monte Carlo harbor superyachts Riviera",
+    "referenceUrl": "https://zh.wikivoyage.org/wiki/Monaco"
+  },
+  {
+    "iso2": "LI",
+    "nameZh": "列支敦士登",
+    "nameEn": "Liechtenstein",
+    "continent": "Europe",
+    "capitalZh": "瓦杜兹",
+    "capitalEn": "Vaduz",
+    "lat": 47.141,
+    "lng": 9.5209,
+    "intro": "莱茵河谷旁的阿尔卑斯童话邮票王国，瓦杜兹城堡俯瞰整座宁静山城。",
+    "details": "列支敦士登夹在瑞士和奥地利之间，是全球少有的双重内陆袖珍公国。以精美邮票、山巅王室城堡、葡萄酒庄和阿尔卑斯徒步小径闻名，游客服务中心还可花几瑞郎盖一枚纪念护照章。最适合从苏黎世一日游顺路打卡。",
+    "score": {
+      "overall": 7.6,
+      "scenery": 8.6,
+      "culture": 7.4,
+      "value": 5.5,
+      "food": 7.3,
+      "transitEase": 8.8
+    },
+    "archetype": "风景为主",
+    "avgDailyBudgetRmb": 1050,
+    "visaForChinaPassport": {
+      "type": "贴纸签",
+      "summary": "属申根区，持有效申根签证即可从瑞士或奥地利乘LIEmobil公交直接进入。"
+    },
+    "wuhanAccess": {
+      "intro": "经苏黎世或维也纳转火车加公交2小时内即达瓦杜兹。",
+      "details": "武汉飞苏黎世ZRH（约13-17小时）后乘SBB火车至Sargans站再换乘LIEmobil 11路巴士半小时直抵瓦杜兹。",
+      "flightHours": "约15-19小时",
+      "roundTripRmbRange": [
+        4700,
+        8400
+      ],
+      "transferHubs": [
+        "苏黎世",
+        "维也纳",
+        "慕尼黑"
+      ]
+    },
+    "seasons": {
+      "bestSeason": "5-9月",
+      "spring": {
+        "intro": "山谷绿草与雪峰相映，幽静悠然。",
+        "details": "4-5月适合散步瓦杜兹与酒庄品饮。"
+      },
+      "summer": {
+        "intro": "马尔本山间徒步清凉宜人。",
+        "details": "6-8月均温14-24°C，全境缆车开放。"
+      },
+      "autumn": {
+        "intro": "莱茵河谷葡萄园转金，气候舒爽。",
+        "details": "9-10月秋色绝美。"
+      },
+      "winter": {
+        "intro": "马尔本小型滑雪场适合家庭玩雪。",
+        "details": "12-2月湿冷有雪（-2至4°C），瓦杜兹街头清冷安静。"
+      }
+    },
+    "simSummary": "通用瑞士网络信号，绝大多数廉价欧盟eSIM不含瑞士/列支敦士登漫游需留意。",
+    "foreignerRestrictionsSummary": "使用瑞士法郎、物价同瑞士一样高昂；瓦杜兹城堡为王室私邸不对外开放；注意瑞士通票大多可覆盖进出列国的公交段。",
+    "planSlugs": [],
+    "imageQuery": "Liechtenstein Vaduz Castle Alps valley",
+    "referenceUrl": "https://zh.wikivoyage.org/wiki/Liechtenstein"
+  },
+  {
+    "iso2": "SM",
+    "nameZh": "圣马力诺",
+    "nameEn": "San Marino",
+    "continent": "Europe",
+    "capitalZh": "圣马力诺市",
+    "capitalEn": "San Marino",
+    "lat": 43.9424,
+    "lng": 12.4578,
+    "intro": "屹立于蒂塔诺山巅的世界上最古老共和国，三座中世纪石塔俯瞰整片亚得里亚海岸。",
+    "details": "圣马力诺完全被意大利包围，是悬在山脊上的云端古堡国。沿着石墙步道串连瓜伊塔等三座古塔，日落时分云海与远方海平线齐飞，还可在旅游局花5欧加盖纪念入境章。通常从意大利里米尼或博洛尼亚安排半日/一日顺路游。",
+    "score": {
+      "overall": 7.9,
+      "scenery": 8.6,
+      "culture": 8.2,
+      "value": 8.0,
+      "food": 8.2,
+      "transitEase": 8.1
+    },
+    "archetype": "风景与人文兼备",
+    "avgDailyBudgetRmb": 480,
+    "visaForChinaPassport": {
+      "type": "贴纸签",
+      "summary": "与意大利无缝衔接，无独立边检，持有效申根签证即可自由进入。"
+    },
+    "wuhanAccess": {
+      "intro": "先飞意大利博洛尼亚或罗马，再转火车至里米尼搭直达巴士上山。",
+      "details": "由里米尼Rimini火车站门口搭乘Bonelli国际接驳大巴约50分钟直达山城入口。",
+      "flightHours": "约15-20小时",
+      "roundTripRmbRange": [
+        4500,
+        7900
+      ],
+      "transferHubs": [
+        "罗马",
+        "博洛尼亚",
+        "米兰"
+      ]
+    },
+    "seasons": {
+      "bestSeason": "4-6月 / 9-10月",
+      "spring": {
+        "intro": "山谷青翠、视野清澈，远眺大海无霾。",
+        "details": "4-5月气温13-22°C，漫步石塔不晒。"
+      },
+      "summer": {
+        "intro": "海边避暑客上山打卡高峰。",
+        "details": "7-8月白天暴晒但海拔较高早晚略凉。"
+      },
+      "autumn": {
+        "intro": "云雾与金黄田野交织，夕阳极其浪漫。",
+        "details": "9-10月人流少、出片率最高。"
+      },
+      "winter": {
+        "intro": "淡季安静古朴，偶有薄雪覆塔顶。",
+        "details": "12-2月湿冷风大（2-8°C），注意保暖防滑。"
+      }
+    },
+    "simSummary": "通用意大利TIM/Vodafone信号及所有欧盟漫游流量卡。",
+    "foreignerRestrictionsSummary": "全境使用欧元且无独立货币；山城陡坡极多，拖箱不便且禁止外部机动车驶入核心古城；缆车天气大风时可能停运。",
+    "planSlugs": [],
+    "imageQuery": "San Marino Guaita Tower Mount Titano sunset",
+    "referenceUrl": "https://zh.wikivoyage.org/wiki/San_Marino"
+  },
+  {
+    "iso2": "VA",
+    "nameZh": "梵蒂冈",
+    "nameEn": "Vatican City",
+    "continent": "Europe",
+    "capitalZh": "梵蒂冈城",
+    "capitalEn": "Vatican City",
+    "lat": 41.9022,
+    "lng": 12.4539,
+    "intro": "世界最小的主权国家，却浓缩了圣彼得大教堂、西斯廷礼拜堂与文艺复兴艺术之巅。",
+    "details": "梵蒂冈位于罗马城中心西岸，占地仅0.44平方公里，却藏着米开朗基罗《创世纪》、拉斐尔《雅典学院》与宏伟无匹的圣彼得广场穹顶。无需长途迁移，与罗马行程天然融合，是一生必访的文化艺术圣地。",
+    "score": {
+      "overall": 9.3,
+      "scenery": 8.4,
+      "culture": 10.0,
+      "value": 8.4,
+      "food": 8.0,
+      "transitEase": 9.5
+    },
+    "archetype": "人文为主",
+    "avgDailyBudgetRmb": 620,
+    "visaForChinaPassport": {
+      "type": "贴纸签",
+      "summary": "无独立边检与签证，持有效申根签证从罗马步行穿过圣彼得广场白线即入。"
+    },
+    "wuhanAccess": {
+      "intro": "随罗马行程直达，从武汉飞罗马FCO后乘地铁A线Ottaviano站即抵。",
+      "details": "与意大利完全一致，经京沪穗或迪拜/多哈飞罗马约13-17小时，梵蒂冈位于罗马市区内无需二次长途交通。",
+      "flightHours": "约13-17小时",
+      "roundTripRmbRange": [
+        4400,
+        7800
+      ],
+      "transferHubs": [
+        "罗马",
+        "上海浦东",
+        "北京首都"
+      ]
+    },
+    "seasons": {
+      "bestSeason": "4-6月 / 9-10月",
+      "spring": {
+        "intro": "气候舒适，注意避开复活节人潮巅峰。",
+        "details": "4-5月适宜登圣彼得大教堂穹顶眺望罗马。"
+      },
+      "summer": {
+        "intro": "广场极度暴晒且排队最久。",
+        "details": "7-8月务必早鸟预约清晨场并随身补水。"
+      },
+      "autumn": {
+        "intro": "阳光柔和、博物馆观展体验相对最佳。",
+        "details": "9-10月气温舒适，光影洒进教堂极震撼。"
+      },
+      "winter": {
+        "intro": "全年最清净时段，圣诞广场氛围神圣。",
+        "details": "12-2月湿冷但排队短，注意周一闭馆等时间变动。"
+      }
+    },
+    "simSummary": "直接使用意大利电话卡/欧盟eSIM即可覆盖。",
+    "foreignerRestrictionsSummary": "入圣彼得大教堂与西斯廷礼拜堂必须衣着端庄（严禁露肩、超短裙/裤）；西斯廷礼拜堂内严格禁拍照与大声喧哗；梵蒂冈博物馆门票务必提前数周官网预约，周日通常闭馆。",
+    "planSlugs": [],
+    "imageQuery": "Vatican City St Peter's Basilica Square Sistine Chapel",
+    "referenceUrl": "https://zh.wikivoyage.org/wiki/Vatican_City"
+  },
+  {
+    "iso2": "RU",
+    "nameZh": "俄罗斯",
+    "nameEn": "Russia",
+    "continent": "Europe",
+    "capitalZh": "莫斯科",
+    "capitalEn": "Moscow",
+    "lat": 55.7558,
+    "lng": 37.6173,
+    "intro": "武汉直飞约9小时即可踏上的欧亚巨头，红场穹顶、圣彼得堡冬宫与摩尔曼斯克极光兼备。",
+    "details": "俄罗斯跨越11个时区，莫斯科克里姆林宫与华丽地铁、圣彼得堡冬宫夏宫、贝加尔湖蓝冰与北极圈摩尔曼斯克追极光构成极富张力的景观谱系。随着中俄互行便利免签政策落地（至2027年底），从武汉南航直飞莫斯科极为省心且整体消费极具性价比。",
+    "score": {
+      "overall": 8.8,
+      "scenery": 9.3,
+      "culture": 9.3,
+      "value": 8.7,
+      "food": 7.6,
+      "transitEase": 8.2
+    },
+    "archetype": "风景与人文兼备",
+    "avgDailyBudgetRmb": 420,
+    "visaForChinaPassport": {
+      "type": "免签",
+      "summary": "2025年12月起实施临时免签政策并已延长至2027年12月31日！中国普通护照可免签赴俄旅游/商务停留不超过30天（出发前请核验最新延长期限）。"
+    },
+    "wuhanAccess": {
+      "intro": "武汉天河机场直飞莫斯科谢列梅捷沃机场，中部最快捷洲际航线之一。",
+      "details": "南航执飞武汉WUH—莫斯科SVO直飞航班（约9小时），亦可经北京/上海/哈尔滨/成都中转至莫斯科或圣彼得堡，价格往往十分亲民。",
+      "flightHours": "约9小时(直飞) / 12-16小时(中转)",
+      "roundTripRmbRange": [
+        2800,
+        5600
+      ],
+      "transferHubs": [
+        "武汉直飞",
+        "北京首都",
+        "上海浦东",
+        "哈尔滨"
+      ]
+    },
+    "seasons": {
+      "bestSeason": "6-9月(金秋白夜) / 1-3月(蓝冰极光)",
+      "spring": {
+        "intro": "冰雪消融期略显泥泞，但机票酒店最便宜。",
+        "details": "4-5月气温回升、5月底圣彼得堡逐步进入夏季喷泉期。"
+      },
+      "summer": {
+        "intro": "6月圣彼得堡白夜浪漫，气温清凉避暑。",
+        "details": "6-8月日均15-24°C，夏宫喷泉全开，最适合经典双城游。"
+      },
+      "autumn": {
+        "intro": "9月底金秋叶落，莫斯科与金环小镇如油画。",
+        "details": "气候微凉干爽，游客少于暑期。"
+      },
+      "winter": {
+        "intro": "摩尔曼斯克极光与贝加尔湖蓝冰巅峰旺季。",
+        "details": "1-3月初贝加尔湖冰层厚达1米呈现翡翠蓝冰奇观，气温常在-15至-30°C需极寒装备。"
+      }
+    },
+    "simSummary": "MTS/MegaFon/Beeline当地卡约300-600卢布，但2025年起外国手机号实名购卡需办SNILS及生物识别核验手续较繁琐，建议提前备好漫游流量包或合规eSIM。",
+    "foreignerRestrictionsSummary": "受国际结算影响中国Visa/Mastercard及银联多无法使用，务必携带足额现金（人民币或新钞美元/欧元）到当地兑换卢布，也可关注俄罗斯本地借记卡办理；Google Maps公交与部分境外App受限，推荐下载Yandex Maps/Yandex Go打车。",
+    "planSlugs": [],
+    "imageQuery": "Russia Moscow Red Square Saint Petersburg Lake Baikal blue ice",
+    "referenceUrl": "https://zh.wikivoyage.org/wiki/Russia"
+  },
+  {
+    "iso2": "BY",
+    "nameZh": "白俄罗斯",
+    "nameEn": "Belarus",
+    "continent": "Europe",
+    "capitalZh": "明斯克",
+    "capitalEn": "Minsk",
+    "lat": 53.9006,
+    "lng": 27.559,
+    "intro": "中国护照免签可达的东欧干净花园国度，米尔红砖城堡与浓厚苏联复古建筑。",
+    "details": "白俄罗斯街道洁净整齐、治安良好，明斯克独立大道展现气势恢宏的斯大林式新古典建筑，郊外米尔城堡和涅斯维日宫殿均为世界文化遗产。物价低廉、对中国游客友好，适合与俄罗斯连线。",
+    "score": {
+      "overall": 7.6,
+      "scenery": 7.6,
+      "culture": 8.0,
+      "value": 9.1,
+      "food": 7.6,
+      "transitEase": 7.6
+    },
+    "archetype": "人文为主",
+    "avgDailyBudgetRmb": 260,
+    "visaForChinaPassport": {
+      "type": "免签",
+      "summary": "中白互免普通护照签证！单次停留不超过30天，一年内累计不超过90天。"
+    },
+    "wuhanAccess": {
+      "intro": "经北京直飞明斯克或先乘武汉直飞莫斯科再转短途航班/夜火车。",
+      "details": "国航有北京—明斯克MSQ航线，也可经武汉直飞莫斯科后转俄航/白俄航约1.5小时或卧铺列车前往，全程约13-17小时。",
+      "flightHours": "约13-17小时",
+      "roundTripRmbRange": [
+        4200,
+        7400
+      ],
+      "transferHubs": [
+        "北京首都",
+        "莫斯科",
+        "伊斯坦布尔"
+      ]
+    },
+    "seasons": {
+      "bestSeason": "5-9月",
+      "spring": {
+        "intro": "公园草坪翠绿，天气舒适宜漫步。",
+        "details": "5月日均10-20°C，适合参观城堡与广场。"
+      },
+      "summer": {
+        "intro": "气候清爽，国家公园与森林湖泊最佳。",
+        "details": "6-8月日均15-24°C，日照漫长。"
+      },
+      "autumn": {
+        "intro": "涅斯维日宫殿公园秋意金黄。",
+        "details": "9-10月初色彩迷人，游人稀少。"
+      },
+      "winter": {
+        "intro": "寒冷干燥多雪，适合体验复古室内剧院。",
+        "details": "11-2月常在-8至0°C，需厚羽绒装备。"
+      }
+    },
+    "simSummary": "A1/MTS/life:)当地预付卡约10-20白俄卢布，机场或营业厅凭护照购买。",
+    "foreignerRestrictionsSummary": "部分欧美信用卡受限，建议备适量银联卡与欧元/美元现金兑换白俄卢布；入境后停留超10天需办理住宿登记；部分政府大楼与边境区禁拍。",
+    "planSlugs": [],
+    "imageQuery": "Belarus Minsk Mir Castle Nesvizh Palace",
+    "referenceUrl": "https://zh.wikivoyage.org/wiki/Belarus"
+  },
+  {
+    "iso2": "MD",
+    "nameZh": "摩尔多瓦",
+    "nameEn": "Moldova",
+    "continent": "Europe",
+    "capitalZh": "基希讷乌",
+    "capitalEn": "Chisinau",
+    "lat": 47.0105,
+    "lng": 28.8638,
+    "intro": "隐藏着全球最大地下酒窖之一与悬崖修道院的东欧极小众葡萄酒秘境。",
+    "details": "摩尔多瓦游客极少、消费低廉，米列什蒂米奇地下酒窖长逾百公里载入吉尼斯纪录，老奥尔海伊岩壁修道院古朴苍茫。适合热爱探索冷门东欧与葡萄酒文化的资深旅行者与罗马尼亚串联。",
+    "score": {
+      "overall": 7.0,
+      "scenery": 7.3,
+      "culture": 7.6,
+      "value": 9.3,
+      "food": 7.7,
+      "transitEase": 6.4
+    },
+    "archetype": "体验为主",
+    "avgDailyBudgetRmb": 230,
+    "visaForChinaPassport": {
+      "type": "电子签",
+      "summary": "可提前在线申请摩尔多瓦eVisa；持有效多次申根签证或欧美居留者亦可按规定免签进入，行前务必复核。"
+    },
+    "wuhanAccess": {
+      "intro": "经伊斯坦布尔、维也纳或罗马尼亚布加勒斯特转机抵达基希讷乌。",
+      "details": "武汉经伊斯坦布尔转机赴基希讷乌RMO最稳定，全程约15-20小时；也可从罗马尼亚雅西陆路巴士入境。",
+      "flightHours": "约15-20小时",
+      "roundTripRmbRange": [
+        4900,
+        8800
+      ],
+      "transferHubs": [
+        "伊斯坦布尔",
+        "维也纳",
+        "布加勒斯特"
+      ]
+    },
+    "seasons": {
+      "bestSeason": "5-6月 / 9-10月",
+      "spring": {
+        "intro": "乡野绿意与阳光温柔，酒庄参访舒适。",
+        "details": "4-5月日均12-22°C，游客极少。"
+      },
+      "summer": {
+        "intro": "葡萄园枝叶茂盛，但内陆略炎热。",
+        "details": "6-8月日均20-30°C，地下酒窖常年阴凉需带外套。"
+      },
+      "autumn": {
+        "intro": "10月初国家葡萄酒节热闹隆重。",
+        "details": "9-10月全年最佳窗口，葡萄丰收风景如画。"
+      },
+      "winter": {
+        "intro": "清冷萧索，仅适合参观室内地下酒庄。",
+        "details": "12-2月常低于0°C。"
+      }
+    },
+    "simSummary": "Orange/Moldcell卡约3-8欧，机场及街边极易购买。",
+    "foreignerRestrictionsSummary": "使用列伊货币，乡间重现金；德涅斯特河沿岸自治地区涉及复杂边境管制及领事保护局限，常规游客建议谨慎避开并关注安全提示。",
+    "planSlugs": [],
+    "imageQuery": "Moldova Orheiul Vechi monastery Milestii Mici winery",
+    "referenceUrl": "https://zh.wikivoyage.org/wiki/Moldova"
+  },
+  {
+    "iso2": "UA",
+    "nameZh": "乌克兰",
+    "nameEn": "Ukraine",
+    "continent": "Europe",
+    "capitalZh": "基辅",
+    "capitalEn": "Kyiv",
+    "lat": 50.4501,
+    "lng": 30.5234,
+    "intro": "金顶修道院、古雅利沃夫咖啡老城与深厚历史底蕴，但当前须以安全预警为先。",
+    "details": "乌克兰曾拥有基辅圣索菲亚大教堂、洞穴修道院与利沃夫古城等灿烂东斯拉夫文明，以及极低的旅行物价。鉴于持续的地区武装冲突，目前中国外交部等持续发布高风险安全提醒，强烈建议暂缓常规观光出行，待局势全面和平恢复后再行规划。",
+    "score": {
+      "overall": 4.5,
+      "scenery": 7.8,
+      "culture": 8.6,
+      "value": 8.5,
+      "food": 7.8,
+      "transitEase": 3.0
+    },
+    "archetype": "人文为主",
+    "avgDailyBudgetRmb": 260,
+    "visaForChinaPassport": {
+      "type": "电子签",
+      "summary": "此前开放电子签与团队免签政策，但受战争局势影响签证与口岸开放高度受限，目前常规赴乌旅游暂不建议。"
+    },
+    "wuhanAccess": {
+      "intro": "民航领空关闭，目前无常规直飞或中转民航航班，仅供未来恢复参考。",
+      "details": "往常经北京/伊斯坦布尔/华沙转机至基辅KBP（约14-18小时）；当前仅可通过波兰/摩尔多瓦等陆路口岸进出且风险极高，非必要切勿前往。",
+      "flightHours": "民航停飞（往常约14-18小时）",
+      "roundTripRmbRange": [
+        4800,
+        8800
+      ],
+      "transferHubs": [
+        "华沙(陆路停运预警)",
+        "伊斯坦布尔"
+      ]
+    },
+    "seasons": {
+      "bestSeason": "暂不建议前往（和平期5-9月最佳）",
+      "spring": {
+        "intro": "和平期基辅栗树花盛开。",
+        "details": "当前安全形势严峻，建议暂缓行程。"
+      },
+      "summer": {
+        "intro": "和平期利沃夫与喀尔巴阡山气候宜人。",
+        "details": "当前存在空袭与基础设施风险，不推荐观光。"
+      },
+      "autumn": {
+        "intro": "和平期金秋教堂圆顶极富韵味。",
+        "details": "出行前务必核查外交部领事服务网最高安全等级。"
+      },
+      "winter": {
+        "intro": "严寒降雪叠加能源供应不稳定。",
+        "details": "冬季风险更高，请勿贸然前往。"
+      }
+    },
+    "simSummary": "Kyivstar/Vodafone/lifecell（历史参考约3-8欧，当前不适用常规观光）。",
+    "foreignerRestrictionsSummary": "当前处于高风险武装冲突状态，领空关闭、多地宵禁且保险通常拒赔战争风险；非必要切勿前往。",
+    "planSlugs": [],
+    "imageQuery": "Ukraine Kyiv St Sophia Cathedral Lviv Old Town",
+    "referenceUrl": "https://zh.wikivoyage.org/wiki/Ukraine"
+  },
+  {
+    "iso2": "US",
+    "nameZh": "美国",
+    "nameEn": "United States",
+    "continent": "North America",
+    "capitalZh": "华盛顿",
+    "capitalEn": "Washington, D.C.",
+    "lat": 38.9072,
+    "lng": -77.0369,
+    "intro": "武汉直飞旧金山一步跨越大洋，从纽约摩天森林到黄石地热、大峡谷与一号公路极致公路梦。",
+    "details": "美国拥有全球最丰富的国家公园体系（黄石、优胜美地、大峡谷、锡安等）与纽约、洛杉矶、旧金山等多元文化都市。自驾公路基础设施堪称世界第一，汉堡、墨西哥菜、牛排与亚裔美食选择海纳百川。整体住宿、小费、税费与医疗昂贵，非常适合热爱国家公园自驾与流行文化的旅行者。",
+    "score": {
+      "overall": 9.3,
+      "scenery": 9.7,
+      "culture": 8.9,
+      "value": 6.1,
+      "food": 8.5,
+      "transitEase": 8.4
+    },
+    "archetype": "风景与体验兼备",
+    "avgDailyBudgetRmb": 1080,
+    "visaForChinaPassport": {
+      "type": "贴纸签",
+      "summary": "需提前申请B1/B2旅游商务签（填DS-160并赴武汉/上海/北京/广州等美领馆面签），获批常给10年多次；入境前须每两年免费更新EVUS电子登记。"
+    },
+    "wuhanAccess": {
+      "intro": "武汉天河机场已开通旧金山直飞航线，也可经京沪穗港日韩转机覆盖东西海岸。",
+      "details": "武汉（WUH）—旧金山（SFO）直飞约12-13小时（以当季时刻表为准）；飞纽约、洛杉矶、西雅图则可经北京、上海、广州、香港、首尔或东京转机，总时长约15-20小时。",
+      "flightHours": "约12.5小时(直飞旧金山) / 15-20小时(中转)",
+      "roundTripRmbRange": [
+        5800,
+        11800
+      ],
+      "transferHubs": [
+        "武汉直飞(旧金山)",
+        "北京首都",
+        "上海浦东",
+        "香港",
+        "东京/首尔"
+      ]
+    },
+    "seasons": {
+      "bestSeason": "5-6月 / 9-10月",
+      "spring": {
+        "intro": "华盛顿樱花盛放，加州野花与国家公园解雪复苏。",
+        "details": "4-5月西南部沙漠国家公园气温舒适，但黄石部分高海拔道路5月中下旬才全通。"
+      },
+      "summer": {
+        "intro": "黄石、冰川与阿拉斯加自驾巅峰季，但西南部沙漠酷热。",
+        "details": "6-8月死亡谷、拉斯维加斯常超42°C，东海岸湿热；热门国家公园须提前抢订Timed Entry入园预约。"
+      },
+      "autumn": {
+        "intro": "新英格兰红枫如画，美西国家公园秋爽通透。",
+        "details": "9-10月是全年南北东西最为均衡的黄金自驾窗口。"
+      },
+      "winter": {
+        "intro": "纽约圣诞灯火与落基山滑雪天堂，佛罗里达暖阳宜人。",
+        "details": "12-2月北部冰封多雪，黄石仅开放雪地车入园，夏威夷与迈阿密最适合避寒。"
+      }
+    },
+    "simSummary": "T-Mobile/AT&T/Verizon旅游卡或美标eSIM约20-35美元/月，国内提前购置eSIM落地即用最便捷。",
+    "foreignerRestrictionsSummary": "务必及时更新EVUS；大多数州租车认可中国驾照+英文翻译件（部分州/租车行要求公证件，行前确认）；餐厅默认15%-20%小费且标价不含消费税；大城市夜间避开治安弱区，旧金山等车内严禁留包防砸窗；务必购买高额境外医疗险。",
+    "planSlugs": [],
+    "imageQuery": "United States Grand Canyon New York Yellowstone Yosemite",
+    "referenceUrl": "https://zh.wikivoyage.org/wiki/United_States_of_America"
+  },
+  {
+    "iso2": "CA",
+    "nameZh": "加拿大",
+    "nameEn": "Canada",
+    "continent": "North America",
+    "capitalZh": "渥太华",
+    "capitalEn": "Ottawa",
+    "lat": 45.4215,
+    "lng": -75.6972,
+    "intro": "班夫翡翠冰川湖、落基山荒原公路、尼亚加拉巨瀑与魁北克枫叶法兰西古镇。",
+    "details": "加拿大兼具班夫与贾斯珀国家公园的顶级高山湖景、黄刀镇全球高概率极光以及温哥华多元美食与多伦多都市活力。城市安全友善，华人社区发达，语言友好度极高。国土辽阔适合租车自驾，夏季湖色如蒂芙尼蓝，秋季枫叶大道红遍千里。",
+    "score": {
+      "overall": 9.1,
+      "scenery": 9.7,
+      "culture": 8.2,
+      "value": 6.2,
+      "food": 8.1,
+      "transitEase": 8.0
+    },
+    "archetype": "风景为主",
+    "avgDailyBudgetRmb": 980,
+    "visaForChinaPassport": {
+      "type": "贴纸签",
+      "summary": "需提前在IRCC在线提交加拿大访客签证并赴签证中心录指纹（若持有效美签可走简化通道；部分符合条件的常规申请人审理周期视排期而定）。"
+    },
+    "wuhanAccess": {
+      "intro": "经北京、上海、广州、香港或东京/首尔转机直飞温哥华或多伦多。",
+      "details": "国航、东航、南航、加航及国泰覆盖京沪穗港至温哥华YVR（总时长约14-18小时）及多伦多YYZ（约17-21小时）；去班夫可从温哥华转飞卡尔加里。",
+      "flightHours": "约14-20小时",
+      "roundTripRmbRange": [
+        5500,
+        10800
+      ],
+      "transferHubs": [
+        "北京首都",
+        "上海浦东",
+        "香港",
+        "东京/首尔"
+      ]
+    },
+    "seasons": {
+      "bestSeason": "6-10月 / 12-3月(极光/滑雪)",
+      "spring": {
+        "intro": "温哥华樱花绽放，但班夫梦莲湖至5月底仍冰封。",
+        "details": "4-5月适合城市与沿海赏花，落基山徒步季尚未完全开启。"
+      },
+      "summer": {
+        "intro": "落基山冰川湖全数解冻呈现极致蓝绿。",
+        "details": "6月底至8月是梦莲湖与路易斯湖最美时段，白天18-25°C清爽舒适。"
+      },
+      "autumn": {
+        "intro": "加东阿冈昆与枫叶大道绯红似火，落基山金松震撼。",
+        "details": "9月下旬至10月中旬为枫叶巅峰，机酒性价比高于盛夏。"
+      },
+      "winter": {
+        "intro": "黄刀镇极光爆发率极高，惠斯勒世界级滑雪场开板。",
+        "details": "12-2月严寒（黄刀镇常达-25至-35°C），须租用极寒保暖鹅绒服套装。"
+      }
+    },
+    "simSummary": "Rogers/Telus/Bell或北美通用eSIM约20-35加元，加拿大流量资费偏高，建议国内预购美加通用eSIM。",
+    "foreignerRestrictionsSummary": "租车需中国驾照配公证/翻译件；落基山灰熊黑熊出没，徒步须携防熊喷雾且禁在停车区投喂；梦莲湖已禁私家车须乘接驳巴士；消费普遍加税加15%-18%小费。",
+    "planSlugs": [],
+    "imageQuery": "Canada Banff Moraine Lake Quebec City Niagara Falls",
+    "referenceUrl": "https://zh.wikivoyage.org/wiki/Canada"
+  },
+  {
+    "iso2": "MX",
+    "nameZh": "墨西哥",
+    "nameEn": "Mexico",
+    "continent": "North America",
+    "capitalZh": "墨西哥城",
+    "capitalEn": "Mexico City",
+    "lat": 19.4326,
+    "lng": -99.1332,
+    "intro": "玛雅金字塔与地下天然井、亡灵节万寿菊花海、色彩山城瓜纳华托与街头神级Taco。",
+    "details": "墨西哥是拉丁美洲最令人上瘾的目的地之一：墨西哥城高原气候宜人且艺术馆云集，瓦哈卡与瓜纳华托满溢殖民彩墙，尤卡坦半岛坐拥奇琴伊察金字塔、图卢姆悬崖海岸与坎昆加勒比度假区。餐饮消费亲民、文化张力拉满，避开边境与敏感州后核心旅游区相当成熟。",
+    "score": {
+      "overall": 9.1,
+      "scenery": 9.2,
+      "culture": 9.6,
+      "value": 8.5,
+      "food": 9.5,
+      "transitEase": 7.6
+    },
+    "archetype": "风景与人文兼备",
+    "avgDailyBudgetRmb": 420,
+    "visaForChinaPassport": {
+      "type": "贴纸签",
+      "summary": "持有效多次美签/加签/日签/英签/申根签或上述国家永久居留卡可直接免签入境（单次≤180天）；否则需提前赴墨西哥使领馆面签贴纸签。"
+    },
+    "wuhanAccess": {
+      "intro": "经深圳/北京直飞墨西哥城航线，或经东京、洛杉矶、温哥华转机抵达。",
+      "details": "目前南航深圳/海航北京等有赴墨西哥城MEX直航或经蒂华纳航线；经美国转机虽便宜但必须持有有效美签（美国无免签过境！），经日本/加拿大/欧洲中转同样常见。",
+      "flightHours": "约18-24小时",
+      "roundTripRmbRange": [
+        7000,
+        13800
+      ],
+      "transferHubs": [
+        "北京首都",
+        "深圳",
+        "东京",
+        "洛杉矶(需美签)"
+      ]
+    },
+    "seasons": {
+      "bestSeason": "10月底-4月(旱季/亡灵节)",
+      "spring": {
+        "intro": "旱季尾声晴朗干爽，坎昆海水透亮。",
+        "details": "3-4月墨西哥城蓝花楹盛放，气温温暖舒适，注意避开圣周本地度假高峰。"
+      },
+      "summer": {
+        "intro": "雨季来临，午后阵雨较多且沿海闷热。",
+        "details": "6-9月尤卡坦飓风季开始且偶有海草漂浮，但住宿价格相对实惠。"
+      },
+      "autumn": {
+        "intro": "10月底至11月初亡灵节全城狂欢堪称人生必体验。",
+        "details": "11月起雨季彻底结束，高原气候清澈通透。"
+      },
+      "winter": {
+        "intro": "加勒比海滩与玛雅遗址全年巅峰避寒期。",
+        "details": "12-2月坎昆日均22-28°C，墨西哥城早晚微凉需薄外套，帝王蝶保护区开放。"
+      }
+    },
+    "simSummary": "Telcel/AT&T预付卡或eSIM约150-300比索（约60-120元），OXXO便利店随处可购充值。",
+    "foreignerRestrictionsSummary": "美国无免签过境，若未办美签切勿购买经美转机机票；切记饮用瓶装水防“蒙特祖马复仇”腹泻；大城市叫车用Uber或DiDi避开街头无牌出租；远离北部边境敏感州并夜间少去偏僻街巷。",
+    "planSlugs": [],
+    "imageQuery": "Mexico Chichen Itza Guanajuato Day of the Dead Cancun cenote",
+    "referenceUrl": "https://zh.wikivoyage.org/wiki/Mexico"
+  },
+  {
+    "iso2": "GL",
+    "nameZh": "格陵兰",
+    "nameEn": "Greenland",
+    "continent": "North America",
+    "capitalZh": "努克",
+    "capitalEn": "Nuuk",
+    "lat": 64.1814,
+    "lng": -51.6941,
+    "intro": "巨型冰山如城堡般漂过伊卢利萨特峡湾，极地因纽特彩色木屋与午夜红日。",
+    "details": "格陵兰是世界最大岛屿，约80%国土被巨厚冰盖覆盖，伊卢利萨特冰峡湾被列为世界自然遗产，乘小船穿梭于十层楼高冰山之间令人震慑灵魂。努克新国际机场已逐步通航提升可达性，消费昂贵、气候严酷，是顶级探险玩家的梦想之境。",
+    "score": {
+      "overall": 8.8,
+      "scenery": 9.9,
+      "culture": 7.8,
+      "value": 3.8,
+      "food": 6.8,
+      "transitEase": 5.5
+    },
+    "archetype": "风景为主",
+    "avgDailyBudgetRmb": 1950,
+    "visaForChinaPassport": {
+      "type": "贴纸签",
+      "summary": "不在申根区内！必须向丹麦使领馆申请明确加注“Valid for Greenland”的特别贴纸签，普通申根签无效。"
+    },
+    "wuhanAccess": {
+      "intro": "经哥本哈根或冰岛雷克雅未克转机直抵努克或伊卢利萨特。",
+      "details": "武汉经京沪或香港飞哥本哈根CPH（约13-17小时），再换乘格陵兰航空飞往努克GOH或坎格鲁斯瓦克/伊卢利萨特JAV，全程常超22-28小时。",
+      "flightHours": "约22-28小时",
+      "roundTripRmbRange": [
+        11000,
+        21000
+      ],
+      "transferHubs": [
+        "哥本哈根",
+        "雷克雅未克"
+      ]
+    },
+    "seasons": {
+      "bestSeason": "6-8月(冰山午夜日) / 2-3月(极光犬拉雪橇)",
+      "spring": {
+        "intro": "3-4月冰层厚实晴日增多，犬拉雪橇绝佳。",
+        "details": "日照快速回升，依然极寒（-15至-5°C）。"
+      },
+      "summer": {
+        "intro": "巨型冰山崩解出海，观鲸与午夜阳光巡航巅峰。",
+        "details": "6-8月伊卢利萨特气温4-12°C，无公路跨镇全靠船只与小型飞机衔接。"
+      },
+      "autumn": {
+        "intro": "9月极光回归且峡湾未全封冻，色彩深邃。",
+        "details": "气温骤降至0°C以下，气候变幻快。"
+      },
+      "winter": {
+        "intro": "极夜幽蓝与极光横贯天际。",
+        "details": "11-1月严寒暴雪航班频繁延误，需预留缓冲日。"
+      }
+    },
+    "simSummary": "Tusass本地卡约200-400丹麦克朗；欧盟漫游套餐完全不覆盖格陵兰，需单独购买。",
+    "foreignerRestrictionsSummary": "切勿以为申根签可进入格陵兰，务必提前核对签注；岛上各城镇间无公路相连，全依赖高价内陆航班与渡轮；夏季防蚊面罩必不可少；高昂探险保险必备。",
+    "planSlugs": [],
+    "imageQuery": "Greenland Ilulissat Icefjord Nuuk colorful houses iceberg",
+    "referenceUrl": "https://zh.wikivoyage.org/wiki/Greenland"
+  },
+  {
+    "iso2": "PR",
+    "nameZh": "波多黎各",
+    "nameEn": "Puerto Rico",
+    "continent": "North America",
+    "capitalZh": "圣胡安",
+    "capitalEn": "San Juan",
+    "lat": 18.4655,
+    "lng": -66.1057,
+    "intro": "老圣胡安缤纷殖民街区、世界顶级荧光海湾划船与热带云雾雨林的美国属地风情。",
+    "details": "波多黎各融合了西班牙加勒比风韵与美国基础设施，圣胡安古城海防城堡色彩浓郁，库莱布拉岛白沙滩与三大荧光海湾（Bioluminescent Bay）夜间泛着阿凡达般的蓝光。使用美元且美国本土直飞频密，持有效美签即可轻松打卡。",
+    "score": {
+      "overall": 8.4,
+      "scenery": 8.9,
+      "culture": 8.2,
+      "value": 6.9,
+      "food": 8.1,
+      "transitEase": 7.6
+    },
+    "archetype": "风景与体验兼备",
+    "avgDailyBudgetRmb": 780,
+    "visaForChinaPassport": {
+      "type": "贴纸签",
+      "summary": "美国海外自治邦，持有效美国B1/B2签证（及有效EVUS）即可免另办签证从美国本土直飞往返。"
+    },
+    "wuhanAccess": {
+      "intro": "飞美国旧金山/洛杉矶/纽约/迈阿密后再衔接美国国内航班赴圣胡安。",
+      "details": "武汉直飞旧金山或中转纽约/迈阿密，再飞圣胡安SJU（美东出发约3.5-4小时），总时长约20-26小时。",
+      "flightHours": "约20-26小时",
+      "roundTripRmbRange": [
+        7500,
+        14500
+      ],
+      "transferHubs": [
+        "迈阿密",
+        "纽约",
+        "旧金山"
+      ]
+    },
+    "seasons": {
+      "bestSeason": "12-4月",
+      "spring": {
+        "intro": "旱季尾声海水清澈，避开北美春假周更划算。",
+        "details": "3-4月日均24-29°C，荧光海湾能见度佳。"
+      },
+      "summer": {
+        "intro": "海水温暖但湿热且进入大西洋飓风季。",
+        "details": "6-10月偶有热带风暴与阵雨，注意气象预警。"
+      },
+      "autumn": {
+        "intro": "9-10月飓风风险峰值，价格全年最低。",
+        "details": "11月底天气迅速转稳，圣诞前性价比最高。"
+      },
+      "winter": {
+        "intro": "欧美冬日避寒巅峰，阳光明媚雨量少。",
+        "details": "12-2月均温22-28°C，适合观荧光海与跳岛浮潜。"
+      }
+    },
+    "simSummary": "通用美国T-Mobile/AT&T网络及美版eSIM，无需另买当地卡。",
+    "foreignerRestrictionsSummary": "按美国境内规则通关但从非美本土直接离境仍计入EVUS/美签停留；查看荧光海湾务必选新月/无月光夜晚；离开圣胡安老城强推租车自驾。",
+    "planSlugs": [],
+    "imageQuery": "Puerto Rico Old San Juan Castillo El Morro bioluminescent bay",
+    "referenceUrl": "https://zh.wikivoyage.org/wiki/Puerto_Rico"
+  },
+  {
+    "iso2": "BM",
+    "nameZh": "百慕大",
+    "nameEn": "Bermuda",
+    "continent": "North America",
+    "capitalZh": "汉密尔顿",
+    "capitalEn": "Hamilton",
+    "lat": 32.2949,
+    "lng": -64.7814,
+    "intro": "大西洋上梦幻粉红沙滩、糖果色石灰岩小屋与英式皇家海军造船厂的优雅海岛。",
+    "details": "百慕大并非热带加勒比而位于北大西洋，以澄澈珊瑚礁水域、浪漫的粉红色细沙海滩（Horseshoe Bay）和治安极佳的英伦风情闻名。无租车服务（仅限游客骑电动踏板车或Twizy微车），消费偏高端但气质独一无二。",
+    "score": {
+      "overall": 8.0,
+      "scenery": 8.9,
+      "culture": 7.7,
+      "value": 4.9,
+      "food": 7.6,
+      "transitEase": 7.0
+    },
+    "archetype": "风景为主",
+    "avgDailyBudgetRmb": 1450,
+    "visaForChinaPassport": {
+      "type": "贴纸签",
+      "summary": "持有效多次美国、加拿大或英国签证（入境后剩余有效期≥45天）可免签进入百慕大停留；否则需提前申请英国海外领地百慕大签证。"
+    },
+    "wuhanAccess": {
+      "intro": "经纽约、波士顿、多伦多或伦敦转机直抵百慕大国际机场。",
+      "details": "从美东纽约/波士顿飞百慕大BDA仅约2小时，亦可乘武汉直飞伦敦转英航航班，总耗时约20-26小时。",
+      "flightHours": "约20-26小时",
+      "roundTripRmbRange": [
+        9500,
+        17500
+      ],
+      "transferHubs": [
+        "纽约",
+        "多伦多",
+        "伦敦"
+      ]
+    },
+    "seasons": {
+      "bestSeason": "5-10月(暖水海滩) / 4月",
+      "spring": {
+        "intro": "气候清爽、岛上百合花开，适合环岛骑行。",
+        "details": "4-5月水温渐升至22°C以上，人少舒适。"
+      },
+      "summer": {
+        "intro": "粉红沙滩戏水与浮潜高峰，阳光璀璨。",
+        "details": "6-8月日均26-30°C，偶有飓风季雷阵雨。"
+      },
+      "autumn": {
+        "intro": "海水依然暖热，注意留意9-10月飓风预报。",
+        "details": "10月底后房价开始回落。"
+      },
+      "winter": {
+        "intro": "凉爽多风不适合下海（15-20°C），更像英伦海岛。",
+        "details": "11-3月淡季，高尔夫和赏鲸季（3月）别有韵味。"
+      }
+    },
+    "simSummary": "One Communications/Digicel当地卡或国际eSIM约25-40美元，物价偏高。",
+    "foreignerRestrictionsSummary": "法律禁止非居民租用常规燃油汽车，游客仅可乘公交、渡轮或租双座电动车/摩托；百慕大元与美元1:1等值通用；消费税与小费高昂。",
+    "planSlugs": [],
+    "imageQuery": "Bermuda Horseshoe Bay pink sand beach Hamilton pastel houses",
+    "referenceUrl": "https://zh.wikivoyage.org/wiki/Bermuda"
+  },
+  {
+    "iso2": "CU",
+    "nameZh": "古巴",
+    "nameEn": "Cuba",
+    "continent": "North America",
+    "capitalZh": "哈瓦那",
+    "capitalEn": "Havana",
+    "lat": 23.1136,
+    "lng": -82.3666,
+    "intro": "时间凝固在1950年代的彩色老爷车、萨尔萨海风乐声、雪茄烟谷与加勒比水晶白沙。",
+    "details": "古巴已对中国普通护照实施免签入境政策，哈瓦那老城斑驳却炽烈的殖民建筑、维尼亚莱斯喀斯特雪茄庄园、特立尼达彩色鹅卵石小镇与巴拉德罗长滩构成独一无二的人文景观。需提前适应网络较慢、停电及现金主导等现实条件，适合热爱纪实摄影与复古风情的旅者。",
+    "score": {
+      "overall": 8.0,
+      "scenery": 8.5,
+      "culture": 9.1,
+      "value": 8.0,
+      "food": 7.0,
+      "transitEase": 5.5
+    },
+    "archetype": "人文与体验兼备",
+    "avgDailyBudgetRmb": 420,
+    "visaForChinaPassport": {
+      "type": "免签",
+      "summary": "2024年5月起古巴对中国普通护照实施免签入境（单次可停留不超过90天），需提前填报D'Viajeros电子入境健康海关二维码。"
+    },
+    "wuhanAccess": {
+      "intro": "经北京（国航哈瓦那航线）或经马德里/巴黎/多伦多/墨西哥城转机抵达。",
+      "details": "国航已开通北京经马德里飞哈瓦那HAV航线，亦可经巴黎CDG、多伦多YYZ或坎昆CUN中转，全程约20-26小时；切忌盲目经美国转机（美国对赴古巴管控严格）。",
+      "flightHours": "约20-26小时",
+      "roundTripRmbRange": [
+        8500,
+        16000
+      ],
+      "transferHubs": [
+        "北京首都",
+        "马德里",
+        "巴黎",
+        "墨西哥城"
+      ]
+    },
+    "seasons": {
+      "bestSeason": "11-4月(旱季)",
+      "spring": {
+        "intro": "旱季尾声晴朗干爽，雪茄田正值采收后。",
+        "details": "3-4月海温舒适（24-29°C），阳光透亮适合拍老爷车。"
+      },
+      "summer": {
+        "intro": "湿热多雷阵雨且进入飓风季。",
+        "details": "6-9月日均28-33°C，蚊虫增多，物资紧张感亦较强。"
+      },
+      "autumn": {
+        "intro": "9-10月飓风高发，11月雨停气温回落。",
+        "details": "11月下旬逐渐步入舒适旱季。"
+      },
+      "winter": {
+        "intro": "全年最干爽宜人的黄金度假窗口。",
+        "details": "12-2月日均20-26°C，巴拉德罗海滩极美。"
+      }
+    },
+    "simSummary": "ETECSA当地Cubacel Tur旅游卡约25-35美元/6GB，提前网购机场领取，普通eSIM覆盖有限。",
+    "foreignerRestrictionsSummary": "重要提醒：曾持免签赴古巴者未来可能丧失美国ESTA免签资格（中国护照持B1/B2仍需说明行程）；所有美国银行发行的信用卡及部分PayPal/App在古巴完全不可用，务必带足欧元/加元现金；须事先下载离线地图并备应急药品与充电宝。",
+    "planSlugs": [],
+    "imageQuery": "Cuba Havana classic cars Malecon Trinidad Vinales valley",
+    "referenceUrl": "https://zh.wikivoyage.org/wiki/Cuba"
+  },
+  {
+    "iso2": "BS",
+    "nameZh": "巴哈马",
+    "nameEn": "Bahamas",
+    "continent": "North America",
+    "capitalZh": "拿骚",
+    "capitalEn": "Nassau",
+    "lat": 25.0443,
+    "lng": -77.3504,
+    "intro": "大西洋最澄澈的果冻蓝海水、网红猪岛漂流与梦幻粉色珊瑚沙滩。",
+    "details": "巴哈马由700多座珊瑚岛屿构成，对中国普通护照实行互免签证。拿骚亚特兰蒂斯度假区娱乐完备，伊克苏马群岛拥有与游泳小猪合影及护士鲨共游奇景，伊柳塞拉和哈勃岛则藏着梦幻粉沙海滩。整体物价偏高且以美元通用。",
+    "score": {
+      "overall": 8.4,
+      "scenery": 9.3,
+      "culture": 7.1,
+      "value": 5.8,
+      "food": 7.5,
+      "transitEase": 7.2
+    },
+    "archetype": "风景为主",
+    "avgDailyBudgetRmb": 1150,
+    "visaForChinaPassport": {
+      "type": "免签",
+      "summary": "中巴哈马互免普通护照签证！单次停留不超过30天（实际边检常见允许≤3个月，须备返程机票和酒店订单）。"
+    },
+    "wuhanAccess": {
+      "intro": "经美东迈阿密/纽约、加拿大多伦多或伦敦转机赴拿骚最方便。",
+      "details": "无直飞航线；经美国迈阿密转机仅飞1小时但须持美签，若无美签可走武汉直飞伦敦转英航直航拿骚NAS，或经巴拿马城中转。",
+      "flightHours": "约20-26小时",
+      "roundTripRmbRange": [
+        8500,
+        16500
+      ],
+      "transferHubs": [
+        "伦敦",
+        "迈阿密(需美签)",
+        "多伦多(需加签)"
+      ]
+    },
+    "seasons": {
+      "bestSeason": "12-4月",
+      "spring": {
+        "intro": "水清沙白、风浪平缓，浮潜出海体验巅峰。",
+        "details": "3-4月均温24-28°C，注意北美春假期间拿骚价格上涨。"
+      },
+      "summer": {
+        "intro": "湿热多阵雨，进入飓风季但海水最暖。",
+        "details": "6-10月注意热带风暴预报，部分外岛酒店歇业。"
+      },
+      "autumn": {
+        "intro": "9-10月飓风活跃，11月底转晴。",
+        "details": "淡季房价降幅大，须买好旅行延误保险。"
+      },
+      "winter": {
+        "intro": "全年最佳避寒度假旺季，蓝天白云概率最高。",
+        "details": "12-2月白天24-27°C，极为舒爽。"
+      }
+    },
+    "simSummary": "BTC/Aliv游客卡或国际eSIM约20-40美元，机场及拿骚市区门店易购。",
+    "foreignerRestrictionsSummary": "英式右舵靠左行驶；虽对华免签但经美/加转机仍须过境签/旅游签；巴哈马元与美元1:1通用；所有账单常见叠加10%增值税与15%强制服务费。",
+    "planSlugs": [],
+    "imageQuery": "Bahamas Exuma turquoise water swimming pigs Harbour Island",
+    "referenceUrl": "https://zh.wikivoyage.org/wiki/Bahamas"
+  },
+  {
+    "iso2": "JM",
+    "nameZh": "牙买加",
+    "nameEn": "Jamaica",
+    "continent": "North America",
+    "capitalZh": "金斯敦",
+    "capitalEn": "Kingston",
+    "lat": 18.0179,
+    "lng": -76.8099,
+    "intro": "雷鬼乐鼻祖鲍勃马利的故乡、顶级蓝山咖啡庄园与加勒比海岸悬崖日落。",
+    "details": "牙买加对中国游客免签，蒙特哥湾和内格里尔白沙滩度假成熟，邓斯河瀑布可赤脚逆流攀登，东部蓝山云雾缭绕出产全球最珍贵的蓝山咖啡。音乐律动与热情奔放的氛围贯穿街头，但金斯敦部分社区治安须谨慎避开。",
+    "score": {
+      "overall": 7.8,
+      "scenery": 8.6,
+      "culture": 8.2,
+      "value": 6.9,
+      "food": 8.2,
+      "transitEase": 6.6
+    },
+    "archetype": "体验为主",
+    "avgDailyBudgetRmb": 720,
+    "visaForChinaPassport": {
+      "type": "免签",
+      "summary": "牙买加对中国普通护照实行旅游免签，单次停留不超过30天，需提前填写C5电子入境卡并备返程机票与住宿证明。"
+    },
+    "wuhanAccess": {
+      "intro": "经伦敦、法兰克福或美国迈阿密/亚特兰大转机飞往蒙特哥湾或金斯敦。",
+      "details": "无美加签者推荐经武汉直飞伦敦转维珍/英航/途易直航蒙特哥湾MBJ，全程约22-28小时。",
+      "flightHours": "约22-28小时",
+      "roundTripRmbRange": [
+        9500,
+        17500
+      ],
+      "transferHubs": [
+        "伦敦",
+        "迈阿密(需美签)",
+        "多伦多(需加签)"
+      ]
+    },
+    "seasons": {
+      "bestSeason": "12-4月",
+      "spring": {
+        "intro": "雨少晴多，海滩与蓝山探访都极舒服。",
+        "details": "3-4月日均25-30°C，海风舒爽。"
+      },
+      "summer": {
+        "intro": "闷热多雷雨，8月独立节音乐气氛火热。",
+        "details": "6-10月属飓风季，须密切追踪天气预警。"
+      },
+      "autumn": {
+        "intro": "雨水较丰、度假村淡季折扣多。",
+        "details": "11月下旬逐渐转入干爽旺季。"
+      },
+      "winter": {
+        "intro": "加勒比海黄金旱季，北美度假客云集。",
+        "details": "12-2月均温23-28°C，适合海岛全包度假。"
+      }
+    },
+    "simSummary": "Digicel/Flow当地预付卡或eSIM约15-25美元，蒙特哥湾机场即买即开。",
+    "foreignerRestrictionsSummary": "英式右舵靠左行驶；切勿独自前往金斯敦市中心贫困片区或夜间独行偏僻海滩；选择合法红牌照出租车JUTA；注意部分度假区外小贩推销热情需礼貌婉拒。",
+    "planSlugs": [],
+    "imageQuery": "Jamaica Negril Seven Mile Beach Blue Mountains Dunn's River Falls",
+    "referenceUrl": "https://zh.wikivoyage.org/wiki/Jamaica"
+  },
+  {
+    "iso2": "DO",
+    "nameZh": "多米尼加",
+    "nameEn": "Dominican Republic",
+    "continent": "North America",
+    "capitalZh": "圣多明各",
+    "capitalEn": "Santo Domingo",
+    "lat": 18.4861,
+    "lng": -69.9312,
+    "intro": "美洲最早的西班牙殖民古城圣多明各与蓬塔卡纳棉白全包海滩度假天堂。",
+    "details": "多米尼加拥有加勒比海最高性价比的全包式度假村集群（蓬塔卡纳）、冬季座头鲸繁殖海湾萨马纳以及保存完好的世界遗产圣多明各殖民老城。语言以西语为主，旅游业体量庞大设施成熟。",
+    "score": {
+      "overall": 8.0,
+      "scenery": 8.7,
+      "culture": 7.9,
+      "value": 7.8,
+      "food": 7.8,
+      "transitEase": 7.0
+    },
+    "archetype": "风景与体验兼备",
+    "avgDailyBudgetRmb": 650,
+    "visaForChinaPassport": {
+      "type": "贴纸签",
+      "summary": "持有效美签/加签/英签/爱尔兰/申根签证或居留卡可免签入境停留30天；否则需提前申请旅游贴纸签。均需提前填写电子E-Ticket出入境表。"
+    },
+    "wuhanAccess": {
+      "intro": "经马德里、巴黎、法兰克福或美国迈阿密/纽约转机抵达蓬塔卡纳或圣多明各。",
+      "details": "无美签可从马德里/巴黎乘欧洲直飞航线抵SDQ或PUJ，总耗时约22-28小时。",
+      "flightHours": "约22-28小时",
+      "roundTripRmbRange": [
+        9200,
+        17500
+      ],
+      "transferHubs": [
+        "马德里",
+        "巴黎",
+        "迈阿密(需美签)",
+        "巴拿马城"
+      ]
+    },
+    "seasons": {
+      "bestSeason": "12-4月(观鲸1-3月)",
+      "spring": {
+        "intro": "干爽晴朗，海面湛蓝平稳。",
+        "details": "3-4月均温24-30°C，非常适合殖民古城与海滩。"
+      },
+      "summer": {
+        "intro": "湿热且进入飓风季，但内陆瀑布丰沛。",
+        "details": "6-10月偶遇强热带风暴，注意行程保险。"
+      },
+      "autumn": {
+        "intro": "全年最低价淡季，雨水仍较多。",
+        "details": "11月底天气好转。"
+      },
+      "winter": {
+        "intro": "萨马纳湾座头鲸迁徙季，避寒绝佳。",
+        "details": "12-3月阳光充足、全包度假村旺季热闹。"
+      }
+    },
+    "simSummary": "Claro/Altice当地预付卡或国际eSIM约10-20美元，机场即可办理。",
+    "foreignerRestrictionsSummary": "务必提前免费生成官方E-Ticket二维码出入境（警惕高价山寨网站）；切忌直接饮用自来水；除度假村与殖民区外英语普及率较低，夜间避免偏僻外出。",
+    "planSlugs": [],
+    "imageQuery": "Dominican Republic Punta Cana beach Santo Domingo Colonial Zone",
+    "referenceUrl": "https://zh.wikivoyage.org/wiki/Dominican_Republic"
+  },
+  {
+    "iso2": "BB",
+    "nameZh": "巴巴多斯",
+    "nameEn": "Barbados",
+    "continent": "North America",
+    "capitalZh": "布里奇敦",
+    "capitalEn": "Bridgetown",
+    "lat": 13.0969,
+    "lng": -59.6145,
+    "intro": "朗姆酒发源地、蕾哈娜故乡与大西洋野性东岸浪涌交织的珊瑚明珠。",
+    "details": "巴巴多斯对中国公民免签，西海岸平静如泳池，东海岸巴斯希巴巨石阵风浪震撼，南海岸则是海龟浮潜乐园。英式殖民印记与热带热情交融，基础设施、治安与饮用水质在加勒比地区名列前茅。",
+    "score": {
+      "overall": 8.1,
+      "scenery": 8.8,
+      "culture": 7.8,
+      "value": 6.4,
+      "food": 8.0,
+      "transitEase": 7.3
+    },
+    "archetype": "风景为主",
+    "avgDailyBudgetRmb": 980,
+    "visaForChinaPassport": {
+      "type": "免签",
+      "summary": "中巴互免普通护照签证！单次停留不超过30天，需备返程机票与住宿证明。"
+    },
+    "wuhanAccess": {
+      "intro": "经伦敦直飞航线（武汉直飞伦敦接驳）或经北美/巴拿马转机抵达。",
+      "details": "无美签优选武汉—伦敦LHR—布里奇敦BGI路线，英航/维珍班次密集，全程约22-27小时。",
+      "flightHours": "约22-27小时",
+      "roundTripRmbRange": [
+        9800,
+        18500
+      ],
+      "transferHubs": [
+        "伦敦",
+        "迈阿密(需美签)",
+        "多伦多(需加签)"
+      ]
+    },
+    "seasons": {
+      "bestSeason": "12-5月",
+      "spring": {
+        "intro": "干爽舒适，海水能见度极高适合追海龟。",
+        "details": "3-5月气温25-30°C，风浪温和。"
+      },
+      "summer": {
+        "intro": "8月Crop Over嘉年华热力四射，偶有热带雨。",
+        "details": "6-10月属湿热季，因位置偏南受飓风直接袭击概率略低于北部岛屿。"
+      },
+      "autumn": {
+        "intro": "降雨较多但游客稀少、房价低。",
+        "details": "11月下旬转晴。"
+      },
+      "winter": {
+        "intro": "全年最稳妥的蓝天沙滩旺季。",
+        "details": "12-2月日均24-28°C，英国与北美客扎堆。"
+      }
+    },
+    "simSummary": "Flow/Digicel预付卡约15-25美元，布里奇敦机场即可办理。",
+    "foreignerRestrictionsSummary": "英式右舵靠左行驶，需在本地警局/网上办理临时驾驶许可证；巴巴多斯元与美元按2:1固定挂钩通用；切勿随意采摘或触碰海岸有毒机苹果树（Manchineel）。",
+    "planSlugs": [],
+    "imageQuery": "Barbados Bathsheba Beach Bridgetown turquoise sea",
+    "referenceUrl": "https://zh.wikivoyage.org/wiki/Barbados"
+  },
+  {
+    "iso2": "AG",
+    "nameZh": "安提瓜和巴布达",
+    "nameEn": "Antigua and Barbuda",
+    "continent": "North America",
+    "capitalZh": "圣约翰",
+    "capitalEn": "Saint John's",
+    "lat": 17.1175,
+    "lng": -61.8456,
+    "intro": "号称“一年365天每天换一片海滩”的帆船胜地与巴布达绵延粉白沙滩。",
+    "details": "安提瓜和巴布达于2024年起对中国普通护照正式实施互免签证，拥有历史悠久的纳尔逊船坞世界遗产和雪莉高地绝美海湾日落，姐妹岛巴布达更是原生态粉沙海湾。消费偏度假高端定位，适合深度放空与帆船体验。",
+    "score": {
+      "overall": 7.9,
+      "scenery": 8.9,
+      "culture": 7.4,
+      "value": 6.1,
+      "food": 7.5,
+      "transitEase": 6.6
+    },
+    "archetype": "风景为主",
+    "avgDailyBudgetRmb": 1050,
+    "visaForChinaPassport": {
+      "type": "免签",
+      "summary": "2024年起中安互免普通护照签证！每180天内累计停留不超过90天（单次常见≤30天）。"
+    },
+    "wuhanAccess": {
+      "intro": "经伦敦转英航/维珍直飞圣约翰ANU是最无需美签的顺畅航线。",
+      "details": "也可经纽约、迈阿密或多伦多中转（需相应美/加签），全程约22-28小时。",
+      "flightHours": "约22-28小时",
+      "roundTripRmbRange": [
+        10500,
+        19500
+      ],
+      "transferHubs": [
+        "伦敦",
+        "迈阿密(需美签)",
+        "多伦多(需加签)"
+      ]
+    },
+    "seasons": {
+      "bestSeason": "12-4月",
+      "spring": {
+        "intro": "帆船赛周热潮、晴空万里海水澄澈。",
+        "details": "3-4月均温24-29°C，最适宜出海跳岛。"
+      },
+      "summer": {
+        "intro": "湿热多雨，飓风季开始。",
+        "details": "6-10月部分精品度假村歇业。"
+      },
+      "autumn": {
+        "intro": "飓风高风险窗口，谨慎出行。",
+        "details": "11月底气候恢复平稳。"
+      },
+      "winter": {
+        "intro": "全球顶级游艇度假高峰。",
+        "details": "12-2月干爽凉风习习，体验满分。"
+      }
+    },
+    "simSummary": "Flow/Digicel预付卡约15-30美元，机场或市区易买。",
+    "foreignerRestrictionsSummary": "英式右舵靠左行驶，租车须购本地临时驾照；岛上使用东加勒比元，美元广泛通用；建议离岛前预留充分机场安检及离境税准备。",
+    "planSlugs": [],
+    "imageQuery": "Antigua Shirley Heights Nelson's Dockyard Barbuda pink beach",
+    "referenceUrl": "https://zh.wikivoyage.org/wiki/Antigua_and_Barbuda"
+  },
+  {
+    "iso2": "DM",
+    "nameZh": "多米尼克",
+    "nameEn": "Dominica",
+    "continent": "North America",
+    "capitalZh": "罗索",
+    "capitalEn": "Roseau",
+    "lat": 15.3092,
+    "lng": -61.3794,
+    "intro": "加勒比海最后的原始热带雨林“自然之岛”，拥有世界第二大沸腾火山湖与全年抹香鲸。",
+    "details": "注意勿与多米尼加混淆！多米尼克对中国免签，几乎没有大型白沙度假村，却满是瀑布峡谷、地热温泉、黑沙滩以及常年栖息近海的抹香鲸群（极罕见可浮潜观鲸的生态地）。是硬核生态徒步与潜水爱好者的天堂。",
+    "score": {
+      "overall": 7.9,
+      "scenery": 9.1,
+      "culture": 7.3,
+      "value": 7.2,
+      "food": 7.3,
+      "transitEase": 5.9
+    },
+    "archetype": "风景为主",
+    "avgDailyBudgetRmb": 720,
+    "visaForChinaPassport": {
+      "type": "免签",
+      "summary": "中多互免普通护照签证！单次停留不超过30天（需备返程机票、酒店与资金证明）。"
+    },
+    "wuhanAccess": {
+      "intro": "经伦敦/巴黎飞巴巴多斯、安提瓜或圣卢西亚再转小型岛际支线航班抵达。",
+      "details": "暂无洲际直航，全程常需2-3次转机（如伦敦—巴巴多斯—罗索DOM），总时长约25-32小时。",
+      "flightHours": "约25-32小时",
+      "roundTripRmbRange": [
+        11500,
+        21500
+      ],
+      "transferHubs": [
+        "巴巴多斯",
+        "安提瓜",
+        "圣卢西亚"
+      ]
+    },
+    "seasons": {
+      "bestSeason": "12-5月",
+      "spring": {
+        "intro": "旱季雨林步道相对干爽，香槟礁浮潜清澈。",
+        "details": "3-5月日均24-29°C，沸腾湖徒步成功率高。"
+      },
+      "summer": {
+        "intro": "暴雨频繁且处飓风季。",
+        "details": "6-10月山洪泥石流隐患上升，务必关注天气预警。"
+      },
+      "autumn": {
+        "intro": "降雨巅峰，部分民宿停业。",
+        "details": "11月底逐步转稳。"
+      },
+      "winter": {
+        "intro": "抹香鲸与生态徒步双高光季节。",
+        "details": "12-3月气候最宜人，须随身携带轻便雨衣。"
+      }
+    },
+    "simSummary": "Digicel/Flow预付卡约15-25美元，罗索市区购买便利。",
+    "foreignerRestrictionsSummary": "英式靠左行驶且山路极其陡窄多急弯，租车须购本地临时驾照；沸腾湖往返6-8小时高强度徒步务必聘请持证当地向导；与多米尼加共和国完全不同，购票请核对机场代码DOM！",
+    "planSlugs": [],
+    "imageQuery": "Dominica Boiling Lake Trafalgar Falls lush rainforest",
+    "referenceUrl": "https://zh.wikivoyage.org/wiki/Dominica"
+  },
+  {
+    "iso2": "GD",
+    "nameZh": "格林纳达",
+    "nameEn": "Grenada",
+    "continent": "North America",
+    "capitalZh": "圣乔治",
+    "capitalEn": "Saint George's",
+    "lat": 12.0561,
+    "lng": -61.7488,
+    "intro": "肉豆蔻飘香的“香料之岛”，拥有全球首个海底雕塑公园与马蹄形彩虹海港。",
+    "details": "格林纳达对中国普通护照实行互免签证，圣乔治老港彩色山坡极具明信片魅力，大安斯海滩细腻绵长，水下雕塑公园是潜水员必访奇观。旅游密度低于巴哈马与巴巴多斯，民风友善治安出色。",
+    "score": {
+      "overall": 7.9,
+      "scenery": 8.7,
+      "culture": 7.5,
+      "value": 7.1,
+      "food": 7.8,
+      "transitEase": 6.4
+    },
+    "archetype": "风景为主",
+    "avgDailyBudgetRmb": 780,
+    "visaForChinaPassport": {
+      "type": "免签",
+      "summary": "中格互免普通护照签证！单次停留不超过30天，需备返程机票和酒店订单。"
+    },
+    "wuhanAccess": {
+      "intro": "经伦敦直飞（武汉直飞伦敦接英航/维珍）或经巴巴多斯/迈阿密转机。",
+      "details": "无美签走武汉—伦敦LHR—格林纳达GND最便捷，全程约23-29小时。",
+      "flightHours": "约23-29小时",
+      "roundTripRmbRange": [
+        10500,
+        19800
+      ],
+      "transferHubs": [
+        "伦敦",
+        "巴巴多斯",
+        "迈阿密(需美签)"
+      ]
+    },
+    "seasons": {
+      "bestSeason": "12-5月",
+      "spring": {
+        "intro": "香料庄园馥郁，海底雕塑能见度极佳。",
+        "details": "3-5月晴朗干爽，均温25-30°C。"
+      },
+      "summer": {
+        "intro": "8月Spicemas狂欢节热烈，偶发阵雨。",
+        "details": "6-10月湿热，地处飓风带南缘但仍须关注风暴。"
+      },
+      "autumn": {
+        "intro": "雨水较丰，游客极少。",
+        "details": "11月下旬转入晴好旱季。"
+      },
+      "winter": {
+        "intro": "蓝天白浪，非常适合潜水与帆船度假。",
+        "details": "12-2月是全年最舒服旺季。"
+      }
+    },
+    "simSummary": "Digicel/Flow预付卡约15-25美元，圣乔治市区易办。",
+    "foreignerRestrictionsSummary": "英式右舵靠左行驶且租车须办临时驾照；使用东加勒比元，美元普遍通用；前往卡里亚库等离岛可搭高速渡轮或短途飞机。",
+    "planSlugs": [],
+    "imageQuery": "Grenada St George's harbor Underwater Sculpture Park Grand Anse",
+    "referenceUrl": "https://zh.wikivoyage.org/wiki/Grenada"
+  },
+  {
+    "iso2": "LC",
+    "nameZh": "圣卢西亚",
+    "nameEn": "Saint Lucia",
+    "continent": "North America",
+    "capitalZh": "卡斯特里",
+    "capitalEn": "Castries",
+    "lat": 14.0101,
+    "lng": -60.9875,
+    "intro": "拔海而起的双子火山岩峰“皮通山”，加勒比海最顶级的蜜月悬崖海景地标。",
+    "details": "圣卢西亚拥有世界自然遗产皮通双峰（Pitons）、可开车直达的硫磺火山温泉与隐秘奢华的雨林海景酒店。对中国公民单方面免签停留最多6周，风景冲击力在整个小安的列斯群岛首屈一指。",
+    "score": {
+      "overall": 8.3,
+      "scenery": 9.4,
+      "culture": 7.4,
+      "value": 6.0,
+      "food": 7.8,
+      "transitEase": 6.5
+    },
+    "archetype": "风景为主",
+    "avgDailyBudgetRmb": 1150,
+    "visaForChinaPassport": {
+      "type": "免签",
+      "summary": "对持中国普通护照旅游者单方面免签！每次可停留不超过6周（约42天），须提前填电子入境表并备返程机票和住宿证明。"
+    },
+    "wuhanAccess": {
+      "intro": "经伦敦直飞圣卢西亚UVF或经巴巴多斯/迈阿密转机抵达。",
+      "details": "无美签优选武汉直飞伦敦转英航/维珍直达赫瓦诺拉国际机场UVF，全程约22-28小时。",
+      "flightHours": "约22-28小时",
+      "roundTripRmbRange": [
+        10500,
+        19800
+      ],
+      "transferHubs": [
+        "伦敦",
+        "巴巴多斯",
+        "迈阿密(需美签)"
+      ]
+    },
+    "seasons": {
+      "bestSeason": "12-4月",
+      "spring": {
+        "intro": "皮通峰清晰可见，海水澄澈宜浮潜。",
+        "details": "3-4月均温24-29°C，少雨舒爽。"
+      },
+      "summer": {
+        "intro": "湿热雨季与飓风窗口，但雨林绿意浓烈。",
+        "details": "6-10月偶有暴雨，淡季高端悬崖酒店降价明显。"
+      },
+      "autumn": {
+        "intro": "雨水增多，出行需关注热带低压。",
+        "details": "11月下旬渐转旱季。"
+      },
+      "winter": {
+        "intro": "全球蜜月客与游艇客巅峰季。",
+        "details": "12-2月天气极稳，双子峰日落震撼。"
+      }
+    },
+    "simSummary": "Flow/Digicel预付卡约15-25美元，机场或卡斯特里易购。",
+    "foreignerRestrictionsSummary": "英式右舵靠左行驶，山路陡峭弯急，租车须购本地临时驾照；从北部卡斯特里到南部皮通区车程约1.5小时，建议住苏弗里耶尔附近节省往返。",
+    "planSlugs": [],
+    "imageQuery": "Saint Lucia Pitons volcano peaks Soufriere bay",
+    "referenceUrl": "https://zh.wikivoyage.org/wiki/Saint_Lucia"
+  },
+  {
+    "iso2": "KN",
+    "nameZh": "圣基茨和尼维斯",
+    "nameEn": "Saint Kitts and Nevis",
+    "continent": "North America",
+    "capitalZh": "巴斯特尔",
+    "capitalEn": "Basseterre",
+    "lat": 17.3026,
+    "lng": -62.7177,
+    "intro": "乘复古甘蔗观光火车环绕加勒比火山双岛，俯瞰两洋交汇的硫磺山要塞。",
+    "details": "圣基茨和尼维斯小巧安静，拥有世界遗产硫磺石山要塞国家公园与别具一格的窄轨风景小火车。旅游业精致低调，与尼维斯姊妹岛隔海相望，适合喜欢宁静小众加勒比历史海岛的旅行者。",
+    "score": {
+      "overall": 7.4,
+      "scenery": 8.4,
+      "culture": 7.4,
+      "value": 6.0,
+      "food": 7.2,
+      "transitEase": 6.0
+    },
+    "archetype": "风景为主",
+    "avgDailyBudgetRmb": 1020,
+    "visaForChinaPassport": {
+      "type": "电子签",
+      "summary": "需提前通过官方平台申请电子签证eVisa，通常审理约1-2周。"
+    },
+    "wuhanAccess": {
+      "intro": "经伦敦转机安提瓜/圣基茨，或经美东枢纽衔接SKB机场。",
+      "details": "无直飞航线，通常经2次以上中转（如伦敦—安提瓜—圣基茨SKB），总耗时约24-30小时。",
+      "flightHours": "约24-30小时",
+      "roundTripRmbRange": [
+        11000,
+        21000
+      ],
+      "transferHubs": [
+        "伦敦",
+        "安提瓜",
+        "迈阿密(需美签)"
+      ]
+    },
+    "seasons": {
+      "bestSeason": "12-4月",
+      "spring": {
+        "intro": "干爽晴朗，小火车观海视野绝佳。",
+        "details": "3-4月均温24-29°C。"
+      },
+      "summer": {
+        "intro": "湿热阵雨季，注意飓风预警。",
+        "details": "6-10月游客很少。"
+      },
+      "autumn": {
+        "intro": "降雨较多，部分餐厅轮休。",
+        "details": "11月下旬渐好。"
+      },
+      "winter": {
+        "intro": "邮轮与度假旺季，蓝天白沙。",
+        "details": "12-2月体验最舒适。"
+      }
+    },
+    "simSummary": "Flow/Digicel预付卡约15-25美元，巴斯特尔易购。",
+    "foreignerRestrictionsSummary": "英式右舵靠左行驶且租车须办临时驾照；使用东加勒比元，美元通用；关注与中建交状态（暂无外交关系，无当地使领馆，领事保护需依托周边机构）。",
+    "planSlugs": [],
+    "imageQuery": "Saint Kitts Brimstone Hill Fortress Nevis volcano beach",
+    "referenceUrl": "https://zh.wikivoyage.org/wiki/Saint_Kitts_and_Nevis"
+  },
+  {
+    "iso2": "VC",
+    "nameZh": "圣文森特和格林纳丁斯",
+    "nameEn": "Saint Vincent and the Grenadines",
+    "continent": "North America",
+    "capitalZh": "金斯敦",
+    "capitalEn": "Kingstown",
+    "lat": 13.1587,
+    "lng": -61.2248,
+    "intro": "多巴哥礁碧海绿龟环绕、帆船穿梭于32座珊瑚群岛间的加勒比隐世仙境。",
+    "details": "这里以帆船跳岛天堂格林纳丁斯群岛（贝基亚、多巴哥礁珊瑚保护区）和《加勒比海盗》取景湾闻名，游人极其稀少、海水纯净得近乎梦幻。适合预算充裕的海岛与帆船爱好者深度放空。",
+    "score": {
+      "overall": 7.7,
+      "scenery": 9.0,
+      "culture": 6.9,
+      "value": 5.8,
+      "food": 7.2,
+      "transitEase": 5.6
+    },
+    "archetype": "风景为主",
+    "avgDailyBudgetRmb": 1050,
+    "visaForChinaPassport": {
+      "type": "贴纸签",
+      "summary": "需提前向驻外机构核实入境签证/预先许可要求，部分情况下可经代理申请电子许可或贴纸签，出发前务必复核。"
+    },
+    "wuhanAccess": {
+      "intro": "经伦敦/多伦多或巴巴多斯中转飞往圣文森特阿盖尔机场SVD。",
+      "details": "多需2次及以上转机（如伦敦—巴巴多斯—圣文森特），全程约25-32小时。",
+      "flightHours": "约25-32小时",
+      "roundTripRmbRange": [
+        11500,
+        22000
+      ],
+      "transferHubs": [
+        "伦敦",
+        "巴巴多斯",
+        "多伦多(需加签)"
+      ]
+    },
+    "seasons": {
+      "bestSeason": "12-4月",
+      "spring": {
+        "intro": "信风稳定，多巴哥礁浮潜帆船黄金期。",
+        "details": "3-4月日均25-29°C。"
+      },
+      "summer": {
+        "intro": "雨量增多，进入飓风季。",
+        "details": "6-10月天气多变。"
+      },
+      "autumn": {
+        "intro": "全年淡季，部分帆船维护。",
+        "details": "11月底转晴。"
+      },
+      "winter": {
+        "intro": "全球顶级帆船度假季。",
+        "details": "12-2月晴朗清澈。"
+      }
+    },
+    "simSummary": "Digicel/Flow预付卡约15-25美元，主要市镇可买。",
+    "foreignerRestrictionsSummary": "英式靠左行驶，需办临时驾照；注意目前未与中国建交，无常驻中国使领馆，须严密留意出行风险与保险保障。",
+    "planSlugs": [],
+    "imageQuery": "Saint Vincent Grenadines Tobago Cays turquoise sailing",
+    "referenceUrl": "https://zh.wikivoyage.org/wiki/Saint_Vincent_and_the_Grenadines"
+  },
+  {
+    "iso2": "HT",
+    "nameZh": "海地",
+    "nameEn": "Haiti",
+    "continent": "North America",
+    "capitalZh": "太子港",
+    "capitalEn": "Port-au-Prince",
+    "lat": 18.5944,
+    "lng": -72.3074,
+    "intro": "拥有宏伟山巅拉费里埃城堡的世界遗产史诗，但当前因严峻安全局势暂不适宜旅游。",
+    "details": "海地曾是美洲首个独立黑人共和国，留存壮阔的拉费里埃城堡与拉巴迪海岸风光。然而近年国内帮派暴力与政治动荡持续恶化，国际航班大面积停摆、安全风险极高，目前强烈不建议任何常规观光旅行前往。",
+    "score": {
+      "overall": 2.9,
+      "scenery": 7.5,
+      "culture": 7.4,
+      "value": 6.5,
+      "food": 6.8,
+      "transitEase": 2.0
+    },
+    "archetype": "人文为主",
+    "avgDailyBudgetRmb": 550,
+    "visaForChinaPassport": {
+      "type": "免签",
+      "summary": "政策上对中国普通护照免签停留90天，但受当地极端治安危机及航线受限影响，当前强烈不建议赴海地旅游。"
+    },
+    "wuhanAccess": {
+      "intro": "常规国际航线严重受限或停航，暂无安全便捷的观光路线。",
+      "details": "往常需经美国迈阿密或巴拿马转机至太子港PAP；当前安全等级为极高风险，非紧急必要切勿前往。",
+      "flightHours": "航线受限（往常约24-30小时）",
+      "roundTripRmbRange": [
+        10000,
+        20000
+      ],
+      "transferHubs": [
+        "迈阿密(航线受限预警)",
+        "巴拿马城"
+      ]
+    },
+    "seasons": {
+      "bestSeason": "暂不建议前往（气候上12-4月干爽）",
+      "spring": {
+        "intro": "气候相对晴好，但治安风险极高。",
+        "details": "请暂缓所有赴海地观光计划。"
+      },
+      "summer": {
+        "intro": "酷热叠加飓风季与安全危机。",
+        "details": "不推荐前往。"
+      },
+      "autumn": {
+        "intro": "飓风与基础设施风险并存。",
+        "details": "不推荐前往。"
+      },
+      "winter": {
+        "intro": "虽为旱季，但当前持续发布高风险安全提醒。",
+        "details": "出行前必须严格遵循官方安全预警。"
+      }
+    },
+    "simSummary": "Digicel/Natcom（仅供资料参考，当前不推荐常规观光）。",
+    "foreignerRestrictionsSummary": "当前帮派控制、绑架与武装冲突风险极高，中国与海地尚未建交且缺乏常规领事保护能力，普通旅行者请务必绕行。",
+    "planSlugs": [],
+    "imageQuery": "Haiti Citadelle Laferriere historic fortress",
+    "referenceUrl": "https://zh.wikivoyage.org/wiki/Haiti"
+  },
+  {
+    "iso2": "TT",
+    "nameZh": "特立尼达和多巴哥",
+    "nameEn": "Trinidad and Tobago",
+    "continent": "North America",
+    "capitalZh": "西班牙港",
+    "capitalEn": "Port of Spain",
+    "lat": 10.6549,
+    "lng": -61.5019,
+    "intro": "钢鼓与卡利普索音乐诞生地、热力炸裂的二月狂欢节与多巴哥原始珊瑚生态。",
+    "details": "特立尼达和多巴哥是南加勒比的双岛国家，特岛以震撼世界的二月狂欢节（Carnival）和罕见天然沥青湖闻名，多巴哥则保有纯净碧湾与茂密热带雨林观鸟胜地。经济相对多元、消费适中，文化独特性鲜明。",
+    "score": {
+      "overall": 7.4,
+      "scenery": 8.1,
+      "culture": 8.3,
+      "value": 7.0,
+      "food": 8.2,
+      "transitEase": 6.4
+    },
+    "archetype": "人文与体验兼备",
+    "avgDailyBudgetRmb": 680,
+    "visaForChinaPassport": {
+      "type": "电子签",
+      "summary": "需提前通过官方渠道申请eVisa或联系使馆办理短期旅游签证，行前务必确认获批后再启程。"
+    },
+    "wuhanAccess": {
+      "intro": "经伦敦、阿姆斯特丹或巴拿马/迈阿密转机赴西班牙港POS。",
+      "details": "无美签可经武汉—伦敦/阿姆斯特丹转荷航/英航直航西班牙港，全程约22-28小时。",
+      "flightHours": "约22-28小时",
+      "roundTripRmbRange": [
+        9800,
+        18800
+      ],
+      "transferHubs": [
+        "伦敦",
+        "阿姆斯特丹",
+        "巴拿马城"
+      ]
+    },
+    "seasons": {
+      "bestSeason": "1-5月(含2月狂欢节)",
+      "spring": {
+        "intro": "旱季尾声晴朗干爽，皮革龟产卵季开启。",
+        "details": "3-5月海滩与观鸟条件均佳。"
+      },
+      "summer": {
+        "intro": "热带雨季闷热，但较少受正面飓风侵袭。",
+        "details": "6-10月午后阵雨频密。"
+      },
+      "autumn": {
+        "intro": "雨水渐收，淡季物价友好。",
+        "details": "11月底进入舒适期。"
+      },
+      "winter": {
+        "intro": "2月狂欢节震撼全场，住宿须提前半年预订。",
+        "details": "12-2月是全年最热闹舒适季节。"
+      }
+    },
+    "simSummary": "Digicel/bmobile预付卡约15-25美元，机场即可办理。",
+    "foreignerRestrictionsSummary": "英式右舵靠左行驶；特立尼达岛西班牙港部分社区治安一般，务必避开夜间偏僻区域并乘正规预约车；多巴哥岛则明显安静安全得多。",
+    "planSlugs": [],
+    "imageQuery": "Trinidad and Tobago Pigeon Point Carnival Port of Spain",
+    "referenceUrl": "https://zh.wikivoyage.org/wiki/Trinidad_and_Tobago"
+  },
+  {
+    "iso2": "AW",
+    "nameZh": "阿鲁巴",
+    "nameEn": "Aruba",
+    "continent": "North America",
+    "capitalZh": "奥拉涅斯塔德",
+    "capitalEn": "Oranjestad",
+    "lat": 12.5211,
+    "lng": -69.9683,
+    "intro": "位于飓风带之外的“幸福一岛”，火烈鸟漫步粉白沙滩、仙人掌荒原配玻璃碧海。",
+    "details": "阿鲁巴隶属荷兰王国，全年几乎无飓风、日照冠绝加勒比。鹰海滩被公认为世界顶级白沙滩，火烈鸟私岛（Flamingo Beach）火爆全球，奥拉涅斯塔德则满是糖果色荷式建筑。极度安全洁净、英语荷语通用，非常适合四季无忧海岛度假。",
+    "score": {
+      "overall": 8.4,
+      "scenery": 9.1,
+      "culture": 7.6,
+      "value": 6.1,
+      "food": 8.0,
+      "transitEase": 7.6
+    },
+    "archetype": "风景为主",
+    "avgDailyBudgetRmb": 1080,
+    "visaForChinaPassport": {
+      "type": "贴纸签",
+      "summary": "持有效多次申根、美、加、英或爱尔兰签证者可免签入境停留（≤30天）；否则须提前申请荷属加勒比签证。"
+    },
+    "wuhanAccess": {
+      "intro": "经阿姆斯特丹（荷航直飞）或美国迈阿密/纽约转机抵达。",
+      "details": "无美签走北京/上海/广州—阿姆斯特丹AMS—阿鲁巴AUA是最顺畅通道，全程约20-26小时。",
+      "flightHours": "约20-26小时",
+      "roundTripRmbRange": [
+        8800,
+        16800
+      ],
+      "transferHubs": [
+        "阿姆斯特丹",
+        "迈阿密(需美签)",
+        "巴拿马城"
+      ]
+    },
+    "seasons": {
+      "bestSeason": "全年皆宜（1-5月最佳）",
+      "spring": {
+        "intro": "信风微凉、阳光明媚，完全无梅雨困扰。",
+        "details": "3-5月日均26-30°C，极为舒爽。"
+      },
+      "summer": {
+        "intro": "因地处飓风带之外，夏季仍晴朗安全。",
+        "details": "6-8月日均27-32°C，信风解暑，性价比高于冬季。"
+      },
+      "autumn": {
+        "intro": "9-11月偶有短时阵雨但依然非常适合度假。",
+        "details": "房价相对低洼，海面平缓。"
+      },
+      "winter": {
+        "intro": "全球游客避寒高峰，沙滩气氛热烈。",
+        "details": "12-2月天气极佳但酒店需早订。"
+      }
+    },
+    "simSummary": "Setar/Digicel预付卡或国际eSIM约20-35美元，机场出口即售。",
+    "foreignerRestrictionsSummary": "务必提前免费在线填写ED Card电子入境卡并缴纳环保可持续费；美元全面通用；自来水经海水淡化可直接放心饮用；热门火烈鸟岛须住特定酒店或提前抢购日票。",
+    "planSlugs": [],
+    "imageQuery": "Aruba Eagle Beach Flamingo Island Oranjestad colorful",
+    "referenceUrl": "https://zh.wikivoyage.org/wiki/Aruba"
+  },
+  {
+    "iso2": "CW",
+    "nameZh": "库拉索",
+    "nameEn": "Curaçao",
+    "continent": "North America",
+    "capitalZh": "威廉斯塔德",
+    "capitalEn": "Willemstad",
+    "lat": 12.1696,
+    "lng": -68.99,
+    "intro": "加勒比海上的彩色“阿姆斯特丹”，世界遗产浮桥运河、蓝橙利口酒与绝美小众浮潜湾。",
+    "details": "同属荷属ABC群岛且位于飓风带以外的库拉索，比阿鲁巴更具文化厚度与高性价比。首府威廉斯塔德粉黄湖蓝的荷式山墙倒映在圣安娜湾，浮桥缓缓旋转开合，岛西30多处湛蓝小海湾浮潜随处可见海龟，体验丰富松弛。",
+    "score": {
+      "overall": 8.2,
+      "scenery": 8.9,
+      "culture": 8.2,
+      "value": 6.9,
+      "food": 8.0,
+      "transitEase": 7.3
+    },
+    "archetype": "风景与人文兼备",
+    "avgDailyBudgetRmb": 840,
+    "visaForChinaPassport": {
+      "type": "贴纸签",
+      "summary": "持有效多次申根、美、加、英或爱尔兰签证者可免签入境；否则须提前办理荷属加勒比签证。"
+    },
+    "wuhanAccess": {
+      "intro": "经阿姆斯特丹（荷航直航）或巴拿马/迈阿密转机赴库拉索CUR。",
+      "details": "武汉经京沪穗港飞阿姆斯特丹AMS转荷航直飞库拉索CUR，全程约20-26小时。",
+      "flightHours": "约20-26小时",
+      "roundTripRmbRange": [
+        8600,
+        16500
+      ],
+      "transferHubs": [
+        "阿姆斯特丹",
+        "迈阿密(需美签)",
+        "巴拿马城"
+      ]
+    },
+    "seasons": {
+      "bestSeason": "全年皆宜（1-5月晴燥最佳）",
+      "spring": {
+        "intro": "旱季明亮，西部海湾水清如玻璃。",
+        "details": "3-5月日均26-30°C，极为宜人。"
+      },
+      "summer": {
+        "intro": "远离飓风带，海风吹拂且价格温和。",
+        "details": "6-8月晴好干爽，潜水巅峰季。"
+      },
+      "autumn": {
+        "intro": "10-11月雨季偶有骤雨但很快放晴。",
+        "details": "淡季人少清静，性价比佳。"
+      },
+      "winter": {
+        "intro": "欧洲与北美度假高峰，老城灯饰璀璨。",
+        "details": "12-2月是全年最舒适时期。"
+      }
+    },
+    "simSummary": "Flow/Digicel预付卡或eSIM约15-30美元，机场及超市可购。",
+    "foreignerRestrictionsSummary": "入境前须在线填报Digital Immigration Card；强推租车探索西部海湾（公交班次少）；美元几乎通用；防晒霜请尽量选用海洋珊瑚友好配方。",
+    "planSlugs": [],
+    "imageQuery": "Curacao Willemstad Handelskade colorful buildings Queen Emma Bridge",
+    "referenceUrl": "https://zh.wikivoyage.org/wiki/Cura%C3%A7ao"
+  },
+  {
+    "iso2": "CR",
+    "nameZh": "哥斯达黎加",
+    "nameEn": "Costa Rica",
+    "continent": "North America",
+    "capitalZh": "圣何塞",
+    "capitalEn": "San Jose",
+    "lat": 9.9281,
+    "lng": -84.0907,
+    "intro": "地球生物多样性最惊人的“Pura Vida”纯净生态王国，云雾森林吊桥、树懒与活火山温泉。",
+    "details": "哥斯达黎加凭借约25%国土为自然保护区闻名于世，阿雷纳火山温泉、蒙特维德云雾林高空滑索、曼努埃尔安东尼奥海滩树懒以及太平洋赏鲸共同构筑顶级生态游体验。政治稳定、治安在拉美靠前，但生态门票与住宿物价偏北美水平。",
+    "score": {
+      "overall": 8.7,
+      "scenery": 9.6,
+      "culture": 7.6,
+      "value": 6.3,
+      "food": 7.6,
+      "transitEase": 7.2
+    },
+    "archetype": "风景为主",
+    "avgDailyBudgetRmb": 860,
+    "visaForChinaPassport": {
+      "type": "贴纸签",
+      "summary": "持有效多次美国、加拿大（剩余有效期内，通常B1/B2/旅游签均可）或部分发达国家签证/居留者可免签停留≤30天；否则需提前向哥驻华使馆办签。"
+    },
+    "wuhanAccess": {
+      "intro": "经马德里/巴黎/法兰克福直飞，或经美国休斯敦/迈阿密/洛杉矶转机。",
+      "details": "武汉经京沪飞马德里/巴黎/法兰克福转伊比利亚/法航/汉莎直抵圣何塞SJO，或持美签经休斯敦转机，总耗时约20-26小时。",
+      "flightHours": "约20-26小时",
+      "roundTripRmbRange": [
+        8500,
+        16500
+      ],
+      "transferHubs": [
+        "马德里",
+        "巴黎",
+        "休斯敦(需美签)",
+        "巴拿马城"
+      ]
+    },
+    "seasons": {
+      "bestSeason": "12-4月(旱季)",
+      "spring": {
+        "intro": "旱季末尾阳光明媚，最易看到火山全景。",
+        "details": "3-4月日均22-30°C，道路干爽宜四驱自驾。"
+      },
+      "summer": {
+        "intro": "绿意最盛的“绿色季节”，7月常有小旱季。",
+        "details": "6-8月上午多晴午后阵雨，托尔图格罗绿海龟产卵季开启。"
+      },
+      "autumn": {
+        "intro": "9-10月太平洋雨季巅峰，但加勒比海岸反而干爽。",
+        "details": "不少山地步道泥泞，但住宿折扣最大。"
+      },
+      "winter": {
+        "intro": "旱季黄金季，观鸟与火山温泉舒适满分。",
+        "details": "12-2月欧美避寒客扎堆，国家公园需提前抢票。"
+      }
+    },
+    "simSummary": "Kolbi/Claro/Liberty预付卡或国际eSIM约10-20美元，机场即买。",
+    "foreignerRestrictionsSummary": "租车强烈建议选4x4 SUV且务必核查当地强制第三者险（常有隐藏保费）；许多热门国家公园须提前在线购票预约限流；自驾尽量避免天黑后翻山与过溪。",
+    "planSlugs": [],
+    "imageQuery": "Costa Rica Arenal Volcano Monteverde cloud forest sloth",
+    "referenceUrl": "https://zh.wikivoyage.org/wiki/Costa_Rica"
+  },
+  {
+    "iso2": "PA",
+    "nameZh": "巴拿马",
+    "nameEn": "Panama",
+    "continent": "North America",
+    "capitalZh": "巴拿马城",
+    "capitalEn": "Panama City",
+    "lat": 8.9824,
+    "lng": -79.5199,
+    "intro": "世纪工程巴拿马运河巨轮过闸、拉美最繁华天际线与圣布拉斯原始水晶群岛。",
+    "details": "巴拿马既是连接南北美的航空超级枢纽（TOC机场），也是极富反差的宝藏国度：巴拿马城既有曼哈顿式摩天楼与殖民古城Casco Viejo，又有震撼的米拉弗洛雷斯运河船闸；外围博卡斯德尔托罗和圣布拉斯原住民群岛海水湛蓝纯净，消费相对哥斯达黎加亲民。",
+    "score": {
+      "overall": 8.2,
+      "scenery": 8.5,
+      "culture": 8.1,
+      "value": 7.6,
+      "food": 7.9,
+      "transitEase": 8.0
+    },
+    "archetype": "风景与体验兼备",
+    "avgDailyBudgetRmb": 560,
+    "visaForChinaPassport": {
+      "type": "贴纸签",
+      "summary": "持已使用过至少一次且剩余有效期≥6个月的美、加、英、澳、日、韩、新加坡或欧盟国家多次签证者可免签停留≤30天；否则需提前申请巴拿马贴纸签。"
+    },
+    "wuhanAccess": {
+      "intro": "经伊斯坦布尔、巴黎、阿姆斯特丹或马德里转机直抵巴拿马城TOC。",
+      "details": "土航经伊斯坦布尔、荷航经阿姆斯特丹、法航经巴黎或美航经迈阿密均直通中美洲最大枢纽巴拿马城TOC，全程约20-25小时。",
+      "flightHours": "约20-25小时",
+      "roundTripRmbRange": [
+        8200,
+        15800
+      ],
+      "transferHubs": [
+        "伊斯坦布尔",
+        "阿姆斯特丹",
+        "巴黎",
+        "马德里"
+      ]
+    },
+    "seasons": {
+      "bestSeason": "12-4月(旱季)",
+      "spring": {
+        "intro": "天清气朗，最适合运河观闸与圣布拉斯出海。",
+        "details": "3-4月日均25-33°C，晴天比例高。"
+      },
+      "summer": {
+        "intro": "热带雨季，午后短时倾盆雷雨后迅速放晴。",
+        "details": "6-8月博卡斯德尔托罗海浪佳且人少价低。"
+      },
+      "autumn": {
+        "intro": "10-11月雨量最大，但几乎无飓风侵袭。",
+        "details": "适合室内博物馆及咖啡产区博克特体验。"
+      },
+      "winter": {
+        "intro": "全年最干爽宜人的黄金窗口。",
+        "details": "12-2月日均24-31°C，运河游船与古城夜景最美。"
+      }
+    },
+    "simSummary": "Tigo/+Móvil预付卡或eSIM约10-15美元，机场及超市便捷办理。",
+    "foreignerRestrictionsSummary": "直接通用美元（辅币为等值巴波亚）；机场到市区及市内打车强烈建议用Uber；圣布拉斯群岛仅收现金且基础设施极简；入运河观闸注意查当天巨轮通行时刻。",
+    "planSlugs": [],
+    "imageQuery": "Panama Canal Miraflores locks Panama City Casco Viejo San Blas",
+    "referenceUrl": "https://zh.wikivoyage.org/wiki/Panama"
+  },
+  {
+    "iso2": "GT",
+    "nameZh": "危地马拉",
+    "nameEn": "Guatemala",
+    "continent": "North America",
+    "capitalZh": "危地马拉城",
+    "capitalEn": "Guatemala City",
+    "lat": 14.6349,
+    "lng": -90.5069,
+    "intro": "露营守望活火山喷发岩浆、隐于热带雨林之巅的蒂卡尔玛雅神庙与绝美阿蒂特兰湖。",
+    "details": "危地马拉是中美洲文明与奇观的巅峰：安提瓜彩色殖民古城被三座火山环抱，攀登阿卡特南戈火山可在夜晚直面富埃戈火山红彤彤的喷发岩浆；北方蒂卡尔玛雅金字塔群刺破绿海，消费低廉却视觉震撼拉满。",
+    "score": {
+      "overall": 8.4,
+      "scenery": 9.4,
+      "culture": 9.1,
+      "value": 8.9,
+      "food": 7.8,
+      "transitEase": 6.0
+    },
+    "archetype": "风景与人文兼备",
+    "avgDailyBudgetRmb": 340,
+    "visaForChinaPassport": {
+      "type": "贴纸签",
+      "summary": "危地马拉与我国未建交，目前个人需提前向驻第三国使领馆申请贴纸签（无常规美/申根免签待遇！务必行前核查领事规定）。"
+    },
+    "wuhanAccess": {
+      "intro": "经马德里直飞或经墨西哥城/巴拿马城/美国枢纽转机抵达危地马拉城GUA。",
+      "details": "无直飞，推荐经马德里MAD（伊比利亚航空）或墨西哥城MEX/巴拿马城PTY中转至GUA，全程约22-28小时。",
+      "flightHours": "约22-28小时",
+      "roundTripRmbRange": [
+        9200,
+        17800
+      ],
+      "transferHubs": [
+        "马德里",
+        "墨西哥城",
+        "巴拿马城",
+        "休斯敦(需美签)"
+      ]
+    },
+    "seasons": {
+      "bestSeason": "11-4月(旱季)",
+      "spring": {
+        "intro": "旱季末尾安提瓜圣周（复活节）花毯游行享誉全球。",
+        "details": "3-4月阿卡特南戈火山夜观岩浆成功率高。"
+      },
+      "summer": {
+        "intro": "雨季来临，雨林郁郁葱葱但下午多阵雨。",
+        "details": "6-9月火山云雾遮挡增多。"
+      },
+      "autumn": {
+        "intro": "10月暴雨较多，11月迅速转干爽。",
+        "details": "11月亡灵节巨型风筝节极其震撼。"
+      },
+      "winter": {
+        "intro": "全年最稳妥的火山徒步与湖泊观景季。",
+        "details": "12-2月白天舒适但高海拔火山夜宿可降至0-5°C需羽绒。"
+      }
+    },
+    "simSummary": "Tigo/Claro预付卡约10-15美元，安提瓜及机场可买。",
+    "foreignerRestrictionsSummary": "与我国尚未建交，境内无中国使领馆；避开危地马拉城治安极差的红区，落地后直奔安提瓜古城居住最为安全；火山夜宿须跟正规持证团队。",
+    "planSlugs": [],
+    "imageQuery": "Guatemala Antigua Acatenango Fuego volcano Tikal Lake Atitlan",
+    "referenceUrl": "https://zh.wikivoyage.org/wiki/Guatemala"
+  },
+  {
+    "iso2": "BZ",
+    "nameZh": "伯利兹",
+    "nameEn": "Belize",
+    "continent": "North America",
+    "capitalZh": "贝尔莫潘",
+    "capitalEn": "Belmopan",
+    "lat": 17.251,
+    "lng": -88.759,
+    "intro": "地球上最著名的深海奇观“大蓝洞”、加勒比堡礁潜水与丛林玛雅神庙。",
+    "details": "伯利兹是中美洲唯一的英语国家，拥有世界第二大堡礁系统和令潜水者与航拍控神往的伯利兹大蓝洞。内陆热带丛林藏着卡拉科尔与ATM水洞玛雅祭祀遗址，岛上氛围悠闲自在，整体物价明显高于邻国危地马拉和墨西哥。",
+    "score": {
+      "overall": 8.0,
+      "scenery": 9.2,
+      "culture": 7.9,
+      "value": 6.4,
+      "food": 7.5,
+      "transitEase": 6.4
+    },
+    "archetype": "风景为主",
+    "avgDailyBudgetRmb": 820,
+    "visaForChinaPassport": {
+      "type": "贴纸签",
+      "summary": "持有效多次美签或申根签可免签入境停留（需行前核验最新条例及免签费用）；否则需提前办理伯利兹贴纸签（无建交使馆）。"
+    },
+    "wuhanAccess": {
+      "intro": "经美国休斯敦/迈阿密或墨西哥坎昆/巴拿马城中转飞伯利兹城BZE。",
+      "details": "可经墨西哥城/坎昆陆路巴士入伯利兹，或航空转机BZE，全程约22-28小时。",
+      "flightHours": "约22-28小时",
+      "roundTripRmbRange": [
+        9500,
+        18500
+      ],
+      "transferHubs": [
+        "休斯敦(需美签)",
+        "迈阿密(需美签)",
+        "巴拿马城"
+      ]
+    },
+    "seasons": {
+      "bestSeason": "12-5月",
+      "spring": {
+        "intro": "旱季海水通透，航拍与深潜大蓝洞最佳。",
+        "details": "3-5月是观赏鲸鲨的季节，能见度极佳。"
+      },
+      "summer": {
+        "intro": "雨季与飓风季开始，午后阵雨增多。",
+        "details": "6-10月蚊虫较多但龙虾季美味。"
+      },
+      "autumn": {
+        "intro": "降雨巅峰，飓风概率较高。",
+        "details": "11月下旬逐渐转晴。"
+      },
+      "winter": {
+        "intro": "蓝天碧礁，岛屿度假氛围最惬意。",
+        "details": "12-2月均温23-28°C。"
+      }
+    },
+    "simSummary": "Digi/Smart当地卡约15-25美元，伯利兹城机场与圣佩德罗岛易购。",
+    "foreignerRestrictionsSummary": "与我国尚未建交，缺乏本地使领馆保护；伯利兹元与美元按2:1固定挂钩通用；离境注意查核机票是否含机场离境税；ATM水洞须跟持证向导且全程禁带相机。",
+    "planSlugs": [],
+    "imageQuery": "Belize Great Blue Hole Caye Caulker barrier reef",
+    "referenceUrl": "https://zh.wikivoyage.org/wiki/Belize"
+  },
+  {
+    "iso2": "SV",
+    "nameZh": "萨尔瓦多",
+    "nameEn": "El Salvador",
+    "continent": "North America",
+    "capitalZh": "圣萨尔瓦多",
+    "capitalEn": "San Salvador",
+    "lat": 13.6929,
+    "lng": -89.2182,
+    "intro": "治安焕然一新的“火山之国”，太平洋世界级冲浪海滩、碧绿火山口湖与Pupusa玉米饼。",
+    "details": "萨尔瓦多虽是中美洲面积最小国家，却聚集着20多座火山与顶级太平洋浪点（冲浪城El Tunco），近年来社会治安大幅改善吸引全球背包客涌入。圣安娜火山翠绿硫磺湖令人惊艳，物价非常亲民且美元直接通用。",
+    "score": {
+      "overall": 7.6,
+      "scenery": 8.4,
+      "culture": 7.5,
+      "value": 8.8,
+      "food": 7.7,
+      "transitEase": 6.6
+    },
+    "archetype": "风景与体验兼备",
+    "avgDailyBudgetRmb": 360,
+    "visaForChinaPassport": {
+      "type": "电子签",
+      "summary": "持有效多次美、加或申根签证可免签/便捷入境；普通护照可提前申请萨尔瓦多电子/领馆旅游签（须提前确认最新通道）。"
+    },
+    "wuhanAccess": {
+      "intro": "经马德里或休斯敦/迈阿密/巴拿马城中转飞往圣萨尔瓦多SAL。",
+      "details": "伊比利亚航空有马德里至圣萨尔瓦多直航，或经巴拿马/美国中转，全程约22-28小时。",
+      "flightHours": "约22-28小时",
+      "roundTripRmbRange": [
+        9200,
+        17800
+      ],
+      "transferHubs": [
+        "马德里",
+        "巴拿马城",
+        "休斯敦(需美签)"
+      ]
+    },
+    "seasons": {
+      "bestSeason": "11-4月(旱季)",
+      "spring": {
+        "intro": "天高气爽，攀登圣安娜火山视野清澈。",
+        "details": "3-4月日均24-32°C，冲浪海滩气氛极好。"
+      },
+      "summer": {
+        "intro": "南半球涌浪带来顶级大浪，雨季午后有雨。",
+        "details": "6-9月绿意极盛。"
+      },
+      "autumn": {
+        "intro": "雨水较丰，11月逐步放晴。",
+        "details": "11月底景色最佳。"
+      },
+      "winter": {
+        "intro": "干爽舒适，游客密度适中。",
+        "details": "12-2月是全年最佳入门期。"
+      }
+    },
+    "simSummary": "Tigo/Claro预付卡约5-15美元，机场即可办理。",
+    "foreignerRestrictionsSummary": "直接通用美元且部分商户支持比特币；仍须遵守当地夜间行车安全提示并避免偏远地区独行；徒步圣安娜火山须跟公园武装护林/向导团。",
+    "planSlugs": [],
+    "imageQuery": "El Salvador Santa Ana Volcano El Tunco surf beach",
+    "referenceUrl": "https://zh.wikivoyage.org/wiki/El_Salvador"
+  },
+  {
+    "iso2": "HN",
+    "nameZh": "洪都拉斯",
+    "nameEn": "Honduras",
+    "continent": "North America",
+    "capitalZh": "特古西加尔巴",
+    "capitalEn": "Tegucigalpa",
+    "lat": 14.0723,
+    "lng": -87.1921,
+    "intro": "罗阿坦岛世界顶级平价珊瑚礁考证潜水天堂与雕工绝伦的科潘玛雅雕塑遗址。",
+    "details": "洪都拉斯拥有两端极致反差：西侧内陆的科潘玛雅遗址以立体石雕与鲜艳金刚鹦鹉独树一帜；加勒比外海的罗阿坦岛与乌提拉岛则是全球考取PADI潜水证最便宜、珊瑚保存极佳的海岛乐园。务必绕开治安薄弱的大陆大城，直赴海岛或科潘。",
+    "score": {
+      "overall": 7.5,
+      "scenery": 8.7,
+      "culture": 8.2,
+      "value": 8.5,
+      "food": 7.4,
+      "transitEase": 5.8
+    },
+    "archetype": "风景与体验兼备",
+    "avgDailyBudgetRmb": 420,
+    "visaForChinaPassport": {
+      "type": "贴纸签",
+      "summary": "持有效美签/加签/申根签证者（剩≥6个月）按CA-4周边规则常可豁免申请，具体仍以洪使馆最新口径为准；无前述签证须办贴纸签。"
+    },
+    "wuhanAccess": {
+      "intro": "经休斯敦/迈阿密/巴拿马城或马德里转机赴罗阿坦RTB或圣佩德罗苏拉SAP。",
+      "details": "若纯为潜水建议直飞罗阿坦岛RTB避开本土大城转场，总飞行耗时约22-29小时。",
+      "flightHours": "约22-29小时",
+      "roundTripRmbRange": [
+        9500,
+        18200
+      ],
+      "transferHubs": [
+        "休斯敦(需美签)",
+        "迈阿密(需美签)",
+        "巴拿马城"
+      ]
+    },
+    "seasons": {
+      "bestSeason": "12-4月",
+      "spring": {
+        "intro": "罗阿坦岛海水澄澈、鲸鲨偶遇率升高。",
+        "details": "3-4月干爽晴好，潜水与遗址双佳。"
+      },
+      "summer": {
+        "intro": "加勒比海温暖平静但本土雨季渐强。",
+        "details": "6-9月午后多雷雨，珊瑚能见度仍不俗。"
+      },
+      "autumn": {
+        "intro": "海岛雨量巅峰，留意热带风暴。",
+        "details": "10-11月不建议首要安排。"
+      },
+      "winter": {
+        "intro": "科潘古城气候凉爽舒适。",
+        "details": "12-2月罗阿坦偶有北风降雨但总体惬意。"
+      }
+    },
+    "simSummary": "Tigo/Claro预付卡约10-15美元，海岛镇中心易买。",
+    "foreignerRestrictionsSummary": "特古西加尔巴与圣佩德罗苏拉大陆市区治安偏弱，切勿夜间闲逛或乘坐普通公交；罗阿坦岛及科潘小镇相对安全得多；务必购买含潜水减压舱保障的保险。",
+    "planSlugs": [],
+    "imageQuery": "Honduras Roatan coral reef Copan Maya ruins macaws",
+    "referenceUrl": "https://zh.wikivoyage.org/wiki/Honduras"
+  },
+  {
+    "iso2": "NI",
+    "nameZh": "尼加拉瓜",
+    "nameEn": "Nicaragua",
+    "continent": "North America",
+    "capitalZh": "马那瓜",
+    "capitalEn": "Managua",
+    "lat": 12.115,
+    "lng": -86.2362,
+    "intro": "从活火山黑沙斜坡踏板俯冲而下，搭配格拉纳达彩色殖民古城与双火山湖心岛。",
+    "details": "尼加拉瓜在中美洲兼具惊险与性价比：莱昂市旁塞罗内格罗火山滑沙令人肾上腺素飙升，格拉纳达古城典雅浪漫，尼加拉瓜湖心的奥梅特佩双火山岛原始静谧。整体消费极低，游客远少于邻国哥斯达黎加。",
+    "score": {
+      "overall": 7.6,
+      "scenery": 8.6,
+      "culture": 7.8,
+      "value": 9.0,
+      "food": 7.3,
+      "transitEase": 6.0
+    },
+    "archetype": "体验为主",
+    "avgDailyBudgetRmb": 310,
+    "visaForChinaPassport": {
+      "type": "电子签",
+      "summary": "持有效美、加或申根签证者可在口岸缴卡费便捷入境；其他情况须提前向使馆提交入境申请/电子预审，行前核验最新政令。"
+    },
+    "wuhanAccess": {
+      "intro": "经美国枢纽/巴拿马城或墨西哥城中转飞往马那瓜MGA。",
+      "details": "也可飞圣何塞（哥斯达黎加）后乘大巴陆路北上进入格拉纳达，总飞行耗时约22-28小时。",
+      "flightHours": "约22-28小时",
+      "roundTripRmbRange": [
+        9200,
+        17800
+      ],
+      "transferHubs": [
+        "巴拿马城",
+        "墨西哥城",
+        "迈阿密(需美签)"
+      ]
+    },
+    "seasons": {
+      "bestSeason": "12-4月(旱季)",
+      "spring": {
+        "intro": "旱季末尾炎热但天空湛蓝，火山滑沙体验极佳。",
+        "details": "3-4月低地酷热达34-37°C，防晒补水重要。"
+      },
+      "summer": {
+        "intro": "雨季让奥梅特佩岛苍翠如画，冲浪海浪正佳。",
+        "details": "6-9月午后多雷雨。"
+      },
+      "autumn": {
+        "intro": "雨水较丰，旅行者极少。",
+        "details": "11月下旬渐转旱季。"
+      },
+      "winter": {
+        "intro": "全年最舒适清朗的户外窗口。",
+        "details": "12-2月日均24-31°C，少雨宜游。"
+      }
+    },
+    "simSummary": "Claro/Tigo预付卡约5-10美元，机场或街边便利店即购。",
+    "foreignerRestrictionsSummary": "严格禁止携带无人机入境（机场海关会直接扣留！）；避免拍摄警察及敏感政治集会；尽量选正规接驳小巴并避开夜间跨城赶路。",
+    "planSlugs": [],
+    "imageQuery": "Nicaragua Granada colorful cathedral volcano boarding Ometepe",
+    "referenceUrl": "https://zh.wikivoyage.org/wiki/Nicaragua"
+  },
+  {
+    "iso2": "BR",
+    "nameZh": "巴西",
+    "nameEn": "Brazil",
+    "continent": "South America",
+    "capitalZh": "巴西利亚",
+    "capitalEn": "Brasilia",
+    "lat": -15.7975,
+    "lng": -47.8919,
+    "intro": "中国护照免签直入的南美巨兽，里约耶稣像、伊瓜苏瀑布、亚马逊雨林与千湖白沙沙漠。",
+    "details": "巴西面积居世界第五，风光从里约热内卢的海湾奇峰与桑巴狂欢节，一路延展到世界最宽伊瓜苏大瀑布、神秘亚马逊流域以及旱季美如梦境的拉克伊斯千湖沙漠。2026年起中巴实现互免30天短期旅游签证（已延长至2028年底），烤肉与莓果碗物美价廉，但城市防盗需时刻警觉。",
+    "score": {
+      "overall": 8.9,
+      "scenery": 9.6,
+      "culture": 8.7,
+      "value": 8.2,
+      "food": 8.6,
+      "transitEase": 7.0
+    },
+    "archetype": "风景与体验兼备",
+    "avgDailyBudgetRmb": 460,
+    "visaForChinaPassport": {
+      "type": "免签",
+      "summary": "2026年5月起巴西对中国普通护照实施对等免签（已宣布延长至2028年12月31日），每次短期旅游/商务停留不超过30天，需备返程机票和住宿证明。"
+    },
+    "wuhanAccess": {
+      "intro": "经北京（国航经马德里飞圣保罗）或经迪拜/多哈/亚的斯亚贝巴/欧洲转机抵达。",
+      "details": "武汉经京沪穗或中东飞圣保罗GRU/里约GIG，总时长约22-28小时；国航北京—马德里—圣保罗联程无需申根签（过境免签区核验）非常热门。",
+      "flightHours": "约22-28小时",
+      "roundTripRmbRange": [
+        9200,
+        17500
+      ],
+      "transferHubs": [
+        "马德里",
+        "迪拜/多哈",
+        "亚的斯亚贝巴",
+        "巴黎"
+      ]
+    },
+    "seasons": {
+      "bestSeason": "5-9月(千湖沙漠/干爽) / 2月(狂欢节)",
+      "spring": {
+        "intro": "南半球春季9-11月花开渐暖，伊瓜苏水量丰沛。",
+        "details": "此时段机票温和，里约日均22-28°C舒适宜游，千湖沙漠潟湖逐步退水。"
+      },
+      "summer": {
+        "intro": "南半球盛夏12-2月，海滩热辣且2月里约狂欢节沸腾全城。",
+        "details": "酷热潮湿（常超34°C），阵雨频密且狂欢节房价暴涨数倍，须提前半年订房。"
+      },
+      "autumn": {
+        "intro": "南半球秋季3-5月暑气消退，雨林降雨渐收。",
+        "details": "里约晴朗通透、伊瓜苏极壮观，性价比高。"
+      },
+      "winter": {
+        "intro": "南半球凉爽旱季6-8月，正是拉克伊斯千湖白沙沙漠最巅峰！",
+        "details": "6-8月千湖沙漠蓄满翡翠碧水，里约白天20-26°C清爽舒适堪称避暑。"
+      }
+    },
+    "simSummary": "Claro/Vivo/TIM旅游卡或国际eSIM约30-60雷亚尔，巴西购本地卡常需CPF税号，强烈建议行前买好支持巴西的eSIM！",
+    "foreignerRestrictionsSummary": "切勿在里约/圣保罗街头边走边低头看手机或佩戴显眼首饰防飞车抢劫，远离贫民窟未导览区域；叫车统一用Uber；建议提前接种黄热病疫苗（亚马逊/伊瓜苏出行常用）；多数城市刷卡普及但仍需备少量小额现金。",
+    "planSlugs": [],
+    "imageQuery": "Brazil Rio de Janeiro Christ the Redeemer Iguazu Falls Lencois Maranhenses",
+    "referenceUrl": "https://zh.wikivoyage.org/wiki/Brazil"
+  },
+  {
+    "iso2": "AR",
+    "nameZh": "阿根廷",
+    "nameEn": "Argentina",
+    "continent": "South America",
+    "capitalZh": "布宜诺斯艾利斯",
+    "capitalEn": "Buenos Aires",
+    "lat": -34.6037,
+    "lng": -58.3816,
+    "intro": "地球最南端巴塔哥尼亚莫雷诺冰川、菲茨罗伊峰徒步、探戈之都与顶级炭烤牛排红酒。",
+    "details": "阿根廷将欧洲风情的布宜诺斯艾利斯、雷霆万钧的伊瓜苏瀑布阿根廷侧、世界尽头乌斯怀亚（南极门户）以及莫雷诺万年冰川融为一体。牛排、马尔贝克红酒与咖啡馆文化令人沉醉，是南美风景上限最高的终极目的地之一。",
+    "score": {
+      "overall": 9.3,
+      "scenery": 9.8,
+      "culture": 9.0,
+      "value": 7.6,
+      "food": 9.2,
+      "transitEase": 7.3
+    },
+    "archetype": "风景与人文兼备",
+    "avgDailyBudgetRmb": 560,
+    "visaForChinaPassport": {
+      "type": "贴纸签",
+      "summary": "重大利好：持有效美国B1/B2等签证者自2025年7月起可免签/快捷入境阿根廷（单次≤30天，可延一次）；无美签但持申根签可办电子旅行许可AVE，否则须办贴纸签。"
+    },
+    "wuhanAccess": {
+      "intro": "经多哈/迪拜（衔接圣保罗）或马德里/巴黎/亚的斯亚贝巴转机赴布宜诺斯艾利斯。",
+      "details": "东航/汉莎/法航/卡塔尔/埃塞俄比亚航空均有联程赴布市EZE，总航程耗时约24-30小时；注意布市有两个机场（EZE国际与AEP国内），转飞巴塔哥尼亚需预留充裕时间。",
+      "flightHours": "约24-30小时",
+      "roundTripRmbRange": [
+        9800,
+        18800
+      ],
+      "transferHubs": [
+        "马德里",
+        "迪拜/多哈",
+        "亚的斯亚贝巴",
+        "圣保罗"
+      ]
+    },
+    "seasons": {
+      "bestSeason": "10-3月(南半球春夏/巴塔哥尼亚)",
+      "spring": {
+        "intro": "南半球春季9-11月布宜诺斯艾利斯蓝花楹全城紫雾浪漫。",
+        "details": "10月底至11月冰川徒步与南极邮轮季开启，机酒较盛夏温和。"
+      },
+      "summer": {
+        "intro": "南半球盛夏12-2月是巴塔哥尼亚与南极航线绝对巅峰！",
+        "details": "莫雷诺冰川与菲茨罗伊峰日照长达16小时（白天12-20°C），布市则酷热潮湿。"
+      },
+      "autumn": {
+        "intro": "南半球秋季3-5月巴塔哥尼亚山林绯红如油画。",
+        "details": "3-4月艾尔查腾徒步秋色封神且人流减少，性价比极高。"
+      },
+      "winter": {
+        "intro": "南半球冬季6-8月巴里洛切与乌斯怀亚进入滑雪季。",
+        "details": "布市湿冷（8-15°C），南部部分徒步线路大雪封闭但可观赏冰川与滑雪。"
+      }
+    },
+    "simSummary": "Claro/Personal/Movistar预付卡或支持阿根廷的eSIM约5-15美元，街头报刊亭Kiosco购买即可。",
+    "foreignerRestrictionsSummary": "阿根廷比索汇率波动剧烈，刷外币信用卡（自动结算优惠旅游汇率）或携崭新100美元现金换汇极为重要，出发前查询最新汇率差；大城市夜间防飞抢；乌斯怀亚和埃尔卡拉法特强风严寒需冲锋衣。",
+    "planSlugs": [],
+    "imageQuery": "Argentina Perito Moreno Glacier Fitz Roy Patagonia Buenos Aires",
+    "referenceUrl": "https://zh.wikivoyage.org/wiki/Argentina"
+  },
+  {
+    "iso2": "CL",
+    "nameZh": "智利",
+    "nameEn": "Chile",
+    "continent": "South America",
+    "capitalZh": "圣地亚哥",
+    "capitalEn": "Santiago",
+    "lat": -33.4489,
+    "lng": -70.6693,
+    "intro": "地球最干阿塔卡马火星荒漠、百内国家公园三塔花岗岩峰与太平洋孤岛复活节岛石像。",
+    "details": "智利是一条纵跨4000公里的极致地理走廊：北端阿塔卡马沙漠拥有世界最纯净星空与盐湖火烈鸟，中部圣地亚哥周边酒庄密布、瓦尔帕莱索涂鸦缤纷，南端百内国家公园被誉为世界顶级徒步圣地，外海还有神秘莫艾石像复活节岛。",
+    "score": {
+      "overall": 9.2,
+      "scenery": 9.9,
+      "culture": 8.4,
+      "value": 7.0,
+      "food": 8.3,
+      "transitEase": 7.8
+    },
+    "archetype": "风景为主",
+    "avgDailyBudgetRmb": 720,
+    "visaForChinaPassport": {
+      "type": "贴纸签",
+      "summary": "持剩余有效期≥6个月的有效美国或加拿大签证（不含过境签）可免签入境智利（单次≤90天）；否则需提前申请智利旅游贴纸签。"
+    },
+    "wuhanAccess": {
+      "intro": "经马德里/巴黎/悉尼/奥克兰或圣保罗转机飞抵圣地亚哥SCL。",
+      "details": "无美签可经武汉—悉尼/奥克兰（LATAM直航圣地亚哥）或经马德里/巴黎中转，总时长约24-30小时。",
+      "flightHours": "约24-30小时",
+      "roundTripRmbRange": [
+        9500,
+        18500
+      ],
+      "transferHubs": [
+        "马德里",
+        "巴黎",
+        "悉尼/奥克兰",
+        "圣保罗"
+      ]
+    },
+    "seasons": {
+      "bestSeason": "10-4月(百内/全国) / 全年(阿塔卡马)",
+      "spring": {
+        "intro": "南半球春季9-11月雪山融水丰沛、野花盛开。",
+        "details": "10-11月百内徒步季启动，风力略强但景色通透。"
+      },
+      "summer": {
+        "intro": "南半球盛夏12-2月百内W线与O线徒步巅峰。",
+        "details": "圣地亚哥干热晴朗（25-32°C），巴塔哥尼亚极昼长日照且住宿需提前半年抢订。"
+      },
+      "autumn": {
+        "intro": "南半球秋季3-5月百内山谷层林金红。",
+        "details": "3-4月风速降低、游客渐散，是摄影与徒步公认最佳窗口。"
+      },
+      "winter": {
+        "intro": "南半球冬季6-8月安第斯山滑雪盛季，阿塔卡马观星极净。",
+        "details": "百内O线封闭且严寒，但北端阿塔卡马白天依然温暖干燥。"
+      }
+    },
+    "simSummary": "Entel/Movistar/WOM预付卡或eSIM约5-12美元，国内手机入境30天内无需担心IMEI锁网注册。",
+    "foreignerRestrictionsSummary": "智利海关严禁携带任何新鲜蔬果、肉类、坚果及蜂蜜入境（查出重罚！）；复活节岛须提前购返程机票、合规酒店订单并填写FUI入境表；南部百内狂风骤变需防风防水硬壳装。",
+    "planSlugs": [],
+    "imageQuery": "Chile Torres del Paine Atacama Desert Easter Island Moai",
+    "referenceUrl": "https://zh.wikivoyage.org/wiki/Chile"
+  },
+  {
+    "iso2": "PE",
+    "nameZh": "秘鲁",
+    "nameEn": "Peru",
+    "continent": "South America",
+    "capitalZh": "利马",
+    "capitalEn": "Lima",
+    "lat": -12.0464,
+    "lng": -77.0428,
+    "intro": "云雾深处的失落之城马丘比丘、七彩丹霞彩虹山、神秘纳斯卡地画与全球顶级美食之都。",
+    "details": "秘鲁是安第斯文明与南美美食的双重巅峰：库斯科印加石墙与马丘比丘令人敬畏，利马则云集多家全球50佳餐厅（酸橘汁腌鱼Ceviche封神），南线还有沙漠绿洲瓦卡奇纳滑沙与亚马逊雨林。消费适中，历史密度震撼全球。",
+    "score": {
+      "overall": 9.2,
+      "scenery": 9.6,
+      "culture": 9.6,
+      "value": 8.4,
+      "food": 9.4,
+      "transitEase": 7.0
+    },
+    "archetype": "风景与人文兼备",
+    "avgDailyBudgetRmb": 450,
+    "visaForChinaPassport": {
+      "type": "贴纸签",
+      "summary": "持剩余有效期≥6个月的有效美国、加拿大、英国、澳大利亚或申根签证/永居卡可免签入境停留（180天）；否则需提前申请秘鲁贴纸签。"
+    },
+    "wuhanAccess": {
+      "intro": "经马德里、巴黎、阿姆斯特丹或北美枢纽转机直飞利马LIM。",
+      "details": "无美签优选经欧洲马德里MAD/巴黎CDG/阿姆斯特丹AMS直飞利马，总耗时约23-29小时。",
+      "flightHours": "约23-29小时",
+      "roundTripRmbRange": [
+        9200,
+        17800
+      ],
+      "transferHubs": [
+        "马德里",
+        "巴黎",
+        "阿姆斯特丹",
+        "圣保罗"
+      ]
+    },
+    "seasons": {
+      "bestSeason": "5-9月(安第斯旱季)",
+      "spring": {
+        "intro": "安第斯秋季过渡期4-5月雨水骤减、山峦翠绿。",
+        "details": "此时段马丘比丘少雾且游客尚未达到暑期高峰，体验极佳。"
+      },
+      "summer": {
+        "intro": "南半球冬旱季6-8月是马丘比丘与印加古道绝对黄金期！",
+        "details": "高原天天湛蓝少雨，但早晚寒凉（0-18°C）需备羽绒，旺季门票须提前数月抢订。"
+      },
+      "autumn": {
+        "intro": "南半球春季9-11月渐有小雨但野花绽放。",
+        "details": "利马仍多海雾，库斯科体感舒适。"
+      },
+      "winter": {
+        "intro": "南半球雨季12-3月，安第斯山区暴雨浓雾频发。",
+        "details": "2月经典印加古道闭园维护，但利马海岸线反而迎来全年最晴朗温暖夏日！"
+      }
+    },
+    "simSummary": "Claro/Entel/Movistar预付卡或eSIM约10-15美元，利马市区门店及机场易购。",
+    "foreignerRestrictionsSummary": "库斯科（3400米）和彩虹山（5000米）海拔极高，务必先飞库斯科/圣谷缓步适应防高反；马丘比丘已实行严格分时段分路线实名限流，切勿临时购票；利马与库斯科老城注意防扒防抢。",
+    "planSlugs": [],
+    "imageQuery": "Peru Machu Picchu Cusco Rainbow Mountain Huacachina",
+    "referenceUrl": "https://zh.wikivoyage.org/wiki/Peru"
+  },
+  {
+    "iso2": "BO",
+    "nameZh": "玻利维亚",
+    "nameEn": "Bolivia",
+    "continent": "South America",
+    "capitalZh": "苏克雷",
+    "capitalEn": "Sucre",
+    "lat": -19.0196,
+    "lng": -65.2619,
+    "intro": "雨季天地合一的乌尤尼“天空之镜”、红湖火烈鸟与拉巴斯云端空中缆车地铁。",
+    "details": "玻利维亚是南美最具超现实色彩的高原秘境：乌尤尼盐沼旱季有无限六边形纯白盐原，雨季积水化身震撼全球的天空之镜；波托西与拉巴斯魔幻山城则自带赛博朋克与印第安交融气质。物价全南美最低之一，但高海拔与硬核路况挑战不小。",
+    "score": {
+      "overall": 8.6,
+      "scenery": 9.8,
+      "culture": 8.5,
+      "value": 9.0,
+      "food": 7.6,
+      "transitEase": 5.3
+    },
+    "archetype": "风景为主",
+    "avgDailyBudgetRmb": 340,
+    "visaForChinaPassport": {
+      "type": "贴纸签",
+      "summary": "推荐提前赴玻驻华使领馆申请贴纸签最稳妥；部分国际机场口岸（如拉巴斯/圣克鲁斯）历史上提供带邀请/黄热病证明材料的有条件落地签，但现场审核严苛易拒，切勿盲赌！"
+    },
+    "wuhanAccess": {
+      "intro": "经马德里/迈阿密/圣保罗或利马中转飞往拉巴斯LPB或圣克鲁斯VVI。",
+      "details": "常见走武汉—马德里/圣保罗—圣克鲁斯/拉巴斯，亦可飞秘鲁利马后转机或跨提提卡卡湖陆路入境，全程约25-32小时。",
+      "flightHours": "约25-32小时",
+      "roundTripRmbRange": [
+        10200,
+        19500
+      ],
+      "transferHubs": [
+        "圣保罗",
+        "利马",
+        "马德里",
+        "迈阿密(需美签)"
+      ]
+    },
+    "seasons": {
+      "bestSeason": "1-3月(天空之镜) / 5-9月(旱季六边形盐原)",
+      "spring": {
+        "intro": "3月底-4月雨停渐干，仍有机率拍到浅水镜面。",
+        "details": "气候微凉干爽，天空纯净度飙升。"
+      },
+      "summer": {
+        "intro": "南半球干冷冬季6-8月，盐沼化为纯白几何沙漠。",
+        "details": "可深入鱼岛拍巨型仙人掌，但夜间严寒常达-10°C且风大。"
+      },
+      "autumn": {
+        "intro": "南半球春季9-11月气温回升，红湖火烈鸟活跃。",
+        "details": "阳光刺眼防晒极重要，几乎无雨。"
+      },
+      "winter": {
+        "intro": "南半球雨季1-3月是乌尤尼“天空之镜”巅峰期！",
+        "details": "盐原覆薄水倒映漫天银河云朵，但若降雨过大则部分区域车辆禁入。"
+      }
+    },
+    "simSummary": "Entel/Tigo当地预付卡约5-10美元，信号在高原荒漠大面积空白须备离线地图。",
+    "foreignerRestrictionsSummary": "拉巴斯机场海拔逾4000米、乌尤尼3650米，极易发生严重高原反应，建议从低海拔圣克鲁斯或秘鲁圣谷渐进爬升；入境需备有效黄热病疫苗黄皮书（若去雨林或从疫区入）；警惕假钞与高原昼夜温差。",
+    "planSlugs": [],
+    "imageQuery": "Bolivia Salar de Uyuni mirror reflection La Paz cable car",
+    "referenceUrl": "https://zh.wikivoyage.org/wiki/Bolivia"
+  },
+  {
+    "iso2": "CO",
+    "nameZh": "哥伦比亚",
+    "nameEn": "Colombia",
+    "continent": "South America",
+    "capitalZh": "波哥大",
+    "capitalEn": "Bogota",
+    "lat": 4.711,
+    "lng": -74.0721,
+    "intro": "加勒比海童话古城卡塔赫纳、四季如春的麦德林空中缆车与云雾咖啡轴线巨型蜡棕榈。",
+    "details": "哥伦比亚已摆脱刻板旧印象，成为南美最受追捧的宝藏目的地之一：科科拉山谷60米高的世界最高蜡棕榈宛如电影仙境，卡塔赫纳老城鲜花满墙热力四射，瓜塔佩巨石与麦德林文化复苏同样迷人。物价极其亲民、咖啡水果冠绝拉美。",
+    "score": {
+      "overall": 8.6,
+      "scenery": 9.2,
+      "culture": 8.8,
+      "value": 8.9,
+      "food": 8.4,
+      "transitEase": 7.1
+    },
+    "archetype": "风景与人文兼备",
+    "avgDailyBudgetRmb": 340,
+    "visaForChinaPassport": {
+      "type": "电子签",
+      "summary": "持有效剩余≥180天美国或申根居留/签证（排除过境签）可免签停留90天；否则可在线申请哥伦比亚电子签eVisa，通常审理1-2周。"
+    },
+    "wuhanAccess": {
+      "intro": "经马德里、巴黎、阿姆斯特丹、法兰克福或伊斯坦布尔转机直飞波哥大BOG。",
+      "details": "无需美签有多条欧洲直飞选择（MAD/CDG/AMS/IST直航BOG），全程耗时约21-27小时。",
+      "flightHours": "约21-27小时",
+      "roundTripRmbRange": [
+        8600,
+        16500
+      ],
+      "transferHubs": [
+        "马德里",
+        "巴黎",
+        "阿姆斯特丹",
+        "伊斯坦布尔"
+      ]
+    },
+    "seasons": {
+      "bestSeason": "12-3月 / 7-8月(相对干爽)",
+      "spring": {
+        "intro": "地处赤道近旁四季如春，4-5月雨水偏多。",
+        "details": "城市按海拔分冷暖（波哥大凉爽约15°C，卡塔赫纳终年炎热30°C）。"
+      },
+      "summer": {
+        "intro": "7-8月小旱季气候舒爽，麦德林鲜花节震撼。",
+        "details": "非常适合咖啡产区徒步与城市探访。"
+      },
+      "autumn": {
+        "intro": "10-11月全境降雨巅峰，但卡尼奥克里斯塔莱斯五彩河最艳。",
+        "details": "五彩河（6-11月）色彩奇幻如液态彩虹。"
+      },
+      "winter": {
+        "intro": "全年最干爽晴朗的黄金度假期。",
+        "details": "12-2月卡塔赫纳海岸与泰罗纳公园极美。"
+      }
+    },
+    "simSummary": "Claro/Movistar/Tigo预付卡或eSIM约5-12美元，波哥大机场即购并护照激活。",
+    "foreignerRestrictionsSummary": "务必牢记当地生存法则“No dar papaya（勿露财）”——街边少玩手机、夜间避免独自走入偏暗街区并统一用Uber打车；波哥大海拔2600米初到微凉微喘；离开泰罗纳等热带保护区建议接种黄热病疫苗。",
+    "planSlugs": [],
+    "imageQuery": "Colombia Cartagena old town Cocora Valley Medellin Guatape",
+    "referenceUrl": "https://zh.wikivoyage.org/wiki/Colombia"
+  },
+  {
+    "iso2": "EC",
+    "nameZh": "厄瓜多尔",
+    "nameEn": "Ecuador",
+    "continent": "South America",
+    "capitalZh": "基多",
+    "capitalEn": "Quito",
+    "lat": -0.1807,
+    "lng": -78.4678,
+    "intro": "达尔文进化论灵感来源地加拉帕戈斯群岛、世界遗产高原古城基多与安第斯火山大道。",
+    "details": "厄瓜多尔浓缩了地球四大生态带于一身：亚马逊雨林、安第斯雪顶活火山科托帕希、云端古城基多，以及动物完全不怕人类的世界自然圣地加拉帕戈斯群岛（巨龟、海鬣蜥、蓝脚鲣鸟）。本土消费便宜但加拉帕戈斯门票与船宿昂贵，直接通用美元。",
+    "score": {
+      "overall": 8.4,
+      "scenery": 9.6,
+      "culture": 8.3,
+      "value": 7.4,
+      "food": 8.0,
+      "transitEase": 6.6
+    },
+    "archetype": "风景为主",
+    "avgDailyBudgetRmb": 580,
+    "visaForChinaPassport": {
+      "type": "电子签",
+      "summary": "注意：厄瓜多尔已于2024年7月暂停对中国护照免签政策，目前需提前在线申请电子签/领馆签证（务必行前核验最新政策）。"
+    },
+    "wuhanAccess": {
+      "intro": "经马德里或阿姆斯特丹直飞基多UIO/瓜亚基尔GYE最顺畅。",
+      "details": "荷航阿姆斯特丹与伊比利亚航空马德里均有直达航线赴厄瓜多尔，全程约22-28小时。",
+      "flightHours": "约22-28小时",
+      "roundTripRmbRange": [
+        9200,
+        17800
+      ],
+      "transferHubs": [
+        "阿姆斯特丹",
+        "马德里",
+        "巴拿马城"
+      ]
+    },
+    "seasons": {
+      "bestSeason": "6-9月(高原旱季) / 全年(加拉帕戈斯)",
+      "spring": {
+        "intro": "3-5月加拉帕戈斯海水温暖清澈，最适合浮潜。",
+        "details": "高原区午后阵雨较多，但山谷绿意盎然。"
+      },
+      "summer": {
+        "intro": "6-9月安第斯高原干爽晴朗，最易见科托帕希雪峰！",
+        "details": "此时加拉帕戈斯受秘鲁寒流影响水温偏凉但海鸟繁殖及海洋生物极活跃。"
+      },
+      "autumn": {
+        "intro": "10-11月过渡季，游客较少物价友好。",
+        "details": "气候宜人温和。"
+      },
+      "winter": {
+        "intro": "12-2月加拉帕戈斯暖水季回归，小巨龟孵化。",
+        "details": "基多雨季渐起，须注意随身备雨具。"
+      }
+    },
+    "simSummary": "Claro/Movistar预付卡约10-15美元，加拉帕戈斯外岛信号较弱。",
+    "foreignerRestrictionsSummary": "近年沿海城市（如瓜亚基尔）治安波动，请务必关注最新安全警告并尽量直飞基多中转加拉帕戈斯；进入加拉帕戈斯须缴纳高额国家公园门票（已调涨至200美元）及过境控制卡；通用美元，备小额钞票。",
+    "planSlugs": [],
+    "imageQuery": "Ecuador Galapagos Islands giant tortoise Quito Cotopaxi volcano",
+    "referenceUrl": "https://zh.wikivoyage.org/wiki/Ecuador"
+  },
+  {
+    "iso2": "UY",
+    "nameZh": "乌拉圭",
+    "nameEn": "Uruguay",
+    "continent": "South America",
+    "capitalZh": "蒙得维的亚",
+    "capitalEn": "Montevideo",
+    "lat": -34.9011,
+    "lng": -56.1645,
+    "intro": "南美最松弛安全的“南美瑞士”，科洛尼亚彩色鹅卵石老镇与埃斯特角城奢华海岸。",
+    "details": "乌拉圭夹在巴西和阿根廷之间，治安与社会福祉居拉美前列。从阿根廷布宜诺斯艾利斯乘高速渡轮1小时即可抵达世界遗产科洛尼亚德尔萨克拉门托，慢享烤肉、丹娜红酒与滨海夕阳。适合与阿根廷顺路安排2-4天轻度假。",
+    "score": {
+      "overall": 8.0,
+      "scenery": 7.9,
+      "culture": 8.2,
+      "value": 6.4,
+      "food": 8.5,
+      "transitEase": 7.7
+    },
+    "archetype": "体验为主",
+    "avgDailyBudgetRmb": 660,
+    "visaForChinaPassport": {
+      "type": "贴纸签",
+      "summary": "持有效剩余≥1年（或视现行规则≥6个月）的美国、加拿大、英国、申根等签证可免签/快捷入境（经机场/指定口岸）；否则需提前办理乌拉圭贴纸签。"
+    },
+    "wuhanAccess": {
+      "intro": "最顺畅方式为先飞布宜诺斯艾利斯，再乘1-2小时跨河渡轮直达科洛尼亚或蒙得维的亚。",
+      "details": "亦可经马德里直飞蒙得维的亚MVD，总飞行耗时约24-30小时。",
+      "flightHours": "约24-30小时",
+      "roundTripRmbRange": [
+        9800,
+        18800
+      ],
+      "transferHubs": [
+        "布宜诺斯艾利斯",
+        "马德里",
+        "圣保罗"
+      ]
+    },
+    "seasons": {
+      "bestSeason": "11-3月(南半球春夏)",
+      "spring": {
+        "intro": "南半球春季9-11月花香海风，人少惬意。",
+        "details": "适合老城漫步与酒庄品鉴。"
+      },
+      "summer": {
+        "intro": "南半球盛夏12-2月是埃斯特角城海滩派对巅峰。",
+        "details": "海水凉爽日照充足，度假区价格显著上涨。"
+      },
+      "autumn": {
+        "intro": "南半球秋季3-5月微凉宁静，夕阳醉人。",
+        "details": "气温15-24°C，体验舒缓优雅。"
+      },
+      "winter": {
+        "intro": "南半球冬季6-8月海风阴冷（8-15°C），沙滩歇业。",
+        "details": "仅适合体验烤肉餐馆与古城咖啡馆。"
+      }
+    },
+    "simSummary": "Antel/Claro/Movistar预付卡约5-10美元，市区门店与码头便利购买。",
+    "foreignerRestrictionsSummary": "物价明显高于阿根廷但治安优异；持境外信用卡在部分餐厅酒店消费可享增值税退免优惠；注意查核经阿根廷乘船免签入境时的签证细则。",
+    "planSlugs": [],
+    "imageQuery": "Uruguay Colonia del Sacramento Montevideo Punta del Este",
+    "referenceUrl": "https://zh.wikivoyage.org/wiki/Uruguay"
+  },
+  {
+    "iso2": "PY",
+    "nameZh": "巴拉圭",
+    "nameEn": "Paraguay",
+    "continent": "South America",
+    "capitalZh": "亚松森",
+    "capitalEn": "Asuncion",
+    "lat": -25.2637,
+    "lng": -57.5759,
+    "intro": "南美内陆低调绿洲，震撼巨型伊泰普水电站与红土耶稣会修道院遗址。",
+    "details": "巴拉圭几乎没有成群游客，保留了原汁原味的南美日常风貌、特立尼达耶稣会红砖废墟以及与巴西共有的世界级工程伊泰普水电站。消费极低，但受外交关系影响对内地游客签证门槛偏高。",
+    "score": {
+      "overall": 6.6,
+      "scenery": 7.2,
+      "culture": 7.2,
+      "value": 8.6,
+      "food": 7.4,
+      "transitEase": 5.5
+    },
+    "archetype": "人文为主",
+    "avgDailyBudgetRmb": 300,
+    "visaForChinaPassport": {
+      "type": "贴纸签",
+      "summary": "巴拉圭尚未与中国建交，大陆护照办理签证程序相对复杂且须向驻第三国（如巴西、阿根廷等）领馆申请贴纸签，出发前务必确认。"
+    },
+    "wuhanAccess": {
+      "intro": "经马德里（欧罗巴航空直飞）或巴西圣保罗/阿根廷布宜诺斯艾利斯转机抵达。",
+      "details": "也可从伊瓜苏瀑布巴西侧直接跨友谊桥陆路进入东方市，总航程耗时约25-32小时。",
+      "flightHours": "约25-32小时",
+      "roundTripRmbRange": [
+        10500,
+        19800
+      ],
+      "transferHubs": [
+        "圣保罗",
+        "马德里",
+        "布宜诺斯艾利斯"
+      ]
+    },
+    "seasons": {
+      "bestSeason": "5-9月(南半球凉季)",
+      "spring": {
+        "intro": "南半球春季9-11月渐趋炎热，蓝花楹与风铃木盛开。",
+        "details": "适合城市漫步与遗迹探访。"
+      },
+      "summer": {
+        "intro": "南半球盛夏12-2月极其闷热，常逼近40°C。",
+        "details": "建议避开户外长途活动。"
+      },
+      "autumn": {
+        "intro": "南半球秋季3-5月暑热消散，舒适度回升。",
+        "details": "早晚凉爽宜人。"
+      },
+      "winter": {
+        "intro": "南半球凉旱季6-8月日均12-23°C，全年最舒适！",
+        "details": "晴天多降雨少，适合探访查科草原与修道院遗址。"
+      }
+    },
+    "simSummary": "Tigo/Personal/Claro预付卡约5-10美元，亚松森便利店可购。",
+    "foreignerRestrictionsSummary": "与我国未建交，当地无中国使领馆；语言以西语和瓜拉尼语为主，英语极少通用；前往查科或边境口岸需备好小额现金与防蚊喷雾。",
+    "planSlugs": [],
+    "imageQuery": "Paraguay Jesuit Missions Trinidad Itaipu Dam Asuncion",
+    "referenceUrl": "https://zh.wikivoyage.org/wiki/Paraguay"
+  },
+  {
+    "iso2": "SR",
+    "nameZh": "苏里南",
+    "nameEn": "Suriname",
+    "continent": "South America",
+    "capitalZh": "帕拉马里博",
+    "capitalEn": "Paramaribo",
+    "lat": 5.852,
+    "lng": -55.2038,
+    "intro": "南美唯一讲荷兰语的互免签小国，纯白木构殖民老城与逾九成森林覆盖率。",
+    "details": "苏里南对中国普通护照免签，帕拉马里博历史中心满是独特的荷式纯白木结构教堂与骑楼，内陆几乎全被未受破坏的亚马逊原始雨林覆盖。当地华裔社群底蕴深厚，街边正宗粤菜中餐随处可见，倍感亲切。",
+    "score": {
+      "overall": 7.2,
+      "scenery": 8.0,
+      "culture": 7.8,
+      "value": 7.6,
+      "food": 8.1,
+      "transitEase": 5.6
+    },
+    "archetype": "人文与体验兼备",
+    "avgDailyBudgetRmb": 460,
+    "visaForChinaPassport": {
+      "type": "免签",
+      "summary": "中苏互免普通护照签证（单次停留≤30天）！但所有旅客行前须在线缴纳电子旅游入境费（Entry Fee约50美元，以官网最新标准为准）并备黄热病疫苗证明。"
+    },
+    "wuhanAccess": {
+      "intro": "经阿姆斯特丹（荷航/苏里南航空直航）转机直抵帕拉马里博PBM最为便捷。",
+      "details": "武汉经京沪穗或香港飞阿姆斯特丹AMS后转约9.5小时直航苏里南，全程约22-28小时。",
+      "flightHours": "约22-28小时",
+      "roundTripRmbRange": [
+        9800,
+        18800
+      ],
+      "transferHubs": [
+        "阿姆斯特丹",
+        "巴拿马城"
+      ]
+    },
+    "seasons": {
+      "bestSeason": "2-4月(小旱季) / 8-11月(大旱季)",
+      "spring": {
+        "intro": "3-4月降水减少，适合参观老城与雨林船游。",
+        "details": "日均25-32°C，略闷热但道路较干。"
+      },
+      "summer": {
+        "intro": "5-7月大暴雨季，内陆河水暴涨。",
+        "details": "8月下旬转入干爽晴好期。"
+      },
+      "autumn": {
+        "intro": "9-11月全年最干爽宜人季节。",
+        "details": "进入布朗斯贝格雨林保护区最为顺畅。"
+      },
+      "winter": {
+        "intro": "12-1月短雨季，阵雨频密。",
+        "details": "气温终年变化小，常备快干衣与雨衣。"
+      }
+    },
+    "simSummary": "Telesur/Digicel预付卡约10-15美元，帕拉马里博营业厅易买。",
+    "foreignerRestrictionsSummary": "英式靠左行驶（南美罕见！）；须持黄热病疫苗国际接种证明；雨林深处无网络无道路仅靠河船及小飞机，务必跟持证向导；现金苏里南元或欧元美元兑换结算。",
+    "planSlugs": [],
+    "imageQuery": "Suriname Paramaribo historic wooden buildings rainforest river",
+    "referenceUrl": "https://zh.wikivoyage.org/wiki/Suriname"
+  },
+  {
+    "iso2": "GY",
+    "nameZh": "圭亚那",
+    "nameEn": "Guyana",
+    "continent": "South America",
+    "capitalZh": "乔治敦",
+    "capitalEn": "Georgetown",
+    "lat": 6.8013,
+    "lng": -58.1551,
+    "intro": "地球上最高单级瀑布之一“凯厄图尔瀑布”深藏亚马逊无人雨林，硬核探险家秘境。",
+    "details": "圭亚那是南美唯一以英语为官方语言的国家，凯厄图尔瀑布垂直落差达226米（近尼亚加拉5倍）且几乎没有游客围栏，从乔治敦乘螺旋桨小飞机1小时即可俯瞰绿海飞瀑奇景。旅游配套原始稀缺但荒野生态纯粹极致。",
+    "score": {
+      "overall": 7.0,
+      "scenery": 8.8,
+      "culture": 6.9,
+      "value": 6.5,
+      "food": 7.2,
+      "transitEase": 4.9
+    },
+    "archetype": "风景为主",
+    "avgDailyBudgetRmb": 780,
+    "visaForChinaPassport": {
+      "type": "电子签",
+      "summary": "普通护照可提前在线办理许可批文后办理落地签，或赴圭驻华使馆办贴纸签，出发前须备返程机票、酒店与黄热病证明。"
+    },
+    "wuhanAccess": {
+      "intro": "经伦敦/阿姆斯特丹（接巴拿马/西班牙港）或纽约转机飞抵乔治敦GEO。",
+      "details": "无直飞航线，通常需2次以上中转（如伦敦—巴巴多斯/西班牙港—乔治敦），全程约25-32小时。",
+      "flightHours": "约25-32小时",
+      "roundTripRmbRange": [
+        11000,
+        21000
+      ],
+      "transferHubs": [
+        "西班牙港",
+        "纽约(需美签)",
+        "巴拿马城"
+      ]
+    },
+    "seasons": {
+      "bestSeason": "2-4月 / 8-10月(相对干爽)",
+      "spring": {
+        "intro": "小旱季凯厄图尔水量充沛且晴天较多。",
+        "details": "3-4月非常适合乘小飞机赴内陆看瀑布。"
+      },
+      "summer": {
+        "intro": "5-7月暴雨季瀑布气势骇人但云雾易导致延误。",
+        "details": "湿度极大且泥路难行。"
+      },
+      "autumn": {
+        "intro": "8-10月大旱季陆路生态营地通达性最佳。",
+        "details": "观鸟与美洲豹/巨水獭寻踪好窗口。"
+      },
+      "winter": {
+        "intro": "12-1月短雨季，阵雨较频。",
+        "details": "全年酷热潮湿（24-31°C），须防晒防蚊。"
+      }
+    },
+    "simSummary": "One Communications(GTT)/Digicel预付卡约10-15美元，内陆雨林多无信号。",
+    "foreignerRestrictionsSummary": "英式靠左行驶；乔治敦市区部分街区治安偏弱，切忌夜间徒步与外露财物；赴凯厄图尔瀑布多需小飞机包座且遇雾可能临时取消；强烈推荐接种黄热病疫苗。",
+    "planSlugs": [],
+    "imageQuery": "Guyana Kaieteur Falls Georgetown wooden cathedral rainforest",
+    "referenceUrl": "https://zh.wikivoyage.org/wiki/Guyana"
+  },
+  {
+    "iso2": "VE",
+    "nameZh": "委内瑞拉",
+    "nameEn": "Venezuela",
+    "continent": "South America",
+    "capitalZh": "加拉加斯",
+    "capitalEn": "Caracas",
+    "lat": 10.4806,
+    "lng": -66.9036,
+    "intro": "地球最高落差979米“天使瀑布”与罗赖马桌山《飞屋环游记》原型，极高冒险门槛。",
+    "details": "委内瑞拉拥有令所有地理迷窒息的自然奇观——卡奈玛国家公园天使瀑布、罗赖马云端桌山与洛斯罗克斯珊瑚环礁。然而近年经济动荡、航空受限且大城市治安风险严峻，仅适合经验极度丰富的探险者跟随严密包团在局势允许下谨慎评估。",
+    "score": {
+      "overall": 4.9,
+      "scenery": 9.6,
+      "culture": 7.0,
+      "value": 6.5,
+      "food": 7.2,
+      "transitEase": 3.2
+    },
+    "archetype": "风景为主",
+    "avgDailyBudgetRmb": 720,
+    "visaForChinaPassport": {
+      "type": "贴纸签",
+      "summary": "须提前向委驻华使馆申请贴纸签，材料审核严谨；当前仍须高度关注最新安全预警与航线通畅情况。"
+    },
+    "wuhanAccess": {
+      "intro": "国际直飞选择极少，常经马德里、伊斯坦布尔或巴拿马转机抵达加拉加斯CCS。",
+      "details": "土航伊斯坦布尔与欧罗巴/伊比利亚马德里曾提供连接，受政策波动班次不稳，全程耗时约24-32小时。",
+      "flightHours": "约24-32小时",
+      "roundTripRmbRange": [
+        11000,
+        21500
+      ],
+      "transferHubs": [
+        "马德里",
+        "伊斯坦布尔",
+        "巴拿马城"
+      ]
+    },
+    "seasons": {
+      "bestSeason": "6-11月(天使瀑布丰水) / 12-4月(干爽)",
+      "spring": {
+        "intro": "3-4月罗赖马山气候偏干，但天使瀑布水量较小。",
+        "details": "此时徒步桌山路况相对稳妥。"
+      },
+      "summer": {
+        "intro": "6-8月雨季让天使瀑布水幕轰鸣至巅峰。",
+        "details": "暴雨频密、卡奈玛船行易受水位影响。"
+      },
+      "autumn": {
+        "intro": "9-11月依然丰水，但须高度留意安全形势。",
+        "details": "全程依赖包机直达营地。"
+      },
+      "winter": {
+        "intro": "12-2月洛斯罗克斯海岛晴朗干燥。",
+        "details": "出发前务必确认外交部安全提醒与专业救援险。"
+      }
+    },
+    "simSummary": "Digitel/Movistar预付卡，但偏远公园仅营地卫星网络可用。",
+    "foreignerRestrictionsSummary": "当前安全与政治风险较高，加拉加斯治安极为严峻且医疗基础设施紧张，切勿自由行穿行市区；如需前往务必带足崭新美元小额现金、通过正规持牌地接包车包机并购覆盖高风险地区的保险。",
+    "planSlugs": [],
+    "imageQuery": "Venezuela Angel Falls Canaima Mount Roraima",
+    "referenceUrl": "https://zh.wikivoyage.org/wiki/Venezuela"
+  },
+  {
+    "iso2": "AQ",
+    "nameZh": "南极洲",
+    "nameEn": "Antarctica",
+    "continent": "Antarctica",
+    "capitalZh": "麦克默多站（科研）",
+    "capitalEn": "McMurdo Station (Research)",
+    "lat": -64.8255,
+    "lng": -63.497,
+    "intro": "地球最后的纯净冰雪大陆，数万只企鹅群落、巨型桌状冰山与德雷克海峡史诗航程。",
+    "details": "南极洲不属于任何主权国家，是人类终极旅行清单的皇冠明珠。绝大多数中国游客在南半球夏季从阿根廷乌斯怀亚（或智利蓬塔阿雷纳斯空海联运）搭乘抗冰级别探险船登陆南极半岛，近距离见证阿德利/巴布亚企鹅、座头鲸、海豹跳水与午夜蓝冰湾。预算门槛高但震撼终生难忘。",
+    "score": {
+      "overall": 9.4,
+      "scenery": 10.0,
+      "culture": 7.0,
+      "value": 3.5,
+      "food": 7.4,
+      "transitEase": 4.2
+    },
+    "archetype": "风景为主",
+    "avgDailyBudgetRmb": 5500,
+    "visaForChinaPassport": {
+      "type": "贴纸签",
+      "summary": "南极洲本身无签证要求，但须持有登船门户国签证——常规出发地为阿根廷乌斯怀亚（持有效美签可快捷/免签入境阿根廷！）或智利蓬塔阿雷纳斯（持美/加签免签）。"
+    },
+    "wuhanAccess": {
+      "intro": "先从武汉跨洋飞抵阿根廷布宜诺斯艾利斯，再转3.5小时国内航班至乌斯怀亚登船。",
+      "details": "全程武汉—中东/欧洲枢纽—布宜诺斯艾利斯—乌斯怀亚USH，含转机常需30-38小时，强烈建议提前2天抵达乌斯怀亚以防航班延误错过船期！",
+      "flightHours": "约30-38小时(至乌斯怀亚)",
+      "roundTripRmbRange": [
+        13500,
+        26000
+      ],
+      "transferHubs": [
+        "布宜诺斯艾利斯",
+        "乌斯怀亚",
+        "圣地亚哥/蓬塔阿雷纳斯"
+      ]
+    },
+    "seasons": {
+      "bestSeason": "11-3月(南半球夏季通航期)",
+      "spring": {
+        "intro": "南极初夏11月：雪白厚实、冰山洁净且企鹅筑巢求偶。",
+        "details": "船票价格相对12-1月更划算，景观纯白无痕。"
+      },
+      "summer": {
+        "intro": "南极盛夏12-2月：小企鹅破壳毛茸茸最可爱、鲸鱼活动巅峰！",
+        "details": "白昼长达20小时，气温多在-2至+3°C，圣诞春节档期船票最为抢手。"
+      },
+      "autumn": {
+        "intro": "南极夏末3月：鲸鱼群数量全年顶峰、夕阳染粉冰海。",
+        "details": "冰层退去可深入更南极圈航线，性价比与观鲸绝佳。"
+      },
+      "winter": {
+        "intro": "4-10月极夜与海冰封冻，商业邮轮全面停航。",
+        "details": "仅科研人员留守极地科考站，普通游客不可前往。"
+      }
+    },
+    "simSummary": "登陆南极无蜂窝基站，全程依赖邮轮自带星链/海事卫星Wi-Fi（通常按GB收费或含限量套餐）。",
+    "foreignerRestrictionsSummary": "务必选择IAATO国际南极旅游组织协会成员船公司（500人以上大船依法不得登陆南极大陆！）；严守生态守则（与企鹅保持至少5米距离、零遗留垃圾及生物安检吸尘）；德雷克海峡风浪剧烈务必备晕船药贴；强制要求购买含高额紧急医疗撤离保障的极地专项险。",
+    "planSlugs": [],
+    "imageQuery": "Antarctica Antarctic Peninsula penguin colony giant iceberg expedition ship",
+    "referenceUrl": "https://zh.wikivoyage.org/wiki/Antarctica"
+  }
+]

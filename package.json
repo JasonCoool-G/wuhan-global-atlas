@@ -1,0 +1,25 @@
+{
+  "name": "wuhan-global-atlas",
+  "version": "1.0.0",
+  "private": true,
+  "description": "武汉出发全球旅行图鉴与深度行程规划平台（Web + API + Android）",
+  "type": "module",
+  "engines": {
+    "node": ">=20.0.0"
+  },
+  "workspaces": [
+    "apps/server",
+    "apps/web"
+  ],
+  "scripts": {
+    "dev": "sh -c 'npm run dev --workspace=apps/server & SERVER_PID=$!; trap \"kill $SERVER_PID 2>/dev/null || true\" EXIT INT TERM; npm run dev --workspace=apps/web'",
+    "dev:server": "npm run dev --workspace=apps/server",
+    "dev:web": "npm run dev --workspace=apps/web",
+    "build": "npm run build --workspaces --if-present",
+    "validate": "node packages/schema/validate.mjs --all",
+    "validate:world": "node packages/schema/validate.mjs --world-only",
+    "build-index": "node packages/schema/build-index.mjs",
+    "test-engines": "node packages/schema/test-engines.mjs",
+    "sync-android": "node scripts/sync-android-assets.mjs"
+  }
+}

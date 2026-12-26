@@ -1,0 +1,31 @@
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="108dp"
+    android:height="108dp"
+    android:viewportWidth="108"
+    android:viewportHeight="108">
+    <!-- Outer compass ring -->
+    <path
+        android:fillColor="#00000000"
+        android:pathData="M54,24A30,30 0,1 0,54 84A30,30 0,1 0,54 24z"
+        android:strokeWidth="3"
+        android:strokeColor="#FAF8F4" />
+    <!-- Latitude & longitude ticks -->
+    <path
+        android:fillColor="#00000000"
+        android:pathData="M54,19v7M54,82v7M19,54h7M82,54h7"
+        android:strokeWidth="3"
+        android:strokeColor="#C98A2E"
+        android:strokeLineCap="round" />
+    <!-- North needle in terracotta -->
+    <path
+        android:fillColor="#C85A32"
+        android:pathData="M54,27L62,54L54,50L46,54Z" />
+    <!-- South needle in parchment -->
+    <path
+        android:fillColor="#FAF8F4"
+        android:pathData="M54,81L62,54L54,58L46,54Z" />
+    <!-- Center brass pin -->
+    <path
+        android:fillColor="#C98A2E"
+        android:pathData="M54,50A4,4 0,1 0,54 58A4,4 0,1 0,54 50z" />
+</vector>
