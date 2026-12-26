@@ -224,12 +224,14 @@ async function main() {
       log(`[DRY-RUN] KML (${kmlDays} days, ${Buffer.byteLength(kmlContent, "utf8")} bytes) generated in memory; skipped writing ${path.resolve(opts.kmlOut)}`);
     } else if (kmlToStdout) {
       log(`[DRY-RUN] Streaming KML (${kmlDays} days) to stdout; no files written.`);
-      process.stdout.write(kmlContent);
+      await new Promise((resolve, reject) => {
+        process.stdout.write(kmlContent, (err) => (err ? reject(err) : resolve()));
+      });
     }
     if (opts.syncAndroid) {
       log("[DRY-RUN] Skipped scripts/sync-android-assets.mjs");
     }
-    process.exit(0);
+    return;
   }
 
   // Persist validated plan JSON
@@ -282,7 +284,9 @@ async function main() {
       fs.writeFileSync(kmlOutPath, kmlContent, "utf8");
       log(`Exported KML (${kmlDays} days) -> ${kmlOutPath}`);
     } else {
-      process.stdout.write(kmlContent);
+      await new Promise((resolve, reject) => {
+        process.stdout.write(kmlContent, (err) => (err ? reject(err) : resolve()));
+      });
     }
   }
 }

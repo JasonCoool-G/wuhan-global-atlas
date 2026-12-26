@@ -451,7 +451,7 @@ export type CollectionFilter =
   | "global_flagship"
   | "self_drive";
 
-export type MapBasemapMode = "auto" | "carto" | "osm" | "offline";
+export type MapBasemapMode = "auto" | "osm" | "offline";
 
 export type AiProvider = "gemini" | "openai";
 

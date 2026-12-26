@@ -18,18 +18,150 @@ interface WorldMapProps {
   loading: boolean;
 }
 
-const CARTO_VOYAGER_TILES = [
-  "https://a.basemaps.cartocdn.com/rastertiles/voyager/{z}/{x}/{y}.png",
-  "https://b.basemaps.cartocdn.com/rastertiles/voyager/{z}/{x}/{y}.png",
-  "https://c.basemaps.cartocdn.com/rastertiles/voyager/{z}/{x}/{y}.png",
-];
-
 const OSM_TILES = ["https://tile.openstreetmap.org/{z}/{x}/{y}.png"];
 
-const OFFLINE_COUNTRIES_GEOJSON = feature(
-  countriesTopology,
-  countriesTopology.objects.countries
-) as FeatureCollection;
+function splitAntimeridianRing(ring: number[][]): number[][][] {
+  if (ring.length < 4) return [ring];
+  let crosses = false;
+  for (let i = 1; i < ring.length; i++) {
+    if (Math.abs(ring[i][0] - ring[i - 1][0]) > 180) {
+      crosses = true;
+      break;
+    }
+  }
+  if (!crosses) return [ring];
+
+  const unwrapped: number[][] = [ring[0]];
+  for (let i = 1; i < ring.length; i++) {
+    let lon = ring[i][0];
+    const prevLon = unwrapped[i - 1][0];
+    while (lon - prevLon > 180) lon -= 360;
+    while (lon - prevLon < -180) lon += 360;
+    unwrapped.push([lon, ring[i][1]]);
+  }
+
+  // Full-globe polar rings (e.g. Antarctica) close along the Web Mercator pole edge
+  if (Math.abs(unwrapped[unwrapped.length - 1][0] - unwrapped[0][0]) > 180) {
+    const fixed: number[][] = [];
+    for (let i = 0; i < ring.length; i++) {
+      if (i > 0 && Math.abs(ring[i][0] - ring[i - 1][0]) > 180) {
+        const prev = ring[i - 1];
+        const curr = ring[i];
+        const edge = prev[0] >= 0 ? 180 : -180;
+        const opp = -edge;
+        const dir = prev[0] >= 0 ? -1 : 1;
+        const poleLat = prev[1] < 0 ? -85.0511 : 85.0511;
+        fixed.push(
+          [edge, prev[1]],
+          [edge, poleLat],
+          [edge + dir * 90, poleLat],
+          [0, poleLat],
+          [opp - dir * 90, poleLat],
+          [opp, poleLat],
+          [opp, curr[1]]
+        );
+      }
+      fixed.push(ring[i]);
+    }
+    return [fixed];
+  }
+
+  const east: number[][] = [];
+  const west: number[][] = [];
+  const addPoint = (arr: number[][], pt: number[]) => {
+    const prev = arr[arr.length - 1];
+    if (!prev || prev[0] !== pt[0] || prev[1] !== pt[1]) arr.push(pt);
+  };
+
+  for (let i = 0; i < unwrapped.length; i++) {
+    const curr = unwrapped[i];
+    if (i > 0) {
+      const prev = unwrapped[i - 1];
+      const crossesPos =
+        (prev[0] <= 180 && curr[0] > 180) || (prev[0] > 180 && curr[0] <= 180);
+      const crossesNeg =
+        (prev[0] >= -180 && curr[0] < -180) ||
+        (prev[0] < -180 && curr[0] >= -180);
+      if (crossesPos || crossesNeg) {
+        const boundary = crossesPos ? 180 : -180;
+        const t = (boundary - prev[0]) / (curr[0] - prev[0]);
+        const lat = prev[1] + t * (curr[1] - prev[1]);
+        addPoint(east, [180, lat]);
+        addPoint(west, [-180, lat]);
+      }
+    }
+    if (curr[0] > 180) {
+      addPoint(west, [curr[0] - 360, curr[1]]);
+    } else if (curr[0] < -180) {
+      addPoint(east, [curr[0] + 360, curr[1]]);
+    } else if (curr[0] === 180 || curr[0] === -180) {
+      addPoint(east, [180, curr[1]]);
+      addPoint(west, [-180, curr[1]]);
+    } else if (curr[0] >= 0) {
+      addPoint(east, curr);
+    } else {
+      addPoint(west, curr);
+    }
+  }
+
+  const out: number[][][] = [];
+  for (const r of [east, west]) {
+    if (r.length >= 3) {
+      if (r[0][0] !== r[r.length - 1][0] || r[0][1] !== r[r.length - 1][1]) {
+        r.push([r[0][0], r[0][1]]);
+      }
+      if (r.length >= 4) out.push(r);
+    }
+  }
+  return out;
+}
+
+function normalizeAntimeridianGeoJson(fc: FeatureCollection): FeatureCollection {
+  return {
+    ...fc,
+    features: fc.features.map((f) => {
+      if (f.geometry.type === "Polygon") {
+        const parts = splitAntimeridianRing(f.geometry.coordinates[0]);
+        if (parts.length === 1) {
+          return {
+            ...f,
+            geometry: {
+              type: "Polygon",
+              coordinates: [parts[0], ...f.geometry.coordinates.slice(1)],
+            },
+          };
+        }
+        return {
+          ...f,
+          geometry: {
+            type: "MultiPolygon",
+            coordinates: parts.map((r) => [r]),
+          },
+        };
+      }
+      if (f.geometry.type === "MultiPolygon") {
+        const out: number[][][][] = [];
+        for (const poly of f.geometry.coordinates) {
+          const parts = splitAntimeridianRing(poly[0]);
+          if (parts.length === 1) out.push([parts[0], ...poly.slice(1)]);
+          else for (const p of parts) out.push([p]);
+        }
+        return {
+          ...f,
+          geometry: { type: "MultiPolygon", coordinates: out },
+        };
+      }
+      return f;
+    }),
+  };
+}
+
+const OFFLINE_COUNTRIES_GEOJSON = normalizeAntimeridianGeoJson(
+  feature(
+    countriesTopology,
+    countriesTopology.objects.countries
+  ) as FeatureCollection
+);
 
 function buildGreatCirclePoints(
   from: [number, number],
@@ -92,12 +224,6 @@ function createBaseStyle(): maplibregl.StyleSpecification {
         type: "geojson",
         data: OFFLINE_COUNTRIES_GEOJSON,
       },
-      "carto-raster": {
-        type: "raster",
-        tiles: CARTO_VOYAGER_TILES,
-        tileSize: 256,
-        attribution: "© CARTO © OpenStreetMap",
-      },
       "osm-raster": {
         type: "raster",
         tiles: OSM_TILES,
@@ -151,17 +277,6 @@ function createBaseStyle(): maplibregl.StyleSpecification {
           "line-color": "#c9bda9",
           "line-width": 0.9,
           "line-opacity": 0.9,
-        },
-      },
-      {
-        id: "carto-layer",
-        type: "raster",
-        source: "carto-raster",
-        layout: { visibility: "none" },
-        paint: {
-          "raster-opacity": 0.88,
-          "raster-saturation": -0.22,
-          "raster-contrast": -0.05,
         },
       },
       {
@@ -228,19 +343,42 @@ function createBaseStyle(): maplibregl.StyleSpecification {
         source: "country-points",
         paint: {
           "circle-radius": [
-            "case",
-            ["==", ["get", "hasPlan"], 1],
-            ["interpolate", ["linear"], ["zoom"], 1, 6.2, 5, 9.5],
+            "interpolate",
+            ["linear"],
+            ["zoom"],
+            1,
             [
-              "interpolate",
-              ["linear"],
-              ["get", "overall"],
-              5,
-              3.8,
-              8,
-              5.0,
+              "case",
+              ["==", ["get", "hasPlan"], 1],
+              6.2,
+              [
+                "interpolate",
+                ["linear"],
+                ["get", "overall"],
+                5,
+                3.8,
+                8,
+                5.0,
+                9.5,
+                6.5,
+              ],
+            ],
+            5,
+            [
+              "case",
+              ["==", ["get", "hasPlan"], 1],
               9.5,
-              6.5,
+              [
+                "interpolate",
+                ["linear"],
+                ["get", "overall"],
+                5,
+                3.8,
+                8,
+                5.0,
+                9.5,
+                6.5,
+              ],
             ],
           ],
           "circle-color": [
@@ -307,10 +445,10 @@ export function WorldMap({
   const mapReadyRef = useRef(false);
 
   const [basemapMode, setBasemapMode] = useState<MapBasemapMode>("auto");
-  const [activeLayer, setActiveLayer] = useState<"carto" | "osm" | "offline">(
-    "offline"
+  const [activeLayer, setActiveLayer] = useState<"osm" | "offline">("offline");
+  const [basemapNote, setBasemapNote] = useState(
+    "自动模式：Editorial 离线矢量制图（无水印、免外网依赖）"
   );
-  const [basemapNote, setBasemapNote] = useState("离线矢量制图底图就绪");
   const [hoverInfo, setHoverInfo] = useState<{
     country: WorldCountry;
     x: number;
@@ -480,86 +618,29 @@ export function WorldMap({
     }
   }, [selectedCountryIso, countryByIso]);
 
-  // Manage basemap mode with silent probe & automatic CARTO -> OSM -> Offline fallback
+  // Manage basemap mode: auto defaults to the crisp offline Editorial Cartography vector map
   useEffect(() => {
-    let cancelled = false;
-
-    function applyLayer(layer: "carto" | "osm" | "offline", note: string) {
-      if (cancelled) return;
-      setActiveLayer(layer);
-      setBasemapNote(note);
-    }
-
-    function probeImage(url: string, timeoutMs = 2800): Promise<boolean> {
-      return new Promise((resolve) => {
-        const img = new Image();
-        const timer = window.setTimeout(() => {
-          img.src = "";
-          resolve(false);
-        }, timeoutMs);
-        img.onload = () => {
-          window.clearTimeout(timer);
-          resolve(true);
-        };
-        img.onerror = () => {
-          window.clearTimeout(timer);
-          resolve(false);
-        };
-        img.referrerPolicy = "no-referrer";
-        img.src = url;
-      });
+    if (basemapMode === "osm") {
+      setActiveLayer("osm");
+      setBasemapNote("OpenStreetMap 瓦片底图");
+      return;
     }
 
     if (basemapMode === "offline") {
-      applyLayer("offline", "纯离线矢量制图（零外网依赖）");
+      setActiveLayer("offline");
+      setBasemapNote("纯离线矢量制图（零外网依赖）");
       return;
     }
 
-    if (basemapMode === "carto") {
-      applyLayer("carto", "CARTO Voyager 瓦片底图");
-      return;
-    }
-
-    if (basemapMode === "osm") {
-      applyLayer("osm", "OpenStreetMap 瓦片底图");
-      return;
-    }
-
-    // auto mode: keep offline rendered immediately, probe CARTO -> OSM
-    applyLayer("offline", "检测瓦片连通性中（离线矢量已就绪）…");
-    (async () => {
-      const cartoOk = await probeImage(
-        "https://a.basemaps.cartocdn.com/rastertiles/voyager/2/2/1.png"
-      );
-      if (cartoOk) {
-        applyLayer("carto", "自动底图：CARTO Voyager");
-        return;
-      }
-      const osmOk = await probeImage(
-        "https://tile.openstreetmap.org/2/2/1.png"
-      );
-      if (osmOk) {
-        applyLayer("osm", "自动回退：OpenStreetMap");
-        return;
-      }
-      applyLayer("offline", "已自动切换离线矢量制图（外网瓦片不可达）");
-    })();
-
-    return () => {
-      cancelled = true;
-    };
+    setActiveLayer("offline");
+    setBasemapNote("自动模式：Editorial 离线矢量制图（无水印、免外网依赖）");
   }, [basemapMode]);
 
   useEffect(() => {
     const map = mapRef.current;
     if (!map) return;
     const syncVisibility = () => {
-      if (!map.getLayer("carto-layer") || !map.getLayer("osm-layer")) return;
-      map.setLayoutProperty(
-        "carto-layer",
-        "visibility",
-        activeLayer === "carto" ? "visible" : "none"
-      );
+      if (!map.getLayer("osm-layer")) return;
       map.setLayoutProperty(
         "osm-layer",
         "visibility",
@@ -649,8 +730,7 @@ export function WorldMap({
         <div className="basemap-switcher" role="group" aria-label="底图切换">
           {(
             [
-              ["auto", "自动"],
-              ["carto", "CARTO"],
+              ["auto", "自动(制图)"],
               ["osm", "OSM"],
               ["offline", "离线制图"],
             ] as Array<[MapBasemapMode, string]>
