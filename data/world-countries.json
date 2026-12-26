@@ -58,7 +58,9 @@
     },
     "simSummary": "Andorra Telecom本地卡或慎用欧盟漫游（安道尔非欧盟！），避免产生天价漫游费。",
     "foreignerRestrictionsSummary": "务必确认持两次或多次申根签，且欧盟漫游流量包在安道尔大多无效（建议离线地图或关闭漫游）；跨境免税品携带额有上限。",
-    "planSlugs": [],
+    "planSlugs": [
+      "ad-pyrenees-valleys-caldea-trails"
+    ],
     "imageQuery": "Andorra Pyrenees mountains Andorra la Vella",
     "referenceUrl": "https://zh.wikivoyage.org/wiki/Andorra"
   },
@@ -122,7 +124,9 @@
     },
     "simSummary": "机场入境常免费赠送e&/du短期游客卡（含少量流量），亦可购买大流量包或eSIM，约50-120元。",
     "foreignerRestrictionsSummary": "严格禁用多数VOIP免费语音通话（如微信部分语音功能受限）；在清真寺着装严密（女性需包头巾）；公共场合忌醉酒与亲密举止；租车自驾认中国驾照（含翻译件）。",
-    "planSlugs": [],
+    "planSlugs": [
+      "ae-dubai-abudhabi-hatta"
+    ],
     "imageQuery": "Dubai Burj Khalifa skyline Abu Dhabi Sheikh Zayed Grand Mosque",
     "referenceUrl": "https://en.wikivoyage.org/wiki/United_Arab_Emirates"
   },
@@ -186,7 +190,9 @@
     },
     "simSummary": "Roshan/AWCC本地卡在主要城市可用，信号覆盖有限且国际网络随时可能中断。",
     "foreignerRestrictionsSummary": "外交部长期维持高风险安全提醒（暂勿前往）；恐袭、绑架及未爆地雷风险极高；女性着装与出行限制极严，境外信用卡基本失效全境依赖现金美元/阿富汗尼；保险通常不承保。",
-    "planSlugs": [],
+    "planSlugs": [
+      "af-kabul-bamiyan-herat-reference"
+    ],
     "imageQuery": "Afghanistan Band-e Amir blue lakes Bamiyan valley mountains",
     "referenceUrl": "https://en.wikivoyage.org/wiki/Afghanistan"
   },
@@ -250,7 +256,9 @@
     },
     "simSummary": "Flow/Digicel预付卡约15-30美元，机场或市区易买。",
     "foreignerRestrictionsSummary": "英式右舵靠左行驶，租车须购本地临时驾照；岛上使用东加勒比元，美元广泛通用；建议离岛前预留充分机场安检及离境税准备。",
-    "planSlugs": [],
+    "planSlugs": [
+      "ag-antigua-nelson-barbuda"
+    ],
     "imageQuery": "Antigua Shirley Heights Nelson's Dockyard Barbuda pink beach",
     "referenceUrl": "https://zh.wikivoyage.org/wiki/Antigua_and_Barbuda"
   },
@@ -381,7 +389,9 @@
     },
     "simSummary": "Viva/Team Telecom机场即买，无限流量约30-50元，全国覆盖较好。",
     "foreignerRestrictionsSummary": "与阿塞拜疆陆路边境长期关闭，三国联游需“阿塞拜疆—格鲁吉亚—亚美尼亚”经格中转；尊重亚美尼亚使徒教会着装礼仪，避免靠近纳卡历史争议边界线。",
-    "planSlugs": [],
+    "planSlugs": [
+      "am-yerevan-sevan-tatev-dilijan"
+    ],
     "imageQuery": "Armenia Yerevan Mount Ararat Khor Virap monastery Sevan lake",
     "referenceUrl": "https://en.wikivoyage.org/wiki/Armenia"
   },
@@ -445,7 +455,9 @@
     },
     "simSummary": "Unitel覆盖最广，机场/市区办卡约40-80元，郊外信号一般。",
     "foreignerRestrictionsSummary": "强制查验黄热病疫苗证书（小黄本）并严防疟疾；罗安达治安复杂夜间切勿步行或独自搭乘街头摩的；葡语主导且部分偏远地历史上曾有地雷遗留，严禁偏离成熟公路。",
-    "planSlugs": [],
+    "planSlugs": [
+      "ao-luanda-kalandula-miradouro-tundavala"
+    ],
     "imageQuery": "Angola Kalandula Falls Miradouro da Lua Luanda coast",
     "referenceUrl": "https://en.wikivoyage.org/wiki/Angola"
   },
@@ -509,7 +521,9 @@
     },
     "simSummary": "登陆南极无蜂窝基站，全程依赖邮轮自带星链/海事卫星Wi-Fi（通常按GB收费或含限量套餐）。",
     "foreignerRestrictionsSummary": "务必选择IAATO国际南极旅游组织协会成员船公司（500人以上大船依法不得登陆南极大陆！）；严守生态守则（与企鹅保持至少5米距离、零遗留垃圾及生物安检吸尘）；德雷克海峡风浪剧烈务必备晕船药贴；强制要求购买含高额紧急医疗撤离保障的极地专项险。",
-    "planSlugs": [],
+    "planSlugs": [
+      "aq-antarctic-peninsula-ushuaia"
+    ],
     "imageQuery": "Antarctica Antarctic Peninsula penguin colony giant iceberg expedition ship",
     "referenceUrl": "https://zh.wikivoyage.org/wiki/Antarctica"
   },
@@ -574,7 +588,9 @@
     },
     "simSummary": "Claro/Personal/Movistar预付卡或支持阿根廷的eSIM约5-15美元，街头报刊亭Kiosco购买即可。",
     "foreignerRestrictionsSummary": "阿根廷比索汇率波动剧烈，刷外币信用卡（自动结算优惠旅游汇率）或携崭新100美元现金换汇极为重要，出发前查询最新汇率差；大城市夜间防飞抢；乌斯怀亚和埃尔卡拉法特强风严寒需冲锋衣。",
-    "planSlugs": [],
+    "planSlugs": [
+      "ar-buenosaires-patagonia-iguazu"
+    ],
     "imageQuery": "Argentina Perito Moreno Glacier Fitz Roy Patagonia Buenos Aires",
     "referenceUrl": "https://zh.wikivoyage.org/wiki/Argentina"
   },
@@ -638,7 +654,9 @@
     },
     "simSummary": "A1/Magenta/Spusu预付卡或欧盟eSIM约10-20欧，机场与Billa超市可买，开通需护照验证。",
     "foreignerRestrictionsSummary": "租车需中国驾照配公证或宣誓德文翻译件，上高速必须贴Vignette电子/纸质通行贴；周日绝大多数商超关门；哈尔施塔特等小镇有无人机禁飞及限流提示。",
-    "planSlugs": [],
+    "planSlugs": [
+      "at-vienna-salzburg-hallstatt-tyrol"
+    ],
     "imageQuery": "Austria Vienna Hallstatt Salzburg Alps",
     "referenceUrl": "https://zh.wikivoyage.org/wiki/Austria"
   },
@@ -768,7 +786,9 @@
     },
     "simSummary": "Setar/Digicel预付卡或国际eSIM约20-35美元，机场出口即售。",
     "foreignerRestrictionsSummary": "务必提前免费在线填写ED Card电子入境卡并缴纳环保可持续费；美元全面通用；自来水经海水淡化可直接放心饮用；热门火烈鸟岛须住特定酒店或提前抢购日票。",
-    "planSlugs": [],
+    "planSlugs": [
+      "aw-oranjestad-eaglebeach-arikok"
+    ],
     "imageQuery": "Aruba Eagle Beach Flamingo Island Oranjestad colorful",
     "referenceUrl": "https://zh.wikivoyage.org/wiki/Aruba"
   },
@@ -832,7 +852,9 @@
     },
     "simSummary": "Azercell信号覆盖最优，机场可购约40-70元旅游套餐；注意Bolt打车极其便宜便捷。",
     "foreignerRestrictionsSummary": "与亚美尼亚陆路边境封闭且严禁持有未经阿方许可的纳卡地区入境章；陆路出入政策时有收紧请以航空口岸为主；停留超过15天需办理居住登记。",
-    "planSlugs": [],
+    "planSlugs": [
+      "az-baku-gobustan-sheki-quba"
+    ],
     "imageQuery": "Azerbaijan Baku Flame Towers Heydar Aliyev Center Old City",
     "referenceUrl": "https://en.wikivoyage.org/wiki/Azerbaijan"
   },
@@ -897,7 +919,9 @@
     },
     "simSummary": "BH Telecom/m:tel/HT Eronet游客卡约5-10欧（10-20GB），报刊亭随处可购。",
     "foreignerRestrictionsSummary": "切记切勿踏入偏远山区未开发草丛（部分地区仍存战争遗留地雷警示牌）；使用波黑马克，小店与长途车站仍重现金；跨国自驾须配跨境绿卡保险。",
-    "planSlugs": [],
+    "planSlugs": [
+      "ba-sarajevo-mostar-jajce-una"
+    ],
     "imageQuery": "Bosnia Mostar Old Bridge Sarajevo Blagaj",
     "referenceUrl": "https://zh.wikivoyage.org/wiki/Bosnia_and_Herzegovina"
   },
@@ -961,7 +985,9 @@
     },
     "simSummary": "Flow/Digicel预付卡约15-25美元，布里奇敦机场即可办理。",
     "foreignerRestrictionsSummary": "英式右舵靠左行驶，需在本地警局/网上办理临时驾驶许可证；巴巴多斯元与美元按2:1固定挂钩通用；切勿随意采摘或触碰海岸有毒机苹果树（Manchineel）。",
-    "planSlugs": [],
+    "planSlugs": [
+      "bb-bridgetown-bathsheba-harrison"
+    ],
     "imageQuery": "Barbados Bathsheba Beach Bridgetown turquoise sea",
     "referenceUrl": "https://zh.wikivoyage.org/wiki/Barbados"
   },
@@ -1025,7 +1051,9 @@
     },
     "simSummary": "Grameenphone信号最广，机场持护照购卡约25-45元，网络可用但达卡高峰期拥堵。",
     "foreignerRestrictionsSummary": "达卡交通拥堵全球著名，机场到市区常耗时数小时；注意饮水卫生与防蚊虫；尊重穆斯林宗教习俗并关注当地集会/罢工动态（Hartal）；刷卡不普及需备现金塔卡。",
-    "planSlugs": [],
+    "planSlugs": [
+      "bd-dhaka-sundarbans-sylhet"
+    ],
     "imageQuery": "Bangladesh Dhaka Sadarghat river boats rickshaws Sundarbans",
     "referenceUrl": "https://en.wikivoyage.org/wiki/Bangladesh"
   },
@@ -1090,7 +1118,9 @@
     },
     "simSummary": "Proximus/Orange/Base或欧盟通用eSIM约10-20欧，机场与火车站便利购买。",
     "foreignerRestrictionsSummary": "跨荷语区（北部）与法语区（南部）路牌地名拼写不同需留意；布鲁塞尔南站及部分地铁夜间治安偏弱，需看管背包。",
-    "planSlugs": [],
+    "planSlugs": [
+      "be-brussels-bruges-ghent-ardennes"
+    ],
     "imageQuery": "Belgium Bruges canal Brussels Grand Place Ghent",
     "referenceUrl": "https://zh.wikivoyage.org/wiki/Belgium"
   },
@@ -1154,7 +1184,9 @@
     },
     "simSummary": "Orange/Moov仅在主要城市稳定，外省断网常见。",
     "foreignerRestrictionsSummary": "极高恐袭与绑架风险警示国，严禁自由行或离开首都前往风险州省；强制查验黄热病疫苗证并防疟疾。",
-    "planSlugs": [],
+    "planSlugs": [
+      "bf-ouagadougou-tiebele-sindou-reference"
+    ],
     "imageQuery": "Burkina Faso Tiebele painted mud houses Bobo-Dioulasso mosque",
     "referenceUrl": "https://en.wikivoyage.org/wiki/Burkina_Faso"
   },
@@ -1219,7 +1251,9 @@
     },
     "simSummary": "A1/Yettel/Vivacom预付卡或欧盟eSIM约10-15列弗（约40-60元），机场与商场易购。",
     "foreignerRestrictionsSummary": "使用西里尔字母路牌，建议配合离线谷歌翻译与地图；注意当地传统点头表示“不是”、摇头表示“是”；高速须买电子Vignette。",
-    "planSlugs": [],
+    "planSlugs": [
+      "bg-sofia-rila-plovdiv-veliko-tarnovo"
+    ],
     "imageQuery": "Bulgaria Rila Monastery Plovdiv Rose Valley",
     "referenceUrl": "https://zh.wikivoyage.org/wiki/Bulgaria"
   },
@@ -1283,7 +1317,9 @@
     },
     "simSummary": "Batelco/Zain/stc机场柜台办卡快，7天约50-90元，网速优秀。",
     "foreignerRestrictionsSummary": "相对沙特更为宽松（特定酒店可合规饮酒），但依然禁止公开醉酒及不雅着装；参观清真寺须衣着严整；市内依赖Uber/Careem或租车出行。",
-    "planSlugs": [],
+    "planSlugs": [
+      "bh-manama-muharraq-hawar"
+    ],
     "imageQuery": "Bahrain Manama skyline Bahrain Fort Tree of Life",
     "referenceUrl": "https://en.wikivoyage.org/wiki/Bahrain"
   },
@@ -1347,7 +1383,9 @@
     },
     "simSummary": "Lumitel/Econet覆盖布琼布拉与基特加市区，约35-70元，乡间网速慢。",
     "foreignerRestrictionsSummary": "务必避开靠近刚果（金）边境区域及夜间外出；强制出示黄热病疫苗证书并防疟疾；当地ATM极少且时常缺钞，建议携带足量新版美元现钞并备好法语翻译。",
-    "planSlugs": [],
+    "planSlugs": [
+      "bi-bujumbura-tanganyika-gishora"
+    ],
     "imageQuery": "Burundi Lake Tanganyika Gishora royal drummers hills",
     "referenceUrl": "https://en.wikivoyage.org/wiki/Burundi"
   },
@@ -1411,7 +1449,9 @@
     },
     "simSummary": "MTN/Moov机场及科托努市区办理方便，约30-60元，南部覆盖好。",
     "foreignerRestrictionsSummary": "务必避开极北部靠近尼日尔、布基纳法索边境的高风险国家公园地带；强制查验黄热病疫苗证并防疟疾；参与伏都仪式务必尊重神职人员指示与拍照许可。",
-    "planSlugs": [],
+    "planSlugs": [
+      "bj-cotonou-ouidah-ganvie-abomey"
+    ],
     "imageQuery": "Benin Ganvie stilt village Ouidah Door of No Return Vodun",
     "referenceUrl": "https://en.wikivoyage.org/wiki/Benin"
   },
@@ -1475,7 +1515,9 @@
     },
     "simSummary": "One Communications/Digicel当地卡或国际eSIM约25-40美元，物价偏高。",
     "foreignerRestrictionsSummary": "法律禁止非居民租用常规燃油汽车，游客仅可乘公交、渡轮或租双座电动车/摩托；百慕大元与美元1:1等值通用；消费税与小费高昂。",
-    "planSlugs": [],
+    "planSlugs": [
+      "bm-hamilton-stgeorge-pink-beaches"
+    ],
     "imageQuery": "Bermuda Horseshoe Bay pink sand beach Hamilton pastel houses",
     "referenceUrl": "https://zh.wikivoyage.org/wiki/Bermuda"
   },
@@ -1539,7 +1581,9 @@
     },
     "simSummary": "DST/Progresif机场购卡便利，7天流量约40-70元，城区4G/5G覆盖好。",
     "foreignerRestrictionsSummary": "文莱实施严格伊斯兰法，全境禁售酒类及公开饮酒、严禁携带猪肉制品入境；公共场所禁烟极严；周五午间祈祷时段全城商店餐厅歇业约2小时；公共交通较少，多依赖Dart网约车。",
-    "planSlugs": [],
+    "planSlugs": [
+      "bn-bandar-ulu-temburong"
+    ],
     "imageQuery": "Brunei Omar Ali Saifuddien Mosque sunset water village",
     "referenceUrl": "https://en.wikivoyage.org/wiki/Brunei"
   },
@@ -1604,7 +1648,9 @@
     },
     "simSummary": "Entel/Tigo当地预付卡约5-10美元，信号在高原荒漠大面积空白须备离线地图。",
     "foreignerRestrictionsSummary": "拉巴斯机场海拔逾4000米、乌尤尼3650米，极易发生严重高原反应，建议从低海拔圣克鲁斯或秘鲁圣谷渐进爬升；入境需备有效黄热病疫苗黄皮书（若去雨林或从疫区入）；警惕假钞与高原昼夜温差。",
-    "planSlugs": [],
+    "planSlugs": [
+      "bo-lapaz-uyuni-sucre-titicaca"
+    ],
     "imageQuery": "Bolivia Salar de Uyuni mirror reflection La Paz cable car",
     "referenceUrl": "https://zh.wikivoyage.org/wiki/Bolivia"
   },
@@ -1669,7 +1715,9 @@
     },
     "simSummary": "Claro/Vivo/TIM旅游卡或国际eSIM约30-60雷亚尔，巴西购本地卡常需CPF税号，强烈建议行前买好支持巴西的eSIM！",
     "foreignerRestrictionsSummary": "切勿在里约/圣保罗街头边走边低头看手机或佩戴显眼首饰防飞车抢劫，远离贫民窟未导览区域；叫车统一用Uber；建议提前接种黄热病疫苗（亚马逊/伊瓜苏出行常用）；多数城市刷卡普及但仍需备少量小额现金。",
-    "planSlugs": [],
+    "planSlugs": [
+      "br-rio-iguazu-salvador-lencois"
+    ],
     "imageQuery": "Brazil Rio de Janeiro Christ the Redeemer Iguazu Falls Lencois Maranhenses",
     "referenceUrl": "https://zh.wikivoyage.org/wiki/Brazil"
   },
@@ -1733,7 +1781,9 @@
     },
     "simSummary": "BTC/Aliv游客卡或国际eSIM约20-40美元，机场及拿骚市区门店易购。",
     "foreignerRestrictionsSummary": "英式右舵靠左行驶；虽对华免签但经美/加转机仍须过境签/旅游签；巴哈马元与美元1:1通用；所有账单常见叠加10%增值税与15%强制服务费。",
-    "planSlugs": [],
+    "planSlugs": [
+      "bs-nassau-exuma-eleuthera-harbour"
+    ],
     "imageQuery": "Bahamas Exuma turquoise water swimming pigs Harbour Island",
     "referenceUrl": "https://zh.wikivoyage.org/wiki/Bahamas"
   },
@@ -1797,7 +1847,9 @@
     },
     "simSummary": "B-Mobile/TashiCell由导游协助在机场办理，约40-70元，城镇4G稳定、高山口偶有盲区。",
     "foreignerRestrictionsSummary": "全境禁售烟草（个人自用须申报限量并课税）；旅游需委托持证不丹地接安排并配导游司机；虎穴寺内部严禁拍照手机寄存；山区海拔普遍在2000-3100米需防轻度高反。",
-    "planSlugs": [],
+    "planSlugs": [
+      "bt-paro-thimphu-punakha-bumthang"
+    ],
     "imageQuery": "Bhutan Tiger Nest Monastery Paro Taktsang Himalayas",
     "referenceUrl": "https://en.wikivoyage.org/wiki/Bhutan"
   },
@@ -1861,7 +1913,9 @@
     },
     "simSummary": "Mascom/Orange在马翁与卡萨内信号较好，约50-90元；三角洲深处小飞机营地多无信号仅营地卫星Wi-Fi。",
     "foreignerRestrictionsSummary": "顶级野奢营地与轻型小飞机接驳均严控行李（必须用无硬壳软包限重15-20kg）；自驾深入莫雷米湿地必须使用改装四驱车并带足饮水燃油；预防疟疾与严格防蚊。",
-    "planSlugs": [],
+    "planSlugs": [
+      "bw-okavango-chobe-makgadikgadi"
+    ],
     "imageQuery": "Botswana Okavango Delta mokoro Chobe river elephants aerial",
     "referenceUrl": "https://en.wikivoyage.org/wiki/Botswana"
   },
@@ -1925,7 +1979,9 @@
     },
     "simSummary": "A1/MTS/life:)当地预付卡约10-20白俄卢布，机场或营业厅凭护照购买。",
     "foreignerRestrictionsSummary": "部分欧美信用卡受限，建议备适量银联卡与欧元/美元现金兑换白俄卢布；入境后停留超10天需办理住宿登记；部分政府大楼与边境区禁拍。",
-    "planSlugs": [],
+    "planSlugs": [
+      "by-minsk-mir-nesvizh-brest"
+    ],
     "imageQuery": "Belarus Minsk Mir Castle Nesvizh Palace",
     "referenceUrl": "https://zh.wikivoyage.org/wiki/Belarus"
   },
@@ -1989,7 +2045,9 @@
     },
     "simSummary": "Digi/Smart当地卡约15-25美元，伯利兹城机场与圣佩德罗岛易购。",
     "foreignerRestrictionsSummary": "与我国尚未建交，缺乏本地使领馆保护；伯利兹元与美元按2:1固定挂钩通用；离境注意查核机票是否含机场离境税；ATM水洞须跟持证向导且全程禁带相机。",
-    "planSlugs": [],
+    "planSlugs": [
+      "bz-ambergris-bluehole-sanignacio"
+    ],
     "imageQuery": "Belize Great Blue Hole Caye Caulker barrier reef",
     "referenceUrl": "https://zh.wikivoyage.org/wiki/Belize"
   },
@@ -2120,7 +2178,9 @@
     },
     "simSummary": "Vodacom/Airtel/Orange金沙萨可用，约40-80元，内陆大面积信号极差。",
     "foreignerRestrictionsSummary": "外交部对刚果（金）东部北基伍、南基伍、伊图里省维持最高安全预警（严禁前往）；金沙萨严格防抢劫与黑警盘查，全境严禁拍照军政设施，强制查验小黄本及防疟疾。",
-    "planSlugs": [],
+    "planSlugs": [
+      "cd-kinshasa-virunga-nyiragongo-reference"
+    ],
     "imageQuery": "Congo River Kinshasa Mount Nyiragongo lava lake rainforest",
     "referenceUrl": "https://en.wikivoyage.org/wiki/Democratic_Republic_of_the_Congo"
   },
@@ -2184,7 +2244,9 @@
     },
     "simSummary": "Orange/Telecel仅覆盖班吉等有限城区，保护区依赖卫星通信。",
     "foreignerRestrictionsSummary": "全境多数区域处于最高级别安全警告之下，武装派系冲突与绑架风险极高；严禁脱离正规生态营地陆路出行；必须持黄热病疫苗证并严格预防疟疾。",
-    "planSlugs": [],
+    "planSlugs": [
+      "cf-bangui-dzanga-sangha-reference"
+    ],
     "imageQuery": "Dzanga-Sangha Central African Republic forest elephants rainforest",
     "referenceUrl": "https://en.wikivoyage.org/wiki/Central_African_Republic"
   },
@@ -2248,7 +2310,9 @@
     },
     "simSummary": "MTN/Airtel覆盖首都及黑角，约40-80元，奥扎拉营地依赖卫星Wi-Fi。",
     "foreignerRestrictionsSummary": "强制查验黄热病疫苗接种证（小黄本）与防疟疾；严禁拍摄总统府、桥梁及军事警务设施；全境消费以中非法郎现钞为主，法语通行。",
-    "planSlugs": [],
+    "planSlugs": [
+      "cg-brazzaville-odzala-diosso"
+    ],
     "imageQuery": "Republic of the Congo Brazzaville Congo River Odzala rainforest gorilla",
     "referenceUrl": "https://en.wikivoyage.org/wiki/Republic_of_the_Congo"
   },
@@ -2379,7 +2443,9 @@
     },
     "simSummary": "Orange/MTN机场购卡便利，约40-70元，阿比让4G速度不错。",
     "foreignerRestrictionsSummary": "强制查验黄热病疫苗接种证（小黄本）与防疟疾；阿比让交通堵且留意部分街区扒窃，建议用Yango网约车；法语主导且远离与马里/布基纳法索接壤北部边境。",
-    "planSlugs": [],
+    "planSlugs": [
+      "ci-abidjan-grandbassam-yamoussoukro-man"
+    ],
     "imageQuery": "Ivory Coast Abidjan skyline Yamoussoukro basilica Grand-Bassam",
     "referenceUrl": "https://en.wikivoyage.org/wiki/Ivory_Coast"
   },
@@ -2443,7 +2509,9 @@
     },
     "simSummary": "Vodafone Cook Islands流量按GB计费偏贵（约120-200元），机场与镇上有售且全岛遍布付费热点。",
     "foreignerRestrictionsSummary": "务必记住库克群岛虽免签但经停奥克兰/悉尼转机需要新西兰或澳大利亚签证；使用新西兰元；靠左行驶租摩托/汽车须先在当地警局考取或换领库克群岛驾照。",
-    "planSlugs": [],
+    "planSlugs": [
+      "ck-rarotonga-aitutaki-lagoon"
+    ],
     "imageQuery": "Cook Islands Aitutaki lagoon sandbar Rarotonga island aerial",
     "referenceUrl": "https://en.wikivoyage.org/wiki/Cook_Islands"
   },
@@ -2574,7 +2642,9 @@
     },
     "simSummary": "MTN/Orange覆盖雅温得与杜阿拉，约35-70元，偏远林区无信号。",
     "foreignerRestrictionsSummary": "务必避开英语区西南/西北大区及极北博科圣地活跃带；强制查验黄热病小黄本并严防疟疾；严禁拍摄政府及军事目标，全境依赖中非法郎现金。",
-    "planSlugs": [],
+    "planSlugs": [
+      "cm-yaounde-kribi-mountcameroon-waza"
+    ],
     "imageQuery": "Cameroon Kribi waterfalls beach Mount Cameroon volcano",
     "referenceUrl": "https://en.wikivoyage.org/wiki/Cameroon"
   },
@@ -2710,7 +2780,9 @@
     },
     "simSummary": "Claro/Movistar/Tigo预付卡或eSIM约5-12美元，波哥大机场即购并护照激活。",
     "foreignerRestrictionsSummary": "务必牢记当地生存法则“No dar papaya（勿露财）”——街边少玩手机、夜间避免独自走入偏暗街区并统一用Uber打车；波哥大海拔2600米初到微凉微喘；离开泰罗纳等热带保护区建议接种黄热病疫苗。",
-    "planSlugs": [],
+    "planSlugs": [
+      "co-bogota-medellin-coffee-cartagena"
+    ],
     "imageQuery": "Colombia Cartagena old town Cocora Valley Medellin Guatape",
     "referenceUrl": "https://zh.wikivoyage.org/wiki/Colombia"
   },
@@ -2775,7 +2847,9 @@
     },
     "simSummary": "Kolbi/Claro/Liberty预付卡或国际eSIM约10-20美元，机场即买。",
     "foreignerRestrictionsSummary": "租车强烈建议选4x4 SUV且务必核查当地强制第三者险（常有隐藏保费）；许多热门国家公园须提前在线购票预约限流；自驾尽量避免天黑后翻山与过溪。",
-    "planSlugs": [],
+    "planSlugs": [
+      "cr-arenal-monteverde-manuelantonio"
+    ],
     "imageQuery": "Costa Rica Arenal Volcano Monteverde cloud forest sloth",
     "referenceUrl": "https://zh.wikivoyage.org/wiki/Costa_Rica"
   },
@@ -2840,7 +2914,9 @@
     },
     "simSummary": "ETECSA当地Cubacel Tur旅游卡约25-35美元/6GB，提前网购机场领取，普通eSIM覆盖有限。",
     "foreignerRestrictionsSummary": "重要提醒：曾持免签赴古巴者未来可能丧失美国ESTA免签资格（中国护照持B1/B2仍需说明行程）；所有美国银行发行的信用卡及部分PayPal/App在古巴完全不可用，务必带足欧元/加元现金；须事先下载离线地图并备应急药品与充电宝。",
-    "planSlugs": [],
+    "planSlugs": [
+      "cu-havana-vinales-trinidad-varadero"
+    ],
     "imageQuery": "Cuba Havana classic cars Malecon Trinidad Vinales valley",
     "referenceUrl": "https://zh.wikivoyage.org/wiki/Cuba"
   },
@@ -2904,7 +2980,9 @@
     },
     "simSummary": "CVMóvel/Unitel T+机场即可买游客卡，约40-80元，主要城镇4G顺畅。",
     "foreignerRestrictionsSummary": "务必提前办理EASE线上预登记并缴费；岛际小飞机常受强风改期甚至取消，强烈建议在国际返程前预留至少1整天缓冲；各岛间无桥须靠航班/渡轮衔接。",
-    "planSlugs": [],
+    "planSlugs": [
+      "cv-sal-santiago-santoantao-fogo"
+    ],
     "imageQuery": "Cabo Verde Santo Antao valley Sal island turquoise beach Fogo volcano",
     "referenceUrl": "https://en.wikivoyage.org/wiki/Cape_Verde"
   },
@@ -2968,7 +3046,9 @@
     },
     "simSummary": "Flow/Digicel预付卡或eSIM约15-30美元，机场及超市可购。",
     "foreignerRestrictionsSummary": "入境前须在线填报Digital Immigration Card；强推租车探索西部海湾（公交班次少）；美元几乎通用；防晒霜请尽量选用海洋珊瑚友好配方。",
-    "planSlugs": [],
+    "planSlugs": [
+      "cw-willemstad-klein-christoffel"
+    ],
     "imageQuery": "Curacao Willemstad Handelskade colorful buildings Queen Emma Bridge",
     "referenceUrl": "https://zh.wikivoyage.org/wiki/Cura%C3%A7ao"
   },
@@ -3032,7 +3112,9 @@
     },
     "simSummary": "Cyta/Epic机场便利购卡，7-14天欧盟漫游/本地流量约50-110元，eSIM选择丰富。",
     "foreignerRestrictionsSummary": "全岛靠左行驶（英式），租赁车辆须注意南北塞跨界绿线规则（部分南塞租车禁入北塞）；建议从南塞拉纳卡/帕福斯正规口岸进出以免影响后续欧盟签证记录。",
-    "planSlugs": [],
+    "planSlugs": [
+      "cy-larnaca-paphos-troodos-nicosia"
+    ],
     "imageQuery": "Cyprus Ayia Napa sea caves Paphos Mediterranean coast",
     "referenceUrl": "https://en.wikivoyage.org/wiki/Cyprus"
   },
@@ -3097,7 +3179,9 @@
     },
     "simSummary": "Vodafone/T-Mobile/O2卡或欧标eSIM约250-400捷克克朗，火车站与市区门店易买。",
     "foreignerRestrictionsSummary": "使用独立货币捷克克朗，务必避开街边高手续费黑心换汇店（直接ATM取现或刷卡）；布拉格老城打车建议用Bolt/Uber防绕路；公交票进站须打孔。",
-    "planSlugs": [],
+    "planSlugs": [
+      "cz-prague-ck-moravia-bohemia"
+    ],
     "imageQuery": "Czechia Prague Charles Bridge Cesky Krumlov",
     "referenceUrl": "https://zh.wikivoyage.org/wiki/Czechia"
   },
@@ -3162,7 +3246,9 @@
     },
     "simSummary": "Telekom/Vodafone/O2预付卡或eSIM约10-20欧，超市Aldi/Lidl或机场购买后需在线视频实名激活。",
     "foreignerRestrictionsSummary": "中国驾照需配经法院宣誓翻译或ADAC认可的德文翻译件，且仅在入境前6个月有效；周日多数商超关门；城市中心设环保低排放区；现金与Girocard仍常见。",
-    "planSlugs": [],
+    "planSlugs": [
+      "de-bavaria-rhine-berlin-rail"
+    ],
     "imageQuery": "Germany Neuschwanstein Castle Berlin Munich Bavaria",
     "referenceUrl": "https://zh.wikivoyage.org/wiki/Germany"
   },
@@ -3226,7 +3312,9 @@
     },
     "simSummary": "全境由Djibouti Telecom垄断，机场买卡流量较贵（10GB约100-160元），市区4G尚稳。",
     "foreignerRestrictionsSummary": "吉布提是多国海外军事基地驻地，严禁随意拍摄港口、军营、政府设施与无人机航拍（违者严惩）；物资多靠进口物价昂贵；高温季务防中暑脱水。",
-    "planSlugs": [],
+    "planSlugs": [
+      "dj-djibouti-lac-assal-whaleshark"
+    ],
     "imageQuery": "Djibouti Lake Assal salt lake Lake Abbe chimneys whale shark",
     "referenceUrl": "https://en.wikivoyage.org/wiki/Djibouti"
   },
@@ -3291,7 +3379,9 @@
     },
     "simSummary": "Lebara/Lycamobile/TDC卡或欧盟eSIM约100-150丹麦克朗，便利店易购无需繁琐激活。",
     "foreignerRestrictionsSummary": "租车须遵守自行车优先原则，停路边留意收费时限；刷卡普及度极高几乎全无现金场景；去法罗群岛/格陵兰必须另外确认特别签注。",
-    "planSlugs": [],
+    "planSlugs": [
+      "dk-copenhagen-aarhus-skagen-bornholm"
+    ],
     "imageQuery": "Denmark Copenhagen Nyhavn Tivoli colorful houses",
     "referenceUrl": "https://zh.wikivoyage.org/wiki/Denmark"
   },
@@ -3355,7 +3445,9 @@
     },
     "simSummary": "Digicel/Flow预付卡约15-25美元，罗索市区购买便利。",
     "foreignerRestrictionsSummary": "英式靠左行驶且山路极其陡窄多急弯，租车须购本地临时驾照；沸腾湖往返6-8小时高强度徒步务必聘请持证当地向导；与多米尼加共和国完全不同，购票请核对机场代码DOM！",
-    "planSlugs": [],
+    "planSlugs": [
+      "dm-roseau-boilinglake-spermwhale"
+    ],
     "imageQuery": "Dominica Boiling Lake Trafalgar Falls lush rainforest",
     "referenceUrl": "https://zh.wikivoyage.org/wiki/Dominica"
   },
@@ -3420,7 +3512,9 @@
     },
     "simSummary": "Claro/Altice当地预付卡或国际eSIM约10-20美元，机场即可办理。",
     "foreignerRestrictionsSummary": "务必提前免费生成官方E-Ticket二维码出入境（警惕高价山寨网站）；切忌直接饮用自来水；除度假村与殖民区外英语普及率较低，夜间避免偏僻外出。",
-    "planSlugs": [],
+    "planSlugs": [
+      "do-santodomingo-samana-puntacana"
+    ],
     "imageQuery": "Dominican Republic Punta Cana beach Santo Domingo Colonial Zone",
     "referenceUrl": "https://zh.wikivoyage.org/wiki/Dominican_Republic"
   },
@@ -3484,7 +3578,9 @@
     },
     "simSummary": "Mobilis/Djezzy/Ooredoo城镇4G实用，机场办卡约30-60元；南部沙漠全程无信号。",
     "foreignerRestrictionsSummary": "刷卡极为不便，全境依赖现金第纳尔（注意非官方兑换合规风险）；法语与阿拉伯语主导、英语少见；南部塔西利沙漠严格要求持证旅行社向导陪同并避开边境敏感区。",
-    "planSlugs": [],
+    "planSlugs": [
+      "dz-algiers-constantine-timgad-tassili"
+    ],
     "imageQuery": "Algeria Constantine cliff bridges Tassili nAjjer Sahara Algiers",
     "referenceUrl": "https://en.wikivoyage.org/wiki/Algeria"
   },
@@ -3548,7 +3644,9 @@
     },
     "simSummary": "Claro/Movistar预付卡约10-15美元，加拉帕戈斯外岛信号较弱。",
     "foreignerRestrictionsSummary": "近年沿海城市（如瓜亚基尔）治安波动，请务必关注最新安全警告并尽量直飞基多中转加拉帕戈斯；进入加拉帕戈斯须缴纳高额国家公园门票（已调涨至200美元）及过境控制卡；通用美元，备小额钞票。",
-    "planSlugs": [],
+    "planSlugs": [
+      "ec-quito-cotopaxi-banos-galapagos"
+    ],
     "imageQuery": "Ecuador Galapagos Islands giant tortoise Quito Cotopaxi volcano",
     "referenceUrl": "https://zh.wikivoyage.org/wiki/Ecuador"
   },
@@ -3612,7 +3710,9 @@
     },
     "simSummary": "Telia/Elisa/Tele2预付卡或欧盟eSIM约5-10欧，全国免费Wi-Fi覆盖极广。",
     "foreignerRestrictionsSummary": "刷卡/手机非接触支付极度普及；中世纪石板路拖大箱不便；冬季早晚路面结冰注意穿防滑鞋。",
-    "planSlugs": [],
+    "planSlugs": [
+      "ee-tallinn-lahemaa-tartu-saaremaa"
+    ],
     "imageQuery": "Estonia Tallinn Old Town medieval roofs",
     "referenceUrl": "https://zh.wikivoyage.org/wiki/Estonia"
   },
@@ -3742,7 +3842,9 @@
     },
     "simSummary": "全境仅EriTel国营通信，外国人极难办当地移动流量卡，几乎无公共移动互联网（主要靠网速缓慢的酒店Wi-Fi）。",
     "foreignerRestrictionsSummary": "全境禁用Visa/Mastercard和ATM，必须带足现金美元/欧元并在官方渠道申报兑换；首都之外任何城际移动须办书面许可；严格管控摄影与言论，网络接近封闭。",
-    "planSlugs": [],
+    "planSlugs": [
+      "er-asmara-massawa-dahlak"
+    ],
     "imageQuery": "Eritrea Asmara Art Deco Fiat Tagliero building steam train",
     "referenceUrl": "https://en.wikivoyage.org/wiki/Eritrea"
   },
@@ -3872,7 +3974,9 @@
     },
     "simSummary": "Ethio Telecom/Safaricom机场即办，约40-70元，首都4G尚可、偏远山区与沙漠仅弱信号。",
     "foreignerRestrictionsSummary": "出发前务必核查部分州邦（如提格雷、阿姆哈拉局部地区）安全动态，切勿冒险前往高风险区；境内高原海拔2400米以上注意微高反；使用当地独特的13个月历法与6点归零计时，预约接送务必核对清楚时间。",
-    "planSlugs": [],
+    "planSlugs": [
+      "et-lalibela-simien-danakil-omo"
+    ],
     "imageQuery": "Ethiopia Lalibela rock-hewn churches Dallol Danakil depression",
     "referenceUrl": "https://en.wikivoyage.org/wiki/Ethiopia"
   },
@@ -3936,7 +4040,9 @@
     },
     "simSummary": "DNA/Elisa/Telia预付卡或欧盟eSIM约10-20欧/不限量流量，R-kioski便利店即买即用。",
     "foreignerRestrictionsSummary": "租车需注意北极圈暗冰与驯鹿突然穿路，冬季强制雪地胎；极光与圣诞季住宿价格翻倍；严寒下手机相机电池掉电极快需贴身保暖。",
-    "planSlugs": [],
+    "planSlugs": [
+      "fi-helsinki-lakeland-lapland"
+    ],
     "imageQuery": "Finland Lapland Rovaniemi glass igloo aurora Helsinki",
     "referenceUrl": "https://zh.wikivoyage.org/wiki/Finland"
   },
@@ -4000,7 +4106,9 @@
     },
     "simSummary": "Vodafone Fiji/Digicel楠迪机场即可办游客包，20-30GB约90-150元，偏远外岛多仅依靠酒店Wi-Fi。",
     "foreignerRestrictionsSummary": "拜访传统村落须脱帽、女性着过膝裙且进屋脱鞋，不可随意抚摸当地小孩头部；靠左行驶；外岛消费与船票较贵建议提前比价套餐；保护珊瑚严禁踩踏采集。",
-    "planSlugs": [],
+    "planSlugs": [
+      "fj-viti-levu-mamanuca-yasawa"
+    ],
     "imageQuery": "Fiji Yasawa Islands turquoise lagoon overwater resort coral reef",
     "referenceUrl": "https://en.wikivoyage.org/wiki/Fiji"
   },
@@ -4064,7 +4172,9 @@
     },
     "simSummary": "FSM Telecom机场/市区购卡，网速偏慢且资费较高，海岛度假村Wi-Fi有限。",
     "foreignerRestrictionsSummary": "强烈注意关岛转机必须持有有效美国B1/B2或过境签证；楚克沉船潜水大多具深度与氮醉/金属残留风险，须持进阶潜水证（AOW及以上）并在正规潜导带领下进行；全境通行美元现金。",
-    "planSlugs": [],
+    "planSlugs": [
+      "fm-pohnpei-nanmadol-chuuk-yap"
+    ],
     "imageQuery": "Micronesia Nan Madol Pohnpei Chuuk Lagoon shipwreck diving",
     "referenceUrl": "https://en.wikivoyage.org/wiki/Federated_States_of_Micronesia"
   },
@@ -4127,7 +4237,9 @@
     },
     "simSummary": "Føroya Tele/Nema当地预付卡约150-200丹麦克朗；普通欧盟漫游卡大多不含法罗群岛，须提前确认！",
     "foreignerRestrictionsSummary": "切记法罗群岛不属于欧盟/申根，普通申根签及欧盟流量包通常无效；多条海底隧道收自动过路费；部分徒步路线归属私人牧场须缴纳环保徒步费；羊只随时横穿公路。",
-    "planSlugs": [],
+    "planSlugs": [
+      "fo-torshavn-vagar-kalsoy-mykines"
+    ],
     "imageQuery": "Faroe Islands Mulafossur waterfall Kalsoy cliff",
     "referenceUrl": "https://zh.wikivoyage.org/wiki/Faroe_Islands"
   },
@@ -4258,7 +4370,9 @@
     },
     "simSummary": "Airtel Gabon/Moov在利伯维尔覆盖不错，约50-90元，国家公园深处无信号。",
     "foreignerRestrictionsSummary": "强制查验黄热病小黄本及预防疟疾；法语为主英语少见；生态园区物价昂贵且多依赖中非法郎现金或预约转账；关注当地政局动态。",
-    "planSlugs": [],
+    "planSlugs": [
+      "ga-libreville-loango-lope-pongara"
+    ],
     "imageQuery": "Gabon Loango National Park elephant on beach tropical rainforest",
     "referenceUrl": "https://en.wikivoyage.org/wiki/Gabon"
   },
@@ -4389,7 +4503,9 @@
     },
     "simSummary": "Digicel/Flow预付卡约15-25美元，圣乔治市区易办。",
     "foreignerRestrictionsSummary": "英式右舵靠左行驶且租车须办临时驾照；使用东加勒比元，美元普遍通用；前往卡里亚库等离岛可搭高速渡轮或短途飞机。",
-    "planSlugs": [],
+    "planSlugs": [
+      "gd-stgeorges-underwater-carriacou"
+    ],
     "imageQuery": "Grenada St George's harbor Underwater Sculpture Park Grand Anse",
     "referenceUrl": "https://zh.wikivoyage.org/wiki/Grenada"
   },
@@ -4519,7 +4635,9 @@
     },
     "simSummary": "MTN Ghana信号全境最强，机场办卡约35-70元，移动支付MoMo普遍。",
     "foreignerRestrictionsSummary": "强制查验黄热病疫苗小黄本并高度重视疟疾预防；阿克拉市中心打车可用Uber/Bolt并留意堵车；严禁拍摄总统府、机场与军事区；警惕网络/矿产骗局。",
-    "planSlugs": [],
+    "planSlugs": [
+      "gh-accra-capecoast-kakum-mole"
+    ],
     "imageQuery": "Ghana Cape Coast Castle Kakum canopy walkway Accra",
     "referenceUrl": "https://en.wikivoyage.org/wiki/Ghana"
   },
@@ -4582,7 +4700,9 @@
     },
     "simSummary": "Tusass本地卡约200-400丹麦克朗；欧盟漫游套餐完全不覆盖格陵兰，需单独购买。",
     "foreignerRestrictionsSummary": "切勿以为申根签可进入格陵兰，务必提前核对签注；岛上各城镇间无公路相连，全依赖高价内陆航班与渡轮；夏季防蚊面罩必不可少；高昂探险保险必备。",
-    "planSlugs": [],
+    "planSlugs": [
+      "gl-ilulissat-nuuk-south-fjords"
+    ],
     "imageQuery": "Greenland Ilulissat Icefjord Nuuk colorful houses iceberg",
     "referenceUrl": "https://zh.wikivoyage.org/wiki/Greenland"
   },
@@ -4646,7 +4766,9 @@
     },
     "simSummary": "QCell/Africell班珠尔机场即买，约30-60元，海滨度假区信号好。",
     "foreignerRestrictionsSummary": "全境依赖冈比亚达拉西现金，国际信用卡取现手续费高且部分ATM停机；务必防疟疾与带驱蚊喷雾；对海边过度热情揽客“bumsters”礼貌坚定拒绝即可。",
-    "planSlugs": [],
+    "planSlugs": [
+      "gm-banjul-kunta-kinteh-abuko"
+    ],
     "imageQuery": "Gambia Banjul Atlantic beach river mangrove birdwatching",
     "referenceUrl": "https://en.wikivoyage.org/wiki/Gambia"
   },
@@ -4710,7 +4832,9 @@
     },
     "simSummary": "Orange/MTN在首都及主要城镇可用，约35-70元，高原村落易无信号。",
     "foreignerRestrictionsSummary": "强制查验黄热病小黄本及防疟疾；科纳克里交通极度拥堵、供电偶尔不稳且治安留意夜间抢劫；严禁拍摄总统府、军政设施；全境以几内亚法郎大额现金为主。",
-    "planSlugs": [],
+    "planSlugs": [
+      "gn-conakry-fouta-djallon-iles-loos"
+    ],
     "imageQuery": "Guinea Fouta Djallon waterfalls highlands tropical valley",
     "referenceUrl": "https://en.wikivoyage.org/wiki/Guinea"
   },
@@ -4774,7 +4898,9 @@
     },
     "simSummary": "GETESA/Muni覆盖城市，带宽偏慢且资费偏贵，约60-110元。",
     "foreignerRestrictionsSummary": "强制查验黄热病小黄本及防疟疾；严禁在街头随意拍摄政府建筑、警察与油气设施（易被盘查扣机）；城市夜间留意安保且消费昂贵，现金中非法郎为主。",
-    "planSlugs": [],
+    "planSlugs": [
+      "gq-malabo-bioko-pico-basile-bata"
+    ],
     "imageQuery": "Equatorial Guinea Malabo Bioko Island volcano coast",
     "referenceUrl": "https://en.wikivoyage.org/wiki/Equatorial_Guinea"
   },
@@ -4906,7 +5032,9 @@
     },
     "simSummary": "Tigo/Claro预付卡约10-15美元，安提瓜及机场可买。",
     "foreignerRestrictionsSummary": "与我国尚未建交，境内无中国使领馆；避开危地马拉城治安极差的红区，落地后直奔安提瓜古城居住最为安全；火山夜宿须跟正规持证团队。",
-    "planSlugs": [],
+    "planSlugs": [
+      "gt-antigua-atitlan-tikal-semuc"
+    ],
     "imageQuery": "Guatemala Antigua Acatenango Fuego volcano Tikal Lake Atitlan",
     "referenceUrl": "https://zh.wikivoyage.org/wiki/Guatemala"
   },
@@ -4970,7 +5098,9 @@
     },
     "simSummary": "Orange/MTN在比绍市区稳定，约40-70元，比热戈斯外岛大多弱信号。",
     "foreignerRestrictionsSummary": "强制黄热病疫苗证书及严防疟疾；比绍医疗与ATM有限须备足西非法郎/欧元现金；乘船前往外岛务必确认安全救生装备与正规向导；留意政局偶发波动。",
-    "planSlugs": [],
+    "planSlugs": [
+      "gw-bissau-bijagos-orango"
+    ],
     "imageQuery": "Guinea-Bissau Bijagos Archipelago islands mangrove beach",
     "referenceUrl": "https://en.wikivoyage.org/wiki/Guinea-Bissau"
   },
@@ -5034,7 +5164,9 @@
     },
     "simSummary": "One Communications(GTT)/Digicel预付卡约10-15美元，内陆雨林多无信号。",
     "foreignerRestrictionsSummary": "英式靠左行驶；乔治敦市区部分街区治安偏弱，切忌夜间徒步与外露财物；赴凯厄图尔瀑布多需小飞机包座且遇雾可能临时取消；强烈推荐接种黄热病疫苗。",
-    "planSlugs": [],
+    "planSlugs": [
+      "gy-georgetown-kaieteur-rupununi"
+    ],
     "imageQuery": "Guyana Kaieteur Falls Georgetown wooden cathedral rainforest",
     "referenceUrl": "https://zh.wikivoyage.org/wiki/Guyana"
   },
@@ -5098,7 +5230,9 @@
     },
     "simSummary": "Tigo/Claro预付卡约10-15美元，海岛镇中心易买。",
     "foreignerRestrictionsSummary": "特古西加尔巴与圣佩德罗苏拉大陆市区治安偏弱，切勿夜间闲逛或乘坐普通公交；罗阿坦岛及科潘小镇相对安全得多；务必购买含潜水减压舱保障的保险。",
-    "planSlugs": [],
+    "planSlugs": [
+      "hn-copan-roatan-pico-bonito"
+    ],
     "imageQuery": "Honduras Roatan coral reef Copan Maya ruins macaws",
     "referenceUrl": "https://zh.wikivoyage.org/wiki/Honduras"
   },
@@ -5163,7 +5297,9 @@
     },
     "simSummary": "HT/A1/Telemach游客eSIM或实体卡约10-15欧/10天不限量流量，Tisak报刊亭即买。",
     "foreignerRestrictionsSummary": "租车需中国驾照配公证英文件；杜布罗夫尼克及海边老城石阶多、严控私家车入城且停车昂贵；旺季船票与十六湖门票需提前网上预约。",
-    "planSlugs": [],
+    "planSlugs": [
+      "hr-zagreb-plitvice-split-dubrovnik"
+    ],
     "imageQuery": "Croatia Dubrovnik Old Town Plitvice Lakes Split",
     "referenceUrl": "https://zh.wikivoyage.org/wiki/Croatia"
   },
@@ -5226,7 +5362,9 @@
     },
     "simSummary": "Digicel/Natcom（仅供资料参考，当前不推荐常规观光）。",
     "foreignerRestrictionsSummary": "当前帮派控制、绑架与武装冲突风险极高，中国与海地尚未建交且缺乏常规领事保护能力，普通旅行者请务必绕行。",
-    "planSlugs": [],
+    "planSlugs": [
+      "ht-cap-haitien-citadelle-jacmel-reference"
+    ],
     "imageQuery": "Haiti Citadelle Laferriere historic fortress",
     "referenceUrl": "https://zh.wikivoyage.org/wiki/Haiti"
   },
@@ -5290,7 +5428,9 @@
     },
     "simSummary": "Telekom/Vodafone/Yettel预付卡或欧盟eSIM约3000-5000福林，机场与购物中心可实名办理。",
     "foreignerRestrictionsSummary": "使用福林而非欧元，警惕换汇店汇率陷阱；布达佩斯地铁查票极严，务必保留打孔纸票或扫码电子票；打车统一用Bolt避免街头黑车。",
-    "planSlugs": [],
+    "planSlugs": [
+      "hu-budapest-danube-balaton-tokaj"
+    ],
     "imageQuery": "Hungary Budapest Parliament Danube night Fisherman's Bastion",
     "referenceUrl": "https://zh.wikivoyage.org/wiki/Hungary"
   },
@@ -5355,7 +5495,10 @@
     "simSummary": "Telkomsel信号全群岛最优，需注意手机IMEI合规登记（旅游卡由柜台协助开通），7-15天约40-80元。",
     "foreignerRestrictionsSummary": "巴厘岛交通极拥堵且靠左行驶，骑摩托须持国际驾照（A类），严查头盔与无证驾驶；印尼火山地震活跃需关注预警；尊重巴厘印度教与爪哇穆斯林习俗，饮用瓶装水防腹泻。",
     "planSlugs": [
-      "id-bali-java"
+      "id-eastern-islands-komodo-rajaampat",
+      "id-northern-sumatra-sulawesi-kalimantan",
+      "id-bali-java",
+      "id-java-grand-rail"
     ],
     "imageQuery": "Indonesia Bali Ubud Mount Bromo sunrise Komodo Island",
     "referenceUrl": "https://en.wikivoyage.org/wiki/Indonesia"
@@ -5421,7 +5564,9 @@
     },
     "simSummary": "Three/Vodafone/Eir当地卡或eSIM约15-20欧/不限量流量，都柏林机场便利店即买即开。",
     "foreignerRestrictionsSummary": "爱尔兰独立于申根区，持申根签不可入境；右舵靠左行驶，西部乡村道路窄且多石墙；须随身备防风冲锋衣。",
-    "planSlugs": [],
+    "planSlugs": [
+      "ie-dublin-wild-atlantic-ring"
+    ],
     "imageQuery": "Ireland Cliffs of Moher Dublin Trinity College",
     "referenceUrl": "https://zh.wikivoyage.org/wiki/Ireland"
   },
@@ -5485,7 +5630,9 @@
     },
     "simSummary": "Partner/Cellcom/HOT Mobile机场即购或eSIM，7-15天约80-150元。",
     "foreignerRestrictionsSummary": "出发前务必核实中国外交部安全提醒，避开加沙、约旦河西岸冲突区与北方边境；安息日（周五日落至周六日落）公交停驶、部分餐馆歇业；机场安检极其严格细致，若护照含黎巴嫩/叙利亚等章可能引发盘问。",
-    "planSlugs": [],
+    "planSlugs": [
+      "il-jerusalem-telaviv-galilee-eilat"
+    ],
     "imageQuery": "Israel Jerusalem Old City Dome of the Rock Tel Aviv beach",
     "referenceUrl": "https://en.wikivoyage.org/wiki/Israel"
   },
@@ -5549,7 +5696,9 @@
     },
     "simSummary": "Airtel/Jio信号最好，机场柜台可办游客SIM卡（需护照与现场拍照），激活有时耗时数小时，约30-60元。",
     "foreignerRestrictionsSummary": "严格防饮食腹泻，务必只喝密封瓶装水并备肠胃药；女性独行须格外留意夜间安全并选择口碑好的酒店与Uber/Ola网约车；进入神庙与清真寺须脱鞋并端庄着装；严禁携带无人机或卫星电话入境。",
-    "planSlugs": [],
+    "planSlugs": [
+      "in-golden-triangle-rajasthan-varanasi"
+    ],
     "imageQuery": "India Taj Mahal Agra Jaipur Hawa Mahal Varanasi Ganges",
     "referenceUrl": "https://en.wikivoyage.org/wiki/India"
   },
@@ -5613,7 +5762,9 @@
     },
     "simSummary": "Zain Iraq/Asiacell机场即可办理，10GB约50-80元，主要城市4G覆盖尚可。",
     "foreignerRestrictionsSummary": "务必随时关注外交部安全分级，远离叙利亚/伊朗边境及敏感武装冲突区；南部什叶派圣城着装严苛且女生须罩长袍；现金美元交易为主，检查站密集须随时配合出示护照与签证。",
-    "planSlugs": [],
+    "planSlugs": [
+      "iq-baghdad-babylon-erbil-marshes"
+    ],
     "imageQuery": "Iraq Babylon ruins Ziggurat of Ur Erbil Citadel",
     "referenceUrl": "https://en.wikivoyage.org/wiki/Iraq"
   },
@@ -5677,7 +5828,9 @@
     },
     "simSummary": "Irancell/MCI机场办理极便宜，20GB约20-35元，但大量国际网站与通讯应用被屏蔽需合规应对。",
     "foreignerRestrictionsSummary": "全境无法使用Visa/Mastercard/支付宝微信，必须携带足量欧元/美元现金入境兑换（或办当地游客借记卡）；全境禁酒且女性须依规佩戴头巾着宽松长衣；密切留意中东战事动态与航线保险。",
-    "planSlugs": [],
+    "planSlugs": [
+      "ir-tehran-isfahan-shiraz-yazd"
+    ],
     "imageQuery": "Iran Shiraz Pink Mosque Isfahan Naqsh-e Jahan Persepolis",
     "referenceUrl": "https://en.wikivoyage.org/wiki/Iran"
   },
@@ -5875,7 +6028,9 @@
     },
     "simSummary": "Digicel/Flow当地预付卡或eSIM约15-25美元，蒙特哥湾机场即买即开。",
     "foreignerRestrictionsSummary": "英式右舵靠左行驶；切勿独自前往金斯敦市中心贫困片区或夜间独行偏僻海滩；选择合法红牌照出租车JUTA；注意部分度假区外小贩推销热情需礼貌婉拒。",
-    "planSlugs": [],
+    "planSlugs": [
+      "jm-kingston-bluemountains-negril"
+    ],
     "imageQuery": "Jamaica Negril Seven Mile Beach Blue Mountains Dunn's River Falls",
     "referenceUrl": "https://zh.wikivoyage.org/wiki/Jamaica"
   },
@@ -5939,7 +6094,9 @@
     },
     "simSummary": "Zain/Orange信号极稳，机场购约60-120元游客卡，沙漠营地信号微弱。",
     "foreignerRestrictionsSummary": "务必随时留意巴以/黎巴嫩周边局势动态并购买覆盖全面的旅行险；租车认中国驾照翻译件（安曼堵车坡陡）；严禁随意飞无人机（入境常直接暂扣）。",
-    "planSlugs": [],
+    "planSlugs": [
+      "jo-amman-petra-wadirum-deadsea"
+    ],
     "imageQuery": "Jordan Petra Treasury Wadi Rum desert Dead Sea float",
     "referenceUrl": "https://en.wikivoyage.org/wiki/Jordan"
   },
@@ -6071,7 +6228,9 @@
     },
     "simSummary": "Safaricom覆盖最广（尤其保护区），内罗毕机场办卡约50-100元，且M-Pesa移动支付极便民。",
     "foreignerRestrictionsSummary": "全境严格禁用塑料袋（入境手提袋也可能被查罚）；内罗毕市区避免夜间步行独行，贵重相机财物勿露白；预防疟疾与备齐黄热病疫苗证书（尤其跨国赴坦桑时必查）；Safari全程严禁下车。",
-    "planSlugs": [],
+    "planSlugs": [
+      "ke-masaimara-amboseli-naivasha-lamu"
+    ],
     "imageQuery": "Kenya Maasai Mara wildebeest migration Amboseli elephant Kilimanjaro",
     "referenceUrl": "https://en.wikivoyage.org/wiki/Kenya"
   },
@@ -6135,7 +6294,9 @@
     },
     "simSummary": "O!/Beeline/MegaCom性价比极高，机场买卡约25-40元，深山湖区与山口大面积无信号。",
     "foreignerRestrictionsSummary": "偏远景区缺乏规范路牌且多土石颠簸路，建议包四驱车配当地司机；俄语/吉尔吉斯语为主，英语少见；高山徒步注意防失温与提前下载Maps.me离线轨迹。",
-    "planSlugs": [],
+    "planSlugs": [
+      "kg-issyk-kul-ala-archa-song-kul"
+    ],
     "imageQuery": "Kyrgyzstan Issyk-Kul lake Song-Kul yurt Tien Shan mountains",
     "referenceUrl": "https://en.wikivoyage.org/wiki/Kyrgyzstan"
   },
@@ -6200,6 +6361,7 @@
     "simSummary": "Smart/Cellcard信号较好，机场可购7天流量卡约20-35元，主流城镇4G顺畅。",
     "foreignerRestrictionsSummary": "务必远离西港及边境不明高薪/招工陷阱，避免卷入治安风险；境内美元流通广泛且要求纸币无折痕破损；参观吴哥寺庙需着长裤/及膝裙并遮肩，注意防暑与防飞车党。",
     "planSlugs": [
+      "kh-mekong-cardamom-battambang",
       "kh-angkor-kohrong"
     ],
     "imageQuery": "Cambodia Angkor Wat sunrise Ta Prohm temple roots",
@@ -6265,7 +6427,9 @@
     },
     "simSummary": "ATHKL/OceanLink塔拉瓦市区信号有限，网速偏慢且流量昂贵，外环礁常无网络。",
     "foreignerRestrictionsSummary": "全境淡水资源与环保垃圾处理极度紧张，请自觉减少塑料消耗；使用澳元现金为主，刷卡机极少且ATM偶尔故障；医疗极其基础，务必备妥国际医疗撤离险。",
-    "planSlugs": [],
+    "planSlugs": [
+      "ki-tarawa-abemama-kiritimati"
+    ],
     "imageQuery": "Kiribati Tarawa coral atoll turquoise lagoon palm trees",
     "referenceUrl": "https://en.wikivoyage.org/wiki/Kiribati"
   },
@@ -6329,7 +6493,9 @@
     },
     "simSummary": "Telma/Huri在莫罗尼机场办理，约40-70元，外岛网速一般。",
     "foreignerRestrictionsSummary": "穆斯林传统社会，城镇与乡村着装宜保守得体（海滩之外避穿暴露衣物）；刷卡渠道极少须备足欧元/科摩罗法郎现金；预防疟疾与登革热。",
-    "planSlugs": [],
+    "planSlugs": [
+      "km-moroni-karthala-moheli"
+    ],
     "imageQuery": "Comoros Moheli island turquoise beach Mount Karthala volcano",
     "referenceUrl": "https://en.wikivoyage.org/wiki/Comoros"
   },
@@ -6393,7 +6559,9 @@
     },
     "simSummary": "Flow/Digicel预付卡约15-25美元，巴斯特尔易购。",
     "foreignerRestrictionsSummary": "英式右舵靠左行驶且租车须办临时驾照；使用东加勒比元，美元通用；关注与中建交状态（暂无外交关系，无当地使领馆，领事保护需依托周边机构）。",
-    "planSlugs": [],
+    "planSlugs": [
+      "kn-basseterre-brimstone-nevis"
+    ],
     "imageQuery": "Saint Kitts Brimstone Hill Fortress Nevis volcano beach",
     "referenceUrl": "https://zh.wikivoyage.org/wiki/Saint_Kitts_and_Nevis"
   },
@@ -6587,7 +6755,9 @@
     },
     "simSummary": "Zain/Ooredoo/stc机场便捷办理，7-15天约50-100元，5G速度优异。",
     "foreignerRestrictionsSummary": "全境严格禁酒禁猪肉；对拍摄政府、军事及油田设施限制严厉；斋月白天禁在公共场合饮食；天气极端燥热须重防晒补水。",
-    "planSlugs": [],
+    "planSlugs": [
+      "kw-kuwait-city-failaka-mutla"
+    ],
     "imageQuery": "Kuwait City Kuwait Towers Souq Al-Mubarakiya sunset",
     "referenceUrl": "https://en.wikivoyage.org/wiki/Kuwait"
   },
@@ -6718,6 +6888,7 @@
     "simSummary": "Unitel覆盖最广，机场/口岸买7-15天流量卡约20-35元，铁路沿线山区偶有断网。",
     "foreignerRestrictionsSummary": "中老铁路实名购票热门节假日需早抢；警惕假酒风险（切勿饮用来源不明的免费或自酿烈酒）；万荣户外项目务必选正规持证公司；布施需安静保持距离并尊重衣着规范。",
     "planSlugs": [
+      "la-south-pakse-bolaven-si-phan-don",
       "la-railway-luangprabang"
     ],
     "imageQuery": "Laos Luang Prabang Kuang Si Falls Mekong sunset",
@@ -6783,7 +6954,9 @@
     },
     "simSummary": "Alfa/touch机场及门店购卡，价格略高于周边且电力不稳定时信号偶尔波动。",
     "foreignerRestrictionsSummary": "护照内绝不能有以色列签证或入境章（否则会被拒绝入境）；严禁前往南部边境及贝卡谷地敏感高风险区；境内现金美元为主（多无法顺畅刷国际卡）；随时紧盯航班与外交撤离预警。",
-    "planSlugs": [],
+    "planSlugs": [
+      "lb-beirut-baalbek-byblos-kadisha"
+    ],
     "imageQuery": "Lebanon Beirut Pigeon Rocks Baalbek Roman temple",
     "referenceUrl": "https://en.wikivoyage.org/wiki/Lebanon"
   },
@@ -6847,7 +7020,9 @@
     },
     "simSummary": "Flow/Digicel预付卡约15-25美元，机场或卡斯特里易购。",
     "foreignerRestrictionsSummary": "英式右舵靠左行驶，山路陡峭弯急，租车须购本地临时驾照；从北部卡斯特里到南部皮通区车程约1.5小时，建议住苏弗里耶尔附近节省往返。",
-    "planSlugs": [],
+    "planSlugs": [
+      "lc-castries-pitons-soufriere"
+    ],
     "imageQuery": "Saint Lucia Pitons volcano peaks Soufriere bay",
     "referenceUrl": "https://zh.wikivoyage.org/wiki/Saint_Lucia"
   },
@@ -6911,7 +7086,9 @@
     },
     "simSummary": "通用瑞士网络信号，绝大多数廉价欧盟eSIM不含瑞士/列支敦士登漫游需留意。",
     "foreignerRestrictionsSummary": "使用瑞士法郎、物价同瑞士一样高昂；瓦杜兹城堡为王室私邸不对外开放；注意瑞士通票大多可覆盖进出列国的公交段。",
-    "planSlugs": [],
+    "planSlugs": [
+      "li-vaduz-malbun-alpine-trail"
+    ],
     "imageQuery": "Liechtenstein Vaduz Castle Alps valley",
     "referenceUrl": "https://zh.wikivoyage.org/wiki/Liechtenstein"
   },
@@ -7041,7 +7218,9 @@
     },
     "simSummary": "Lonestar MTN/Orange市区可用，约40-70元，偏远冲浪营地信号弱。",
     "foreignerRestrictionsSummary": "强制查验黄热病疫苗证书及严防疟疾；通用美元现金（切记钞票须新且无破损涂改）；蒙罗维亚治安需警惕夜间独行与抢窃，医疗条件薄弱务必买好医疗撤离险。",
-    "planSlugs": [],
+    "planSlugs": [
+      "lr-monrovia-robertsport-sapo"
+    ],
     "imageQuery": "Liberia Robertsport surfing beach Monrovia Atlantic coast",
     "referenceUrl": "https://en.wikivoyage.org/wiki/Liberia"
   },
@@ -7104,7 +7283,9 @@
     },
     "simSummary": "Vodacom Lesotho/Econet马塞卢可买，约30-60元，高山区易断信号。",
     "foreignerRestrictionsSummary": "务必持有南非两次/多次入境签才能经南非返回；萨尼山口必须使用高底盘四驱车并备妥护照过关；高原紫外线极强且天气瞬息万变，备防风防水厚衣；与南非兰特1:1挂钩通用。",
-    "planSlugs": [],
+    "planSlugs": [
+      "ls-maseru-sani-maletsunyane"
+    ],
     "imageQuery": "Lesotho Sani Pass Maletsunyane Falls highlands Basotho ponies",
     "referenceUrl": "https://en.wikivoyage.org/wiki/Lesotho"
   },
@@ -7169,7 +7350,9 @@
     },
     "simSummary": "Telia/Bitė/Tele2预付卡或欧盟eSIM约5-10欧，便利店易购。",
     "foreignerRestrictionsSummary": "使用欧元，刷卡普及；特拉凯湖夏可划船冬可冰上行走需听从安全提示；跨境大巴留意护照查验。",
-    "planSlugs": [],
+    "planSlugs": [
+      "lt-vilnius-trakai-curonian-spit"
+    ],
     "imageQuery": "Lithuania Vilnius Old Town Trakai Castle Hill of Crosses",
     "referenceUrl": "https://zh.wikivoyage.org/wiki/Lithuania"
   },
@@ -7233,7 +7416,9 @@
     },
     "simSummary": "POST/Tango/Orange卡或欧标eSIM通用，欧盟漫游卡均可直接使用。",
     "foreignerRestrictionsSummary": "全国二等座火车、公交及电车均免费（一等座仍需购票）；住宿和餐饮价位较高，适合与邻国串联减少过夜成本。",
-    "planSlugs": [],
+    "planSlugs": [
+      "lu-luxembourg-vianden-mullerthal"
+    ],
     "imageQuery": "Luxembourg City Grund canyon Vianden Castle",
     "referenceUrl": "https://zh.wikivoyage.org/wiki/Luxembourg"
   },
@@ -7297,7 +7482,9 @@
     },
     "simSummary": "LMT/Tele2/Bite预付卡或欧盟eSIM约5-10欧，报刊亭Narvesen可购。",
     "foreignerRestrictionsSummary": "使用欧元，刷卡便利；波罗的海国家冬季严寒路面易滑；注意机场打车尽量用Bolt应用防宰客。",
-    "planSlugs": [],
+    "planSlugs": [
+      "lv-riga-sigulda-rundale-kuldiga"
+    ],
     "imageQuery": "Latvia Riga Old Town Art Nouveau Sigulda autumn",
     "referenceUrl": "https://zh.wikivoyage.org/wiki/Latvia"
   },
@@ -7361,7 +7548,9 @@
     },
     "simSummary": "Libyana/Almadar城市覆盖有限，国际漫游支持极差。",
     "foreignerRestrictionsSummary": "高风险旅行警示国，严禁自由行；政治与武装派系冲突随时可能爆发，信用卡基本不可用，保险通常不予理赔。",
-    "planSlugs": [],
+    "planSlugs": [
+      "ly-tripoli-leptis-ghadames-reference"
+    ],
     "imageQuery": "Libya Leptis Magna Roman ruins Tripoli coast",
     "referenceUrl": "https://en.wikivoyage.org/wiki/Libya"
   },
@@ -7491,7 +7680,9 @@
     },
     "simSummary": "摩纳哥使用Monaco Telecom，部分欧盟漫游卡已纳入或仅限高价套餐，入城留意短信资费提醒。",
     "foreignerRestrictionsSummary": "强烈建议当日往返住尼斯以节省高昂住宿；进入蒙特卡洛赌场需出示护照原件并遵循正装礼仪；注意手机流量避免误触非欧盟高额漫游。",
-    "planSlugs": [],
+    "planSlugs": [
+      "mc-monaco-riviera-villages"
+    ],
     "imageQuery": "Monaco Monte Carlo harbor superyachts Riviera",
     "referenceUrl": "https://zh.wikivoyage.org/wiki/Monaco"
   },
@@ -7555,7 +7746,9 @@
     },
     "simSummary": "Orange/Moldcell卡约3-8欧，机场及街边极易购买。",
     "foreignerRestrictionsSummary": "使用列伊货币，乡间重现金；德涅斯特河沿岸自治地区涉及复杂边境管制及领事保护局限，常规游客建议谨慎避开并关注安全提示。",
-    "planSlugs": [],
+    "planSlugs": [
+      "md-chisinau-orheiul-vechi-cricova"
+    ],
     "imageQuery": "Moldova Orheiul Vechi monastery Milestii Mici winery",
     "referenceUrl": "https://zh.wikivoyage.org/wiki/Moldova"
   },
@@ -7619,7 +7812,9 @@
     },
     "simSummary": "One/Crnogorski Telekom/m:tel旅游卡约10-15欧/数百GB流量，非欧盟区须另买当地卡。",
     "foreignerRestrictionsSummary": "入境24小时内须缴纳城市旅游税并登记白卡（酒店代办）；山路多急弯且夏季科托尔湾常堵车；虽非欧盟区但法定通用欧元。",
-    "planSlugs": [],
+    "planSlugs": [
+      "me-kotor-durmitor-skadar-budva"
+    ],
     "imageQuery": "Montenegro Kotor Bay Durmitor Black Lake Sveti Stefan",
     "referenceUrl": "https://zh.wikivoyage.org/wiki/Montenegro"
   },
@@ -7683,7 +7878,9 @@
     },
     "simSummary": "Telma/Orange覆盖城镇与主干线，机场办卡约30-60元；偏远保护区与石林无信号。",
     "foreignerRestrictionsSummary": "国内公路状况较差且夜间严禁长途赶路（治安风险），强烈建议包车配熟路司机；境内支线航班频改，行程需留宽裕弹性；注意预防疟疾及严防财物失窃。",
-    "planSlugs": [],
+    "planSlugs": [
+      "mg-baobab-tsingy-isalo-nosybe"
+    ],
     "imageQuery": "Madagascar Avenue of the Baobabs sunset lemur Tsingy de Bemaraha",
     "referenceUrl": "https://en.wikivoyage.org/wiki/Madagascar"
   },
@@ -7747,7 +7944,9 @@
     },
     "simSummary": "NTA马朱罗门店办理，资费偏贵且覆盖集中于环礁主岛，网速一般。",
     "foreignerRestrictionsSummary": "转机路径高度依赖美签；全境通用美元现金，餐饮物资高度依赖进口价格不低；部分历史核试外礁受辐射评估与管控限制，务必遵从官方允许区域访问。",
-    "planSlugs": [],
+    "planSlugs": [
+      "mh-majuro-arno-bikini-atolls"
+    ],
     "imageQuery": "Marshall Islands Majuro atoll aerial turquoise reef",
     "referenceUrl": "https://en.wikivoyage.org/wiki/Marshall_Islands"
   },
@@ -7811,7 +8010,9 @@
     },
     "simSummary": "Makedonski Telekom/A1卡约5-10欧，市区便利店可购。",
     "foreignerRestrictionsSummary": "使用第纳尔货币，小餐馆及湖边游船现金结算更稳妥；入境后24小时内须完成住宿登记；山路自驾需留意无灯路段。",
-    "planSlugs": [],
+    "planSlugs": [
+      "mk-skopje-ohrid-matka-bitola"
+    ],
     "imageQuery": "North Macedonia Lake Ohrid Kaneo church Skopje",
     "referenceUrl": "https://zh.wikivoyage.org/wiki/North_Macedonia"
   },
@@ -7875,7 +8076,9 @@
     },
     "simSummary": "Orange/Malitel巴马科可用，郊外极其脆弱。",
     "foreignerRestrictionsSummary": "全境高风险警告国，恐袭与绑架风险极高（尤其廷巴克图、莫普提与北方全境）；严禁普通观光客陆路穿行；强制查验黄热病小黄本。",
-    "planSlugs": [],
+    "planSlugs": [
+      "ml-bamako-djenne-dogon-timbuktu-reference"
+    ],
     "imageQuery": "Mali Djenne Great Mosque mud brick architecture Sahel",
     "referenceUrl": "https://en.wikivoyage.org/wiki/Mali"
   },
@@ -7939,7 +8142,10 @@
     },
     "simSummary": "MPT/ATOM/Ooredoo当地卡便宜，但近年网络管制严苛，部分国际应用受限需提前做好通信预案。",
     "foreignerRestrictionsSummary": "当前缅甸部分地区武装冲突频繁且缅北电诈高发，外交部曾多次发布安全提醒，切勿前往高风险州邦或轻信高薪招聘；进佛塔必须赤脚赤踝（禁穿袜）；外汇美元需新钞无折痕。",
-    "planSlugs": [],
+    "planSlugs": [
+      "mm-classic-bagan-inle-mandalay",
+      "mm-south-mon-ngapali"
+    ],
     "imageQuery": "Myanmar Bagan temples hot air balloons sunrise",
     "referenceUrl": "https://en.wikivoyage.org/wiki/Myanmar"
   },
@@ -8003,7 +8209,9 @@
     },
     "simSummary": "Unitel/Mobicom在城镇信号良好，机场可办约30-60元套餐；进入戈壁与深草原后大面积无信号。",
     "foreignerRestrictionsSummary": "偏远地区几乎无沥青路与清晰路标，强烈不建议无向导自驾；餐饮以羊肉奶制品为主，蔬菜偏少；冬季保暖防冻与草原野外失温风险高。",
-    "planSlugs": [],
+    "planSlugs": [
+      "mn-ulaanbaatar-gobi-khuvsgul"
+    ],
     "imageQuery": "Mongolia steppe yurt Ger Gobi desert horses landscape",
     "referenceUrl": "https://en.wikivoyage.org/wiki/Mongolia"
   },
@@ -8067,7 +8275,9 @@
     },
     "simSummary": "Mauritel/Mattel城市可用，约30-60元，铁路沿线与阿德拉尔深沙漠几乎断网。",
     "foreignerRestrictionsSummary": "严格避开靠近马里与阿尔及利亚的东部红色警戒区；扒运铁火车极度危险且粉尘刺眼，无专业装备与向导切勿贸然尝试；严禁携酒类及猪肉入境。",
-    "planSlugs": [],
+    "planSlugs": [
+      "mr-nouakchott-chinguetti-bancdarguin"
+    ],
     "imageQuery": "Mauritania iron ore train Sahara desert Eye of the Sahara Chinguetti",
     "referenceUrl": "https://en.wikivoyage.org/wiki/Mauritania"
   },
@@ -8132,7 +8342,9 @@
     },
     "simSummary": "Epic/GO/Melita游客卡或欧盟eSIM约10-15欧，机场与街头易购。",
     "foreignerRestrictionsSummary": "英式右舵靠左行驶且街道坡陡极窄，公交网发达但高峰易堵；使用英标三脚插座；蓝湖旺季已推行预约控流提示。",
-    "planSlugs": [],
+    "planSlugs": [
+      "mt-valletta-mdina-gozo-comino"
+    ],
     "imageQuery": "Malta Valletta skyline Blue Lagoon Gozo",
     "referenceUrl": "https://zh.wikivoyage.org/wiki/Malta"
   },
@@ -8196,7 +8408,9 @@
     },
     "simSummary": "my.t/Emtel机场即可买卡或eSIM，20-30GB约60-110元，全岛覆盖优秀。",
     "foreignerRestrictionsSummary": "全岛英式靠左行驶且环岛多，中国驾照配英文翻译件多可租车；航拍海底瀑布需注意莫纳山附近限飞与安全；印度洋海流复杂，切勿擅自去无救生员野滩深水。",
-    "planSlugs": [],
+    "planSlugs": [
+      "mu-portlouis-lemorne-chamarel-rodrigues"
+    ],
     "imageQuery": "Mauritius Le Morne underwater waterfall Seven Colored Earth lagoon",
     "referenceUrl": "https://en.wikivoyage.org/wiki/Mauritius"
   },
@@ -8260,7 +8474,9 @@
     },
     "simSummary": "Dhiraagu/Ooredoo机场柜台即买，游客套餐20-30GB约200-350元，大部分度假岛亦配全岛免费Wi-Fi。",
     "foreignerRestrictionsSummary": "全境属穆斯林国家，严禁携带酒精、猪肉及色情宗教违规物品入境（仅限度假村岛内合规饮酒）；居民岛海滩须遵守着装规定（仅比基尼沙滩可穿泳装）；严格保护珊瑚禁携贝壳出境。",
-    "planSlugs": [],
+    "planSlugs": [
+      "mv-male-local-islands-atolls"
+    ],
     "imageQuery": "Maldives overwater bungalow turquoise lagoon coral atoll",
     "referenceUrl": "https://en.wikivoyage.org/wiki/Maldives"
   },
@@ -8324,7 +8540,9 @@
     },
     "simSummary": "Airtel/TNM利隆圭机场可购卡，约30-60元，主要湖区度假村信号可用。",
     "foreignerRestrictionsSummary": "马拉维湖部分死水芦苇岸存在血吸虫病风险，游泳务必挑选度假村确认的安全深水沙岸并遵医嘱；全境须预防疟疾；外汇现钞紧缺建议带足美元。",
-    "planSlugs": [],
+    "planSlugs": [
+      "mw-lakemalawi-liwonge-mulanje"
+    ],
     "imageQuery": "Malawi Lake Malawi turquoise water Cape Maclear wooden boat",
     "referenceUrl": "https://en.wikivoyage.org/wiki/Malawi"
   },
@@ -8456,6 +8674,8 @@
     "simSummary": "Hotlink/CelcomDigi/U Mobile机场即买，7-15天流量卡约20-45元，网络稳定。",
     "foreignerRestrictionsSummary": "靠左行驶，需备英文翻译件或IDP租车（部分州政策偏严建议先核实租车行要求）；仙本那外海偶有安全警戒须选正规潜店；尊重清真寺着装与穆斯林斋月习俗，公共场合禁烟区广。",
     "planSlugs": [
+      "my-sarawak-borneo-rainforest",
+      "my-east-coast-islands-taman-negara",
       "my-west-sabah"
     ],
     "imageQuery": "Malaysia Kuala Lumpur Petronas Towers Penang Semporna",
@@ -8521,7 +8741,9 @@
     },
     "simSummary": "Vodacom Mozambique信号较稳，机场办理约40-70元，偏远海滩网速偏慢。",
     "foreignerRestrictionsSummary": "务必远离极北部德尔加杜角省高风险冲突区域；葡语主导英语有限；预防疟疾并防街头盗抢/交警刁难（保留完整租车保险及证件）；使用当地梅蒂卡尔现金为主。",
-    "planSlugs": [],
+    "planSlugs": [
+      "mz-maputo-tofo-bazaruto-ilhadomoz"
+    ],
     "imageQuery": "Mozambique Bazaruto Archipelago turquoise sandbar Island of Mozambique",
     "referenceUrl": "https://en.wikivoyage.org/wiki/Mozambique"
   },
@@ -8585,7 +8807,9 @@
     },
     "simSummary": "MTC信号全境最优，机场大厅即买游客包（约50-100元）；沙漠深处与埃托沙部分营地无网络。",
     "foreignerRestrictionsSummary": "全境多数干线为碎石砂砾路（Gravel Road），强烈推荐四驱SUV并严控车速防爆胎翻车（全境严禁天黑后开郊外路防野生动物撞击）；靠左行驶，中国驾照需英文公证/翻译件；沙漠早晚温差剧烈。",
-    "planSlugs": [],
+    "planSlugs": [
+      "na-sossusvlei-swakopmund-etosha"
+    ],
     "imageQuery": "Namibia Sossusvlei Deadvlei red sand dunes Etosha wildlife",
     "referenceUrl": "https://en.wikivoyage.org/wiki/Namibia"
   },
@@ -8649,7 +8873,9 @@
     },
     "simSummary": "OPT本地卡在努美阿及主要旅游岛覆盖良好，游客包约100-180元，支持部分国际eSIM。",
     "foreignerRestrictionsSummary": "近年曾因骚乱引发航班变动与宵禁警示，出行前必须核查最新安全状况；靠右行驶（法式规则）；物价高昂且周日多数商铺闭门；法语主导，建议备翻译软件。",
-    "planSlugs": [],
+    "planSlugs": [
+      "nc-noumea-isleofpines-lifou"
+    ],
     "imageQuery": "New Caledonia Isle of Pines lagoon Noumea coast",
     "referenceUrl": "https://en.wikivoyage.org/wiki/New_Caledonia"
   },
@@ -8713,7 +8939,9 @@
     },
     "simSummary": "Airtel/Zamani仅在尼亚美等中心城区可用，广大沙漠无信号。",
     "foreignerRestrictionsSummary": "全境高度危险，武装袭击与绑架外国人事件频发；缺乏可靠旅游医疗保险保障；强制查验黄热病疫苗证书。",
-    "planSlugs": [],
+    "planSlugs": [
+      "ne-niamey-agadez-air-reference"
+    ],
     "imageQuery": "Niger Agadez Great Mosque mud tower Sahara desert",
     "referenceUrl": "https://en.wikivoyage.org/wiki/Niger"
   },
@@ -8777,7 +9005,9 @@
     },
     "simSummary": "MTN/Airtel机场办理方便（需护照登记），20GB约35-70元，大城市4G尚可。",
     "foreignerRestrictionsSummary": "务必避开北部博科圣地及尼日尔三角洲绑架高风险区；拉各斯堵车严重且夜间避免外出，严防武装抢劫与诈骗，务必用口碑酒店专车接送；强制查验黄热病证及严防疟疾。",
-    "planSlugs": [],
+    "planSlugs": [
+      "ng-lagos-abeokuta-abuja-calabar"
+    ],
     "imageQuery": "Nigeria Lagos skyline Zuma Rock Abuja Afrobeats culture",
     "referenceUrl": "https://en.wikivoyage.org/wiki/Nigeria"
   },
@@ -8841,7 +9071,9 @@
     },
     "simSummary": "Claro/Tigo预付卡约5-10美元，机场或街边便利店即购。",
     "foreignerRestrictionsSummary": "严格禁止携带无人机入境（机场海关会直接扣留！）；避免拍摄警察及敏感政治集会；尽量选正规接驳小巴并避开夜间跨城赶路。",
-    "planSlugs": [],
+    "planSlugs": [
+      "ni-granada-ometepe-leon-cornislands"
+    ],
     "imageQuery": "Nicaragua Granada colorful cathedral volcano boarding Ometepe",
     "referenceUrl": "https://zh.wikivoyage.org/wiki/Nicaragua"
   },
@@ -8906,7 +9138,9 @@
     },
     "simSummary": "KPN/Vodafone/Odido或欧洲eSIM约10-20欧，火车站及电子店购买方便。",
     "foreignerRestrictionsSummary": "租车需中国驾照配公证/宣誓翻译件，老城停车极贵且严查自行车道礼让；多数商铺拒收大额现金仅收银行卡；红灯区严禁对着橱窗拍照。",
-    "planSlugs": [],
+    "planSlugs": [
+      "nl-amsterdam-giethoorn-randstad"
+    ],
     "imageQuery": "Netherlands Amsterdam canals Keukenhof tulips Giethoorn",
     "referenceUrl": "https://zh.wikivoyage.org/wiki/Netherlands"
   },
@@ -9103,7 +9337,9 @@
     },
     "simSummary": "Digicel/Neotel可购基础流量包，全岛网络仅满足日常图文通信，视频较慢。",
     "foreignerRestrictionsSummary": "全境基本只认澳元现金（ATM少且常缺钞），务必备足现金；住宿仅两三家酒店须提前预订确认方能获批签证；未经许可严禁航拍及靠近管制设施。",
-    "planSlugs": [],
+    "planSlugs": [
+      "nr-yaren-anibare-buada-ring"
+    ],
     "imageQuery": "Nauru Anibare Bay coral coast Pacific island aerial",
     "referenceUrl": "https://en.wikivoyage.org/wiki/Nauru"
   },
@@ -9233,7 +9469,9 @@
     },
     "simSummary": "Omantel/Ooredoo机场办理便捷，10天流量包约60-110元，公路沿线覆盖稳。",
     "foreignerRestrictionsSummary": "公共交通极少，高度推荐租车自驾（部分山地须四驱SUV），认中国驾照加翻译件/IDP（具体以车行政策为准）；严禁未经允许拍摄王宫警署；尊重穆斯林社会礼仪与斋月规定。",
-    "planSlugs": [],
+    "planSlugs": [
+      "om-muscat-nizwa-wahiba-salalah"
+    ],
     "imageQuery": "Oman Muscat Sultan Qaboos Mosque Wadi Shab Wahiba Sands",
     "referenceUrl": "https://en.wikivoyage.org/wiki/Oman"
   },
@@ -9298,7 +9536,9 @@
     },
     "simSummary": "Tigo/+Móvil预付卡或eSIM约10-15美元，机场及超市便捷办理。",
     "foreignerRestrictionsSummary": "直接通用美元（辅币为等值巴波亚）；机场到市区及市内打车强烈建议用Uber；圣布拉斯群岛仅收现金且基础设施极简；入运河观闸注意查当天巨轮通行时刻。",
-    "planSlugs": [],
+    "planSlugs": [
+      "pa-panamacity-canal-sanblas-boquete"
+    ],
     "imageQuery": "Panama Canal Miraflores locks Panama City Casco Viejo San Blas",
     "referenceUrl": "https://zh.wikivoyage.org/wiki/Panama"
   },
@@ -9429,7 +9669,9 @@
     },
     "simSummary": "Vini/Vodafone机场购卡，约150-250元，酒店普遍配备免费Wi-Fi但偏远环礁网速偏慢。",
     "foreignerRestrictionsSummary": "切勿以为普通单次法国申根签就能飞大溪地（需特别注记CTOM领地或满足法国签条件）；消费极其昂贵且使用太平洋法郎（XPF）；岛际小飞机严控托运行李重量。",
-    "planSlugs": [],
+    "planSlugs": [
+      "pf-tahiti-moorea-borabora-rangiroa"
+    ],
     "imageQuery": "Bora Bora French Polynesia Mount Otemanu overwater bungalow lagoon",
     "referenceUrl": "https://en.wikivoyage.org/wiki/French_Polynesia"
   },
@@ -9493,7 +9735,9 @@
     },
     "simSummary": "Digicel信号覆盖相对最好，但郊外与离岛网速慢且资费昂贵，机场可购约80-150元套餐。",
     "foreignerRestrictionsSummary": "莫尔兹比港及高地部分城镇治安风险极高，严禁夜间外出或单独乘当地PMV小巴，须依托正规酒店与武装/专车接送；全境高度警惕疟疾与登革热预防；物价高昂且现金刷卡需谨慎。",
-    "planSlugs": [],
+    "planSlugs": [
+      "pg-portmoresby-mt-hagen-rabaul"
+    ],
     "imageQuery": "Papua New Guinea Mount Hagen tribe festival Rabaul volcano",
     "referenceUrl": "https://en.wikivoyage.org/wiki/Papua_New_Guinea"
   },
@@ -9557,7 +9801,11 @@
     },
     "simSummary": "Globe/Smart机场即可免费领卡充值，需实名登记，7天流量约25-50元；外岛信号时强时弱。",
     "foreignerRestrictionsSummary": "马尼拉部分区域治安需警惕夜间独行；国内航线及机场转场常延误且需额外留意离境/环保税现金；严格保护珊瑚禁触禁涂有害防晒霜；靠右行驶。",
-    "planSlugs": [],
+    "planSlugs": [
+      "ph-palawan-coron-elnido",
+      "ph-visayas-cebu-bohol-siargao",
+      "ph-luzon-cordillera-batanes"
+    ],
     "imageQuery": "Philippines Palawan El Nido Boracay Bohol turquoise lagoon",
     "referenceUrl": "https://en.wikivoyage.org/wiki/Philippines"
   },
@@ -9621,7 +9869,9 @@
     },
     "simSummary": "Jazz/Zong覆盖主要公路与城镇，机场可办约30-50元套餐；进入深山谷地信号断续。",
     "foreignerRestrictionsSummary": "务必避开俾路支省、开伯尔-普什图省高风险区及印巴实控线敏感带；部分地区外国人需军警护送/备案；穆斯林社会着装需保守，禁止公开饮酒，严禁轻信非官方通道。",
-    "planSlugs": [],
+    "planSlugs": [
+      "pk-karakoram-hunza-lahore"
+    ],
     "imageQuery": "Pakistan Hunza Valley Karakoram Highway Passu Cones autumn",
     "referenceUrl": "https://en.wikivoyage.org/wiki/Pakistan"
   },
@@ -9685,7 +9935,9 @@
     },
     "simSummary": "Orange/Play/T-Mobile卡或欧盟eSIM约15-30波兰兹罗提，Żabka便利店可买并现场护照实名注册。",
     "foreignerRestrictionsSummary": "使用独立货币兹罗提，刷卡非常普及；参观奥斯威辛须提前实名预约并遵守肃穆礼仪；部分城际快车须对号入座。",
-    "planSlugs": [],
+    "planSlugs": [
+      "pl-krakow-zakopane-warsaw-gdansk"
+    ],
     "imageQuery": "Poland Krakow Old Town Warsaw Tatra Mountains",
     "referenceUrl": "https://zh.wikivoyage.org/wiki/Poland"
   },
@@ -9749,7 +10001,9 @@
     },
     "simSummary": "通用美国T-Mobile/AT&T网络及美版eSIM，无需另买当地卡。",
     "foreignerRestrictionsSummary": "按美国境内规则通关但从非美本土直接离境仍计入EVUS/美签停留；查看荧光海湾务必选新月/无月光夜晚；离开圣胡安老城强推租车自驾。",
-    "planSlugs": [],
+    "planSlugs": [
+      "pr-sanjuan-elyunque-vieques-rincon"
+    ],
     "imageQuery": "Puerto Rico Old San Juan Castillo El Morro bioluminescent bay",
     "referenceUrl": "https://zh.wikivoyage.org/wiki/Puerto_Rico"
   },
@@ -9813,7 +10067,9 @@
     },
     "simSummary": "Jawwal/Ooredoo Palestine本地卡或漫游可用，但西岸部分区域网速受限于2G/3G基础设施。",
     "foreignerRestrictionsSummary": "当前局势严峻，出发前必须核实外交部最新安全提醒；严禁接近加沙及西岸冲突热点检查站；尊重宗教场所着装并避免随意拍摄军事或隔离墙敏感情形；保留护照与通关蓝卡随身。",
-    "planSlugs": [],
+    "planSlugs": [
+      "ps-bethlehem-ramallah-jericho-hebron"
+    ],
     "imageQuery": "Bethlehem Palestine Church of the Nativity Ramallah hills",
     "referenceUrl": "https://en.wikivoyage.org/wiki/Palestine"
   },
@@ -9944,7 +10200,9 @@
     },
     "simSummary": "PNCC机场/超市买游客卡，网速偏慢且约100-180元，出海全程无信号。",
     "foreignerRestrictionsSummary": "全境强制执行“帕劳环保誓词”，严禁使用含氧苯酮等伤害珊瑚的防晒霜（海关会查收），严禁触碰海龟、海星与珊瑚；流通美元现金且出海费、环保税及小费开销不低。",
-    "planSlugs": [],
+    "planSlugs": [
+      "pw-koror-rockislands-peleliu"
+    ],
     "imageQuery": "Palau Rock Islands turquoise aerial Jellyfish Lake diving",
     "referenceUrl": "https://en.wikivoyage.org/wiki/Palau"
   },
@@ -10008,7 +10266,9 @@
     },
     "simSummary": "Tigo/Personal/Claro预付卡约5-10美元，亚松森便利店可购。",
     "foreignerRestrictionsSummary": "与我国未建交，当地无中国使领馆；语言以西语和瓜拉尼语为主，英语极少通用；前往查科或边境口岸需备好小额现金与防蚊喷雾。",
-    "planSlugs": [],
+    "planSlugs": [
+      "py-asuncion-encarnacion-chaco"
+    ],
     "imageQuery": "Paraguay Jesuit Missions Trinidad Itaipu Dam Asuncion",
     "referenceUrl": "https://zh.wikivoyage.org/wiki/Paraguay"
   },
@@ -10072,7 +10332,9 @@
     },
     "simSummary": "Ooredoo/Vodafone机场即购旅游SIM或eSIM，7天约50-100元，5G速度飞快。",
     "foreignerRestrictionsSummary": "严禁携酒类与猪肉制品入境，仅限持牌酒店酒吧内饮酒；参观宗教场所与老市场留意得体着装；公共场合严禁随意拍摄当地人尤其是女性；部分VOIP语音通话受限。",
-    "planSlugs": [],
+    "planSlugs": [
+      "qa-doha-inland-sea-al-zubarah"
+    ],
     "imageQuery": "Qatar Doha skyline Museum of Islamic Art Souq Waqif",
     "referenceUrl": "https://en.wikivoyage.org/wiki/Qatar"
   },
@@ -10136,7 +10398,9 @@
     },
     "simSummary": "Orange/SFR覆盖极佳，可用欧元区套餐或机场购卡约70-130元，深山马法特冰斗信号弱。",
     "foreignerRestrictionsSummary": "全岛靠右行驶（法国交通规则），认中国驾照公证/法文翻译件租车，冰斗盘山弯极陡极窄考验技术；海域受鲨鱼警示管制，严禁前往非护网开放海域冲浪游泳；物价属欧元高水平。",
-    "planSlugs": [],
+    "planSlugs": [
+      "re-piton-fournaise-cirques-lagon"
+    ],
     "imageQuery": "Reunion Island Piton de la Fournaise volcano Mafate cirque waterfall",
     "referenceUrl": "https://en.wikivoyage.org/wiki/R%C3%A9union"
   },
@@ -10201,7 +10465,9 @@
     },
     "simSummary": "Orange/Vodafone/Digi卡或欧盟eSIM约5-10欧/数十GB，欧洲最便宜流量之一。",
     "foreignerRestrictionsSummary": "使用列伊货币，自驾须买电子Rovinieta高速费；喀尔巴阡山路棕熊活跃，严禁下车投喂或接近；铁路较慢，跨城租车或大巴更省时。",
-    "planSlugs": [],
+    "planSlugs": [
+      "ro-transylvania-bucharest-maramures"
+    ],
     "imageQuery": "Romania Peles Castle Bran Castle Transfagarasan Sibiu",
     "referenceUrl": "https://zh.wikivoyage.org/wiki/Romania"
   },
@@ -10333,7 +10599,9 @@
     },
     "simSummary": "MTS/MegaFon/Beeline当地卡约300-600卢布，但2025年起外国手机号实名购卡需办SNILS及生物识别核验手续较繁琐，建议提前备好漫游流量包或合规eSIM。",
     "foreignerRestrictionsSummary": "受国际结算影响中国Visa/Mastercard及银联多无法使用，务必携带足额现金（人民币或新钞美元/欧元）到当地兑换卢布，也可关注俄罗斯本地借记卡办理；Google Maps公交与部分境外App受限，推荐下载Yandex Maps/Yandex Go打车。",
-    "planSlugs": [],
+    "planSlugs": [
+      "ru-moscow-stpetersburg-goldenring-baikal"
+    ],
     "imageQuery": "Russia Moscow Red Square Saint Petersburg Lake Baikal blue ice",
     "referenceUrl": "https://zh.wikivoyage.org/wiki/Russia"
   },
@@ -10397,7 +10665,9 @@
     },
     "simSummary": "MTN Rwanda覆盖极佳，机场购卡约35-70元，基加利与公路4G顺畅。",
     "foreignerRestrictionsSummary": "全境极严格执行“禁塑令”，入境机场会没收所有非生物降解塑料袋；每月最后一个周六上午为全民义务大扫除日（Umuganda），交通与商铺暂停需提前安排；严禁在敏感处拍摄军警。",
-    "planSlugs": [],
+    "planSlugs": [
+      "rw-kigali-volcanoes-nyungwe-kivu"
+    ],
     "imageQuery": "Rwanda Kigali green hills Volcanoes National Park Nyungwe canopy",
     "referenceUrl": "https://en.wikivoyage.org/wiki/Rwanda"
   },
@@ -10461,7 +10731,9 @@
     },
     "simSummary": "STC/Mobily/Zain机场即买或eSIM，覆盖主干公路，10-20GB约70-130元。",
     "foreignerRestrictionsSummary": "全境严禁携酒、猪肉与违规药品入境（完全禁酒）；非穆斯林严禁进入麦加和麦地那圣城核心区；着装保持庄重得体（无需强制黑袍但忌过于暴露）；城际交通稀少极度依赖自驾租车。",
-    "planSlugs": [],
+    "planSlugs": [
+      "sa-riyadh-alula-jeddah-abha"
+    ],
     "imageQuery": "Saudi Arabia AlUla Hegra Maraya Edge of the World Riyadh",
     "referenceUrl": "https://en.wikivoyage.org/wiki/Saudi_Arabia"
   },
@@ -10525,7 +10797,9 @@
     },
     "simSummary": "Our Telekom/bmobile霍尼亚拉机场可买，流量资费较高且离岛多无稳定4G。",
     "foreignerRestrictionsSummary": "全境属疟疾高发区须提前遵医嘱备药并做好防蚊；基建与医疗条件有限，霍尼亚拉夜间出行留意治安；现金所罗门元为主，刷卡覆盖有限；出海潜水需核查潜店安全资质。",
-    "planSlugs": [],
+    "planSlugs": [
+      "sb-honiara-gizo-marovo-lagoon"
+    ],
     "imageQuery": "Solomon Islands Marovo Lagoon tropical coral reef diving",
     "referenceUrl": "https://en.wikivoyage.org/wiki/Solomon_Islands"
   },
@@ -10589,7 +10863,9 @@
     },
     "simSummary": "Cable & Wireless/Airtel机场柜台可办游客卡，10-20GB约100-180元，外岛覆盖一般。",
     "foreignerRestrictionsSummary": "全境高度保护自然生态，严禁带走海椰子（须凭官方防伪证书及许可证）；全岛靠左行驶且马埃/普拉兰山路陡峭窄弯；物价偏高，餐厅超市多须加收税费与环保捐。",
-    "planSlugs": [],
+    "planSlugs": [
+      "sc-mahe-praslin-ladigue"
+    ],
     "imageQuery": "Seychelles La Digue Anse Source dArgent granite boulders beach",
     "referenceUrl": "https://en.wikivoyage.org/wiki/Seychelles"
   },
@@ -10653,7 +10929,9 @@
     },
     "simSummary": "战乱导致本地运营商Zain/Sudani基站大面积损坏，通信极其不可靠。",
     "foreignerRestrictionsSummary": "全境处于严重武装冲突与人道主义危机中，严禁前往；国际信用卡完全不可用，医疗救护与领事撤离极难实现。",
-    "planSlugs": [],
+    "planSlugs": [
+      "sd-khartoum-meroe-nubia-reference"
+    ],
     "imageQuery": "Sudan Meroe pyramids Nubian desert sunset",
     "referenceUrl": "https://en.wikivoyage.org/wiki/Sudan"
   },
@@ -10718,7 +10996,9 @@
     },
     "simSummary": "Comviq/Tele2/Telia预付卡或欧盟eSIM约100-250瑞典克朗，7-Eleven及Pressbyrån便利店有售。",
     "foreignerRestrictionsSummary": "全境高度无现金化，几乎所有餐厅、公厕与小摊均拒收纸币只刷卡/手机支付；租车须配英文公证件并全天开启车灯。",
-    "planSlugs": [],
+    "planSlugs": [
+      "se-stockholm-gotland-abisko"
+    ],
     "imageQuery": "Sweden Stockholm Gamla Stan Abisko aurora Lapland",
     "referenceUrl": "https://zh.wikivoyage.org/wiki/Sweden"
   },
@@ -10783,7 +11063,8 @@
     "simSummary": "Singtel/StarHub/M1机场及便利店可购旅游卡或eSIM，7天100GB约45-70元。",
     "foreignerRestrictionsSummary": "法规严格：严禁携带口香糖、电子烟及违规烟草入境；地铁内禁饮食（包括饮水）；公共场所禁烟范围广、乱扔垃圾罚金极高；酒店住宿成本较高。",
     "planSlugs": [
-      "sg-johor-crossborder"
+      "sg-johor-crossborder",
+      "sg-urban-islands-bintan"
     ],
     "imageQuery": "Singapore Marina Bay Sands Gardens by the Bay skyline",
     "referenceUrl": "https://en.wikivoyage.org/wiki/Singapore"
@@ -10849,7 +11130,9 @@
     },
     "simSummary": "Telekom Slovenije/A1/Telemach卡或欧盟eSIM约10-15欧，通用性强。",
     "foreignerRestrictionsSummary": "租车上高速必须提前购买电子高速通行证e-Vinjeta，违规罚款极重；卢布尔雅那老城为步行区；溶洞严禁闪光灯。",
-    "planSlugs": [],
+    "planSlugs": [
+      "si-ljubljana-bled-soca-piran"
+    ],
     "imageQuery": "Slovenia Lake Bled Ljubljana Piran Julian Alps",
     "referenceUrl": "https://zh.wikivoyage.org/wiki/Slovenia"
   },
@@ -10913,7 +11196,9 @@
     },
     "simSummary": "Orange/Telekom/O2卡或欧盟eSIM通用，约10-15欧。",
     "foreignerRestrictionsSummary": "使用欧元；上高速必须买电子eznámka贴纸；高塔特拉山部分高海拔步道在11月至次年6月季节性封闭保护生态。",
-    "planSlugs": [],
+    "planSlugs": [
+      "sk-bratislava-high-tatras-spis"
+    ],
     "imageQuery": "Slovakia Bratislava Castle High Tatras Spis Castle",
     "referenceUrl": "https://zh.wikivoyage.org/wiki/Slovakia"
   },
@@ -10977,7 +11262,9 @@
     },
     "simSummary": "Orange/Africell覆盖弗里敦及海滨，约35-70元，外岛网速一般。",
     "foreignerRestrictionsSummary": "强制查验黄热病小黄本并严防疟疾；机场乘快艇过海注意救生衣与夜间航行安全；国际卡接受率极低须带新版美元现金当地兑换利昂；避开偏远贫民区夜间步行。",
-    "planSlugs": [],
+    "planSlugs": [
+      "sl-freetown-river2-tiwai-bunce"
+    ],
     "imageQuery": "Sierra Leone River Number 2 beach Freetown Banana Islands",
     "referenceUrl": "https://en.wikivoyage.org/wiki/Sierra_Leone"
   },
@@ -11041,7 +11328,9 @@
     },
     "simSummary": "通用意大利TIM/Vodafone信号及所有欧盟漫游流量卡。",
     "foreignerRestrictionsSummary": "全境使用欧元且无独立货币；山城陡坡极多，拖箱不便且禁止外部机动车驶入核心古城；缆车天气大风时可能停运。",
-    "planSlugs": [],
+    "planSlugs": [
+      "sm-guaita-titano-romagna-hills"
+    ],
     "imageQuery": "San Marino Guaita Tower Mount Titano sunset",
     "referenceUrl": "https://zh.wikivoyage.org/wiki/San_Marino"
   },
@@ -11105,7 +11394,9 @@
     },
     "simSummary": "Orange/Free Senegal机场办理快捷，约40-70元，主干线4G流畅。",
     "foreignerRestrictionsSummary": "法语及沃洛夫语主导，英语普及度低；玫瑰湖颜色受季节盐度影响可能波动；须防范达喀尔市井扒手与防疟疾；尊重穆斯林宗教节日及拍摄当地人须先征得同意。",
-    "planSlugs": [],
+    "planSlugs": [
+      "sn-dakar-goree-saintlouis-saloum"
+    ],
     "imageQuery": "Senegal Lake Retba pink lake Dakar Goree Island",
     "referenceUrl": "https://en.wikivoyage.org/wiki/Senegal"
   },
@@ -11169,7 +11460,9 @@
     },
     "simSummary": "Hormuud/Somtel在市区4G出奇发达且支持本地电子钱包，但安全风险压倒一切。",
     "foreignerRestrictionsSummary": "外交部长期警告暂勿前往，恐袭、绑架与武装冲突风险极高；无有效领事保障与旅游保险；严禁随意拍摄与独自离开防卫酒店区域。",
-    "planSlugs": [],
+    "planSlugs": [
+      "so-hargeisa-laasgeel-mogadishu-reference"
+    ],
     "imageQuery": "Somalia Mogadishu Lido beach Indian Ocean coast",
     "referenceUrl": "https://en.wikivoyage.org/wiki/Somalia"
   },
@@ -11232,7 +11525,9 @@
     },
     "simSummary": "Telesur/Digicel预付卡约10-15美元，帕拉马里博营业厅易买。",
     "foreignerRestrictionsSummary": "英式靠左行驶（南美罕见！）；须持黄热病疫苗国际接种证明；雨林深处无网络无道路仅靠河船及小飞机，务必跟持证向导；现金苏里南元或欧元美元兑换结算。",
-    "planSlugs": [],
+    "planSlugs": [
+      "sr-paramaribo-commewijne-brownsberg"
+    ],
     "imageQuery": "Suriname Paramaribo historic wooden buildings rainforest river",
     "referenceUrl": "https://zh.wikivoyage.org/wiki/Suriname"
   },
@@ -11296,7 +11591,9 @@
     },
     "simSummary": "MTN/Zain朱巴可用但网速偏慢、停电频发且费用高昂。",
     "foreignerRestrictionsSummary": "高风险旅行提醒国；未经许可在街头拍摄（哪怕普通建筑）极易遭军警扣留审讯，必须持有官方摄影许可；严禁靠近边境冲突区；防疟疾与黄热病小黄本必备，全境依赖美元新钞。",
-    "planSlugs": [],
+    "planSlugs": [
+      "ss-juba-mundari-boma-reference"
+    ],
     "imageQuery": "South Sudan Mundari cattle camp sunrise Nile river",
     "referenceUrl": "https://en.wikivoyage.org/wiki/South_Sudan"
   },
@@ -11360,7 +11657,9 @@
     },
     "simSummary": "CST/Unitel STP覆盖主岛城镇，约40-80元，外岛与雨林深处仅弱信号。",
     "foreignerRestrictionsSummary": "全岛几乎不接受境外信用卡或ATM取现，必须携带足量欧元现金入境兑换；葡语为主英语罕见；须防疟疾并提前准备黄热病疫苗证书。",
-    "planSlugs": [],
+    "planSlugs": [
+      "st-saotome-oca-principe-equator"
+    ],
     "imageQuery": "Sao Tome and Principe Pico Cao Grande tropical volcanic peak",
     "referenceUrl": "https://en.wikivoyage.org/wiki/S%C3%A3o_Tom%C3%A9_and_Pr%C3%ADncipe"
   },
@@ -11424,7 +11723,9 @@
     },
     "simSummary": "Tigo/Claro预付卡约5-15美元，机场即可办理。",
     "foreignerRestrictionsSummary": "直接通用美元且部分商户支持比特币；仍须遵守当地夜间行车安全提示并避免偏远地区独行；徒步圣安娜火山须跟公园武装护林/向导团。",
-    "planSlugs": [],
+    "planSlugs": [
+      "sv-santa-ana-ruta-flores-el-tunco"
+    ],
     "imageQuery": "El Salvador Santa Ana Volcano El Tunco surf beach",
     "referenceUrl": "https://zh.wikivoyage.org/wiki/El_Salvador"
   },
@@ -11488,7 +11789,9 @@
     },
     "simSummary": "Syriatel/MTN通信有限，电力短缺导致网络经常波动且国际网站受限。",
     "foreignerRestrictionsSummary": "外交部高风险安全提醒国家，暂勿前往；信用卡完全不可用，全境须随身带足现金美元；未爆弹药、治安及检查站风险极高，严禁接近军事区与敏感设施。",
-    "planSlugs": [],
+    "planSlugs": [
+      "sy-damascus-palmyra-aleppo-krak"
+    ],
     "imageQuery": "Syria Damascus Umayyad Mosque Palmyra ancient ruins",
     "referenceUrl": "https://en.wikivoyage.org/wiki/Syria"
   },
@@ -11551,7 +11854,9 @@
     },
     "simSummary": "MTN Eswatini覆盖全国城镇与景区，约30-60元，也可使用支持漫游的国际eSIM。",
     "foreignerRestrictionsSummary": "与南非兰特1:1挂钩通用；经南非自驾入境需向租车行提前申请跨境函（Cross-border Letter）及有效南非多次签；严禁随意拍摄王室警卫或未许可节庆隐私画面。",
-    "planSlugs": [],
+    "planSlugs": [
+      "sz-mbabane-mlilwane-hlane-sibebe"
+    ],
     "imageQuery": "Eswatini Mlilwane Wildlife Sanctuary Hlane Royal National Park rhino",
     "referenceUrl": "https://en.wikivoyage.org/wiki/Eswatini"
   },
@@ -11615,7 +11920,9 @@
     },
     "simSummary": "Airtel/Moov仅在恩贾梅纳等少数城市有网络，荒漠远征全程靠卫星电话。",
     "foreignerRestrictionsSummary": "务必避开乍得湖沿岸、利比亚/苏丹/中非边境敏感区；严禁在恩贾梅纳随意街拍（军事政府安保极敏感）；依赖现钞中非法郎并须跟武装护卫授权探险队。",
-    "planSlugs": [],
+    "planSlugs": [
+      "td-ndjamena-zakouma-ennedi"
+    ],
     "imageQuery": "Chad Ennedi Plateau Aloba Arch Ounianga lakes Sahara",
     "referenceUrl": "https://en.wikivoyage.org/wiki/Chad"
   },
@@ -11679,7 +11986,9 @@
     },
     "simSummary": "Togocom/Moov机场即可办卡，约30-60元，洛美4G覆盖顺畅。",
     "foreignerRestrictionsSummary": "务必避开极北部靠近布基纳法索边境的高风险区域；强制查验黄热病疫苗小黄本及防疟疾；伏都集市拍照须付费并提前征得许可，尊重传统禁忌。",
-    "planSlugs": [],
+    "planSlugs": [
+      "tg-lome-kpalime-koutammakou"
+    ],
     "imageQuery": "Togo Koutammakou mud tower houses Lome palm beach",
     "referenceUrl": "https://en.wikivoyage.org/wiki/Togo"
   },
@@ -11745,6 +12054,7 @@
     "foreignerRestrictionsSummary": "电子烟在泰属违法严查；大麻相关政策近年反复收紧，切勿触碰并严禁携回中国；靠左行驶、骑摩托务必带IDP及头盔；进寺庙着装须遮肩膝。",
     "planSlugs": [
       "th-bangkok-north",
+      "th-isan-east-gulf",
       "th-south-islands"
     ],
     "imageQuery": "Thailand Bangkok Grand Palace Chiang Mai Phi Phi Islands",
@@ -11810,7 +12120,9 @@
     },
     "simSummary": "Tcell/MegaFon城镇稳定，约30-50元；帕米尔高原沿线多数路段无网络。",
     "foreignerRestrictionsSummary": "前往帕米尔高原必须提前办妥GBAO特别通行证；海拔常在3500-4655米，须做好防高原反应预案与医药准备；尽量避开塔阿边境敏感区，建议包车配本地经验司机。",
-    "planSlugs": [],
+    "planSlugs": [
+      "tj-pamir-highway-fann-mountains"
+    ],
     "imageQuery": "Tajikistan Pamir Highway Wakhan Valley Iskanderkul lake",
     "referenceUrl": "https://en.wikivoyage.org/wiki/Tajikistan"
   },
@@ -11874,7 +12186,9 @@
     },
     "simSummary": "Telemor/Telkomcel机场及市区购买，10GB约50-80元，外岛仅基础信号。",
     "foreignerRestrictionsSummary": "使用美元现钞流通（含当地硬币centavos），刷卡渠道极少须备足新钞；医疗与公共交通基建薄弱；阿陶罗岛潜水需注意流况并备妥专业潜水保险。",
-    "planSlugs": [],
+    "planSlugs": [
+      "tl-dili-atauro-jaco"
+    ],
     "imageQuery": "Timor-Leste Dili Cristo Rei Atauro Island beach",
     "referenceUrl": "https://en.wikivoyage.org/wiki/East_Timor"
   },
@@ -11938,7 +12252,9 @@
     },
     "simSummary": "Altyn Asyr网速慢且国际网站、社交软件大面积屏蔽，通常需依靠酒店或极少数指定通道。",
     "foreignerRestrictionsSummary": "全境严格管控外籍人员活动与拍摄政府建筑；网络防火墙极严，主流通讯软件常无法连接；禁烟控烟极严格，入境现金美元须如实申报并保留新钞。",
-    "planSlugs": [],
+    "planSlugs": [
+      "tm-ashgabat-darvaza-merv"
+    ],
     "imageQuery": "Turkmenistan Ashgabat white marble Darvaza gas crater night",
     "referenceUrl": "https://en.wikivoyage.org/wiki/Turkmenistan"
   },
@@ -12002,7 +12318,9 @@
     },
     "simSummary": "Ooredoo/Orange/Tunisie Telecom机场购卡便宜，20GB约25-45元，城市覆盖良好。",
     "foreignerRestrictionsSummary": "突尼斯第纳尔为管制货币，不得携出境外（离境前在机场换回需留存兑换水单）；避免靠近阿尔及利亚/利比亚边境敏感区；自驾路况较好但老城巷道狭窄注意停车。",
-    "planSlugs": [],
+    "planSlugs": [
+      "tn-tunis-sidibousaid-sahara-djerba"
+    ],
     "imageQuery": "Tunisia Sidi Bou Said blue white El Djem amphitheatre Sahara",
     "referenceUrl": "https://en.wikivoyage.org/wiki/Tunisia"
   },
@@ -12066,7 +12384,9 @@
     },
     "simSummary": "Digicel/TCC机场可办游客卡，主岛与瓦瓦乌信号尚可，偏远小岛信号弱，约60-110元。",
     "foreignerRestrictionsSummary": "周日为神圣安息日，严禁出海观鲸、工作及营业（仅机场与部分酒店例外）；下海追鲸必须跟随持证船长保持合规距离；靠左行驶租车需办当地临时驾照。",
-    "planSlugs": [],
+    "planSlugs": [
+      "to-tongatapu-vavau-haapai-whales"
+    ],
     "imageQuery": "Tonga Vavau humpback whale swimming clear blue ocean",
     "referenceUrl": "https://en.wikivoyage.org/wiki/Tonga"
   },
@@ -12196,7 +12516,9 @@
     },
     "simSummary": "Digicel/bmobile预付卡约15-25美元，机场即可办理。",
     "foreignerRestrictionsSummary": "英式右舵靠左行驶；特立尼达岛西班牙港部分社区治安一般，务必避开夜间偏僻区域并乘正规预约车；多巴哥岛则明显安静安全得多。",
-    "planSlugs": [],
+    "planSlugs": [
+      "tt-portofspain-asawright-tobago"
+    ],
     "imageQuery": "Trinidad and Tobago Pigeon Point Carnival Port of Spain",
     "referenceUrl": "https://zh.wikivoyage.org/wiki/Trinidad_and_Tobago"
   },
@@ -12259,7 +12581,9 @@
     },
     "simSummary": "TTC本地SIM在富纳富提可用，带宽有限价格偏贵，外岛几乎断网。",
     "foreignerRestrictionsSummary": "全境几乎没有刷卡消费和ATM取现渠道（仅少数银行网点），务必携带足量澳元现钞；淡水及日用品紧缺，酒店选择极少须提前数月邮件预订；生态极度脆弱。",
-    "planSlugs": [],
+    "planSlugs": [
+      "tv-funafuti-conservation-atoll"
+    ],
     "imageQuery": "Tuvalu Funafuti atoll runway turquoise lagoon aerial",
     "referenceUrl": "https://en.wikivoyage.org/wiki/Tuvalu"
   },
@@ -12323,7 +12647,9 @@
     },
     "simSummary": "Vodacom/Airtel信号覆盖较好，阿鲁沙与桑岛机场办卡约50-100元；公园深处无信号。",
     "foreignerRestrictionsSummary": "全境严格禁用一次性塑料袋；从黄热病疫区国家（含肯尼亚）入境须查验小黄本；美元钞票须2009年（或2013年）以后无破损新钞；国家公园门票与保护费昂贵且持续上调。",
-    "planSlugs": [],
+    "planSlugs": [
+      "tz-serengeti-ngorongoro-zanzibar"
+    ],
     "imageQuery": "Tanzania Serengeti safari Ngorongoro Crater Zanzibar turquoise beach",
     "referenceUrl": "https://en.wikivoyage.org/wiki/Tanzania"
   },
@@ -12386,7 +12712,9 @@
     },
     "simSummary": "Kyivstar/Vodafone/lifecell（历史参考约3-8欧，当前不适用常规观光）。",
     "foreignerRestrictionsSummary": "当前处于高风险武装冲突状态，领空关闭、多地宵禁且保险通常拒赔战争风险；非必要切勿前往。",
-    "planSlugs": [],
+    "planSlugs": [
+      "ua-kyiv-lviv-carpathians-reference"
+    ],
     "imageQuery": "Ukraine Kyiv St Sophia Cathedral Lviv Old Town",
     "referenceUrl": "https://zh.wikivoyage.org/wiki/Ukraine"
   },
@@ -12450,7 +12778,9 @@
     },
     "simSummary": "MTN/Airtel机场办理便捷，10GB约40-70元，国家公园深处信号弱。",
     "foreignerRestrictionsSummary": "强制查验黄热病疫苗接种证（小黄本）且须提前预防疟疾；大猩猩许可费用昂贵须通过官方UWA或授权机构提前锁定；注意防范路边治安及车程颠簸。",
-    "planSlugs": [],
+    "planSlugs": [
+      "ug-bwindi-gorilla-murchison-jinja"
+    ],
     "imageQuery": "Uganda Bwindi mountain gorilla rainforest Murchison Falls",
     "referenceUrl": "https://en.wikivoyage.org/wiki/Uganda"
   },
@@ -12582,7 +12912,9 @@
     },
     "simSummary": "Antel/Claro/Movistar预付卡约5-10美元，市区门店与码头便利购买。",
     "foreignerRestrictionsSummary": "物价明显高于阿根廷但治安优异；持境外信用卡在部分餐厅酒店消费可享增值税退免优惠；注意查核经阿根廷乘船免签入境时的签证细则。",
-    "planSlugs": [],
+    "planSlugs": [
+      "uy-montevideo-colonia-puntadeleste"
+    ],
     "imageQuery": "Uruguay Colonia del Sacramento Montevideo Punta del Este",
     "referenceUrl": "https://zh.wikivoyage.org/wiki/Uruguay"
   },
@@ -12712,7 +13044,9 @@
     },
     "simSummary": "直接使用意大利电话卡/欧盟eSIM即可覆盖。",
     "foreignerRestrictionsSummary": "入圣彼得大教堂与西斯廷礼拜堂必须衣着端庄（严禁露肩、超短裙/裤）；西斯廷礼拜堂内严格禁拍照与大声喧哗；梵蒂冈博物馆门票务必提前数周官网预约，周日通常闭馆。",
-    "planSlugs": [],
+    "planSlugs": [
+      "va-vatican-museums-pilgrim-rome"
+    ],
     "imageQuery": "Vatican City St Peter's Basilica Square Sistine Chapel",
     "referenceUrl": "https://zh.wikivoyage.org/wiki/Vatican_City"
   },
@@ -12776,7 +13110,9 @@
     },
     "simSummary": "Digicel/Flow预付卡约15-25美元，主要市镇可买。",
     "foreignerRestrictionsSummary": "英式靠左行驶，需办临时驾照；注意目前未与中国建交，无常驻中国使领馆，须严密留意出行风险与保险保障。",
-    "planSlugs": [],
+    "planSlugs": [
+      "vc-kingstown-bequia-tobago-cays"
+    ],
     "imageQuery": "Saint Vincent Grenadines Tobago Cays turquoise sailing",
     "referenceUrl": "https://zh.wikivoyage.org/wiki/Saint_Vincent_and_the_Grenadines"
   },
@@ -12840,7 +13176,9 @@
     },
     "simSummary": "Digitel/Movistar预付卡，但偏远公园仅营地卫星网络可用。",
     "foreignerRestrictionsSummary": "当前安全与政治风险较高，加拉加斯治安极为严峻且医疗基础设施紧张，切勿自由行穿行市区；如需前往务必带足崭新美元小额现金、通过正规持牌地接包车包机并购覆盖高风险地区的保险。",
-    "planSlugs": [],
+    "planSlugs": [
+      "ve-canaima-angelfalls-losroques"
+    ],
     "imageQuery": "Venezuela Angel Falls Canaima Mount Roraima",
     "referenceUrl": "https://zh.wikivoyage.org/wiki/Venezuela"
   },
@@ -12905,6 +13243,8 @@
     "simSummary": "Viettel信号覆盖全境最强，机场或线上购7-15天流量卡约25-50元，支持eSIM。",
     "foreignerRestrictionsSummary": "越南不承认中国驾照，无当地认可IDP骑摩托属违法且保险拒赔；街头交通密集，过马路需稳步慢行；注意防盗抢与出租车打表，打车首选Grab。",
     "planSlugs": [
+      "vn-north-loop-hagiang-sapa",
+      "vn-south-central-phuquoc",
       "vn-north-central-south"
     ],
     "imageQuery": "Vietnam Ha Long Bay Hoi An lanterns Ho Chi Minh City",
@@ -12970,7 +13310,9 @@
     },
     "simSummary": "Vodafone/Digicel机场柜台可办游客卡，10-20GB约70-130元，离岛网速偏弱。",
     "foreignerRestrictionsSummary": "若经澳大利亚转机请确保已备有效澳洲签证；火山口观景务必严格听从向导并防火山灰伤害眼睛（佩戴护目镜口罩）；地震与气旋偶发，行前购妥综合保险与关注当地恢复状况。",
-    "planSlugs": [],
+    "planSlugs": [
+      "vu-efate-tanna-yasur-santo"
+    ],
     "imageQuery": "Vanuatu Mount Yasur volcano lava eruption Espiritu Santo blue hole",
     "referenceUrl": "https://en.wikivoyage.org/wiki/Vanuatu"
   },
@@ -13034,7 +13376,9 @@
     },
     "simSummary": "Vodafone Samoa/Digicel机场即买，10-20GB约70-120元，主岛覆盖良好。",
     "foreignerRestrictionsSummary": "周日全岛严格遵循安息日传统，大部分商店与海滩关闭，请勿扰民或穿泳装进村；租车靠左行驶须先在阿皮亚换领当地临时驾照（约20塔拉）；进入村庄着装朴素。",
-    "planSlugs": [],
+    "planSlugs": [
+      "ws-upolu-tosua-savaii"
+    ],
     "imageQuery": "Samoa To Sua Ocean Trench turquoise lagoon Upolu island",
     "referenceUrl": "https://en.wikivoyage.org/wiki/Samoa"
   },
@@ -13097,7 +13441,9 @@
     },
     "simSummary": "本土与海岛信号极弱且多仅2G/卫星电话，索科特拉岛几乎全程断网露营。",
     "foreignerRestrictionsSummary": "外交部对也门全境保持最高级别安全预警（暂勿前往）；本土战火与绑架风险极高；索科特拉生态极为脆弱且医疗条件极差，严禁采摘植物或携带珊瑚壳出境，务必购买高额紧急撤离保险。",
-    "planSlugs": [],
+    "planSlugs": [
+      "ye-socotra-dragonblood-lagoon"
+    ],
     "imageQuery": "Yemen Socotra Island dragon blood tree desert roses",
     "referenceUrl": "https://en.wikivoyage.org/wiki/Yemen"
   },
@@ -13161,7 +13507,9 @@
     },
     "simSummary": "Vodacom/MTN机场购卡或eSIM，20GB约60-110元，主流城市与花园大道信号极好。",
     "foreignerRestrictionsSummary": "约翰内斯堡市中心、比勒陀利亚及开普敦部分边缘区域抢劫风险高，严禁夜间步行与财物外露，乘车务必用Uber并锁车窗；全境靠左行驶，中国驾照配公证/认证翻译件多可租车；近年偶有停电（Load-shedding）选择备发电机酒店更佳。",
-    "planSlugs": [],
+    "planSlugs": [
+      "za-capetown-gardenroute-kruger"
+    ],
     "imageQuery": "South Africa Cape Town Table Mountain Cape of Good Hope Kruger safari",
     "referenceUrl": "https://en.wikivoyage.org/wiki/South_Africa"
   },
@@ -13225,7 +13573,9 @@
     },
     "simSummary": "Airtel/MTN机场办理快捷，约35-70元，城镇信号稳、保护区弱。",
     "foreignerRestrictionsSummary": "跨国去魔鬼泳池务必在专业向导看护下并仅限枯水开放期（通常9-12月）下水；境内须防疟疾并留意黄热病查验（若经疫区国中转）；偏远公园道路偏颠簸建议包四驱。",
-    "planSlugs": [],
+    "planSlugs": [
+      "zm-livingstone-southluangwa-kafue"
+    ],
     "imageQuery": "Zambia Victoria Falls Devils Pool South Luangwa safari",
     "referenceUrl": "https://en.wikivoyage.org/wiki/Zambia"
   },
@@ -13289,7 +13639,9 @@
     },
     "simSummary": "Econet信号最好，瀑布城与哈拉雷机场可买约40-70元，偏远公园信号微弱。",
     "foreignerRestrictionsSummary": "津巴布韦经济波动大，境内广泛直接使用美元现钞（务必带小额1/5/10/20美元新版无折痕钞票，找零常缺）；注意预防疟疾及黄热病疫苗规定；维多利亚瀑布游玩跳伞/漂流务必选口碑正规机构。",
-    "planSlugs": [],
+    "planSlugs": [
+      "zw-victoriafalls-hwange-greatzimbabwe"
+    ],
     "imageQuery": "Zimbabwe Victoria Falls rainbow aerial Hwange elephants",
     "referenceUrl": "https://en.wikivoyage.org/wiki/Zimbabwe"
   }

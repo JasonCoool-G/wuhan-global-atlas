@@ -1,0 +1,6421 @@
+[
+  {
+    "worker": "sea-id-ph",
+    "slug": "id-java-grand-rail",
+    "countryIso2": "ID",
+    "countryNameZh": "印度尼西亚",
+    "countryNameEn": "Indonesia",
+    "continent": "Asia",
+    "collection": "asia_wuhan",
+    "regionLabel": "爪哇全岛铁路纵贯（雅加达·万隆·日惹·梭罗·玛琅·泗水）",
+    "routeFocus": "核心7日（雅加达老城-茂物植物园-万隆火山茶园-日惹文化深度）+ 延长8日（梭罗王城-三宝垄红顶老街-玛琅彩村-泗水港城与马都拉岛），专注爪哇国铁KAI全景纵贯，与既有巴厘火山线零重复",
+    "capitalZh": "雅加达",
+    "capitalEn": "Jakarta",
+    "lat": -6.2088,
+    "lng": 106.8456,
+    "visaForChinaPassport": {
+      "type": "落地签",
+      "summary": "支持落地签（VOA）或提前在线办理电子落地签（e-VOA），费用50万印尼盾（约230元），停留30天可续签一次；入境巴厘岛另需缴旅游税。"
+    },
+    "wuhanAccess": {
+      "intro": "武汉近年已开直飞巴厘岛/雅加达航线，亦常经新加坡或吉隆坡中转。",
+      "details": "可优先关注武汉直飞雅加达或巴厘岛登巴萨航班（约5.5-6.5小时）；飞往泗水、日惹、龙目岛或拉布安巴焦（科莫多）多经雅加达、吉隆坡或新加坡中转。",
+      "flightHours": "约5.5-10小时",
+      "roundTripRmbRange": [
+        1800,
+        3800
+      ],
+      "transferHubs": [
+        "武汉直飞（季节/定期）",
+        "吉隆坡KLIA",
+        "新加坡樟宜"
+      ]
+    },
+    "bestSeason": "5-9月",
+    "avgDailyBudgetRmb": 420
+  },
+  {
+    "worker": "sea-id-ph",
+    "slug": "id-eastern-islands-komodo-rajaampat",
+    "countryIso2": "ID",
+    "countryNameZh": "印度尼西亚",
+    "countryNameEn": "Indonesia",
+    "continent": "Asia",
+    "collection": "asia_wuhan",
+    "regionLabel": "印尼东部群岛（龙目岛·吉利群岛·科莫多·弗洛勒斯·四王群岛）",
+    "routeFocus": "核心7日（龙目岛圣吉吉与萨萨克古村-吉利三岛追海龟-拉布安巴焦科莫多粉红沙滩/帕达尔岛/科莫多巨蜥跳岛）+ 延长8日（弗洛勒斯瓦埃雷博云端古村与克里穆图三色火山湖-索龙跨海四王群岛珊瑚天堂）",
+    "capitalZh": "雅加达",
+    "capitalEn": "Jakarta",
+    "lat": -6.2088,
+    "lng": 106.8456,
+    "visaForChinaPassport": {
+      "type": "落地签",
+      "summary": "支持落地签（VOA）或提前在线办理电子落地签（e-VOA），费用50万印尼盾（约230元），停留30天可续签一次；入境巴厘岛另需缴旅游税。"
+    },
+    "wuhanAccess": {
+      "intro": "武汉近年已开直飞巴厘岛/雅加达航线，亦常经新加坡或吉隆坡中转。",
+      "details": "可优先关注武汉直飞雅加达或巴厘岛登巴萨航班（约5.5-6.5小时）；飞往泗水、日惹、龙目岛或拉布安巴焦（科莫多）多经雅加达、吉隆坡或新加坡中转。",
+      "flightHours": "约5.5-10小时",
+      "roundTripRmbRange": [
+        1800,
+        3800
+      ],
+      "transferHubs": [
+        "武汉直飞（季节/定期）",
+        "吉隆坡KLIA",
+        "新加坡樟宜"
+      ]
+    },
+    "bestSeason": "5-9月",
+    "avgDailyBudgetRmb": 420
+  },
+  {
+    "worker": "sea-id-ph",
+    "slug": "id-northern-sumatra-sulawesi-kalimantan",
+    "countryIso2": "ID",
+    "countryNameZh": "印度尼西亚",
+    "countryNameEn": "Indonesia",
+    "continent": "Asia",
+    "collection": "asia_wuhan",
+    "regionLabel": "印尼秘境三岛（苏门答腊多巴湖·加里曼丹红毛猩猩·苏拉威西托拉查）",
+    "routeFocus": "核心7日（棉兰-武吉拉旺雨林追踪野生红毛猩猩-世界最大火山湖多巴湖沙摩西岛-贝拉斯塔吉火山高原）+ 延长8日（中加里曼丹丹戎布丁木船雨林探访-望加锡-塔纳托拉查悬棺部落与美娜多布纳肯潜海）",
+    "capitalZh": "雅加达",
+    "capitalEn": "Jakarta",
+    "lat": -6.2088,
+    "lng": 106.8456,
+    "visaForChinaPassport": {
+      "type": "落地签",
+      "summary": "支持落地签（VOA）或提前在线办理电子落地签（e-VOA），费用50万印尼盾（约230元），停留30天可续签一次；入境巴厘岛另需缴旅游税。"
+    },
+    "wuhanAccess": {
+      "intro": "武汉近年已开直飞巴厘岛/雅加达航线，亦常经新加坡或吉隆坡中转。",
+      "details": "可优先关注武汉直飞雅加达或巴厘岛登巴萨航班（约5.5-6.5小时）；飞往泗水、日惹、龙目岛或拉布安巴焦（科莫多）多经雅加达、吉隆坡或新加坡中转。",
+      "flightHours": "约5.5-10小时",
+      "roundTripRmbRange": [
+        1800,
+        3800
+      ],
+      "transferHubs": [
+        "武汉直飞（季节/定期）",
+        "吉隆坡KLIA",
+        "新加坡樟宜"
+      ]
+    },
+    "bestSeason": "5-9月",
+    "avgDailyBudgetRmb": 420
+  },
+  {
+    "worker": "sea-id-ph",
+    "slug": "ph-palawan-coron-elnido",
+    "countryIso2": "PH",
+    "countryNameZh": "菲律宾",
+    "countryNameEn": "Philippines",
+    "continent": "Asia",
+    "collection": "asia_wuhan",
+    "regionLabel": "菲律宾巴拉望（科隆沉船泻湖·爱妮岛跳岛·公主港地下河）",
+    "routeFocus": "核心7日（马尼拉转飞科隆凯央根镜湖/双子泻湖/二战沉船浮潜-快船南下爱妮岛A线与C线泻湖跳岛）+ 延长8日（爱妮岛蛇岛与那帕岸长滩-圣维森特14公里白沙滩-公主港世界遗产地下河与萤火虫红树林）",
+    "capitalZh": "马尼拉",
+    "capitalEn": "Manila",
+    "lat": 14.5995,
+    "lng": 120.9842,
+    "visaForChinaPassport": {
+      "type": "免签",
+      "summary": "2026年对符合条件的中国普通护照持有者实行短期免签政策（最长停留14天，需备好返程机票与酒店订单）；停留更久或特殊情形需申办菲律宾电子签/贴纸签（出发前请核实最新使馆公告）。"
+    },
+    "wuhanAccess": {
+      "intro": "经广州、厦门、马尼拉或香港中转可快速触达长滩、宿务与薄荷。",
+      "details": "武汉飞广州/厦门/香港约1.5-2小时后转飞马尼拉（约2.5小时），再衔接内陆段至卡迪克兰（长滩）、宿务、薄荷或巴拉望科隆；马尼拉换航站楼需预留充足时间。",
+      "flightHours": "约5.5-9小时",
+      "roundTripRmbRange": [
+        1500,
+        3200
+      ],
+      "transferHubs": [
+        "广州白云",
+        "厦门高崎",
+        "马尼拉"
+      ]
+    },
+    "bestSeason": "12-4月",
+    "avgDailyBudgetRmb": 380
+  },
+  {
+    "worker": "sea-id-ph",
+    "slug": "ph-visayas-cebu-bohol-siargao",
+    "countryIso2": "PH",
+    "countryNameZh": "菲律宾",
+    "countryNameEn": "Philippines",
+    "continent": "Asia",
+    "collection": "asia_wuhan",
+    "regionLabel": "菲律宾米沙鄢（宿务·薄荷岛·杜马盖地锡基霍尔·锡亚高冲浪）",
+    "routeFocus": "核心7日（宿务古迹-墨宝沙丁鱼风暴与嘉华山溯溪-薄荷岛巧克力山/眼镜猴/巴里卡萨大断层潜海）+ 延长8日（杜马盖地阿波岛海龟浮潜-锡基霍尔果冻海与牛奶瀑布-锡亚高云九浪点/苏格巴泻湖与三岛跳岛）",
+    "capitalZh": "马尼拉",
+    "capitalEn": "Manila",
+    "lat": 14.5995,
+    "lng": 120.9842,
+    "visaForChinaPassport": {
+      "type": "免签",
+      "summary": "2026年对符合条件的中国普通护照持有者实行短期免签政策（最长停留14天，需备好返程机票与酒店订单）；停留更久或特殊情形需申办菲律宾电子签/贴纸签（出发前请核实最新使馆公告）。"
+    },
+    "wuhanAccess": {
+      "intro": "经广州、厦门、马尼拉或香港中转可快速触达长滩、宿务与薄荷。",
+      "details": "武汉飞广州/厦门/香港约1.5-2小时后转飞马尼拉（约2.5小时），再衔接内陆段至卡迪克兰（长滩）、宿务、薄荷或巴拉望科隆；马尼拉换航站楼需预留充足时间。",
+      "flightHours": "约5.5-9小时",
+      "roundTripRmbRange": [
+        1500,
+        3200
+      ],
+      "transferHubs": [
+        "广州白云",
+        "厦门高崎",
+        "马尼拉"
+      ]
+    },
+    "bestSeason": "12-4月",
+    "avgDailyBudgetRmb": 380
+  },
+  {
+    "worker": "sea-id-ph",
+    "slug": "ph-luzon-cordillera-batanes",
+    "countryIso2": "PH",
+    "countryNameZh": "菲律宾",
+    "countryNameEn": "Philippines",
+    "continent": "Asia",
+    "collection": "asia_wuhan",
+    "regionLabel": "菲律宾吕宋北线（马尼拉·巴拿威梯田·维甘古城·巴丹群岛）",
+    "routeFocus": "核心7日（马尼拉西班牙王城与大雅台火山湖-碧瑶避暑山城-萨加达悬棺溶洞-巴拿威与巴塔德世界遗产千年梯田）+ 延长8日（维甘世界遗产西班牙马车古城-佬沃帕奥艾教堂与沙丘-飞抵吕宋最北巴丹群岛灯塔绿崖石屋）",
+    "capitalZh": "马尼拉",
+    "capitalEn": "Manila",
+    "lat": 14.5995,
+    "lng": 120.9842,
+    "visaForChinaPassport": {
+      "type": "免签",
+      "summary": "2026年对符合条件的中国普通护照持有者实行短期免签政策（最长停留14天，需备好返程机票与酒店订单）；停留更久或特殊情形需申办菲律宾电子签/贴纸签（出发前请核实最新使馆公告）。"
+    },
+    "wuhanAccess": {
+      "intro": "经广州、厦门、马尼拉或香港中转可快速触达长滩、宿务与薄荷。",
+      "details": "武汉飞广州/厦门/香港约1.5-2小时后转飞马尼拉（约2.5小时），再衔接内陆段至卡迪克兰（长滩）、宿务、薄荷或巴拉望科隆；马尼拉换航站楼需预留充足时间。",
+      "flightHours": "约5.5-9小时",
+      "roundTripRmbRange": [
+        1500,
+        3200
+      ],
+      "transferHubs": [
+        "广州白云",
+        "厦门高崎",
+        "马尼拉"
+      ]
+    },
+    "bestSeason": "12-4月",
+    "avgDailyBudgetRmb": 380
+  },
+  {
+    "worker": "sea-id-ph",
+    "slug": "bn-bandar-ulu-temburong",
+    "countryIso2": "BN",
+    "countryNameZh": "文莱",
+    "countryNameEn": "Brunei",
+    "continent": "Asia",
+    "collection": "asia_wuhan",
+    "regionLabel": "文莱和平之邦（斯里巴加湾·水村·淡布隆国家公园·马来奕）",
+    "routeFocus": "核心7日（斯里巴加湾奥玛尔阿里与杰米金顶清真寺-百年甘榜亚逸水村木舟游-红树林寻长鼻猴-加东夜市与帝国海滨日落）+ 延长8日（跨苏丹奥玛尔大桥入乌鲁淡布隆原始雨林空中树冠步栈道-都东塔塞克梅林本湿地-诗里亚石油城与婆罗洲海岸慢游）",
+    "capitalZh": "斯里巴加湾市",
+    "capitalEn": "Bandar Seri Begawan",
+    "lat": 4.9031,
+    "lng": 114.9398,
+    "visaForChinaPassport": {
+      "type": "免签",
+      "summary": "文莱对中国普通护照实行免签停留最长14天（2025年起双边免签便利持续深化），需备好返程机票及酒店确认单。"
+    },
+    "wuhanAccess": {
+      "intro": "武汉无直飞，主流经南宁、北京大兴、广州或吉隆坡转机。",
+      "details": "文莱皇家航空运营北京大兴/南宁直飞斯里巴加湾市；也可先飞吉隆坡或新加坡再转机（总航程约6-10小时），亦可从亚庇陆路/渡轮顺路游览。",
+      "flightHours": "约6-10小时",
+      "roundTripRmbRange": [
+        2200,
+        4200
+      ],
+      "transferHubs": [
+        "南宁吴圩",
+        "吉隆坡KLIA",
+        "北京大兴"
+      ]
+    },
+    "bestSeason": "3-8月",
+    "avgDailyBudgetRmb": 520
+  },
+  {
+    "worker": "sea-id-ph",
+    "slug": "tl-dili-atauro-jaco",
+    "countryIso2": "TL",
+    "countryNameZh": "东帝汶",
+    "countryNameEn": "Timor-Leste",
+    "continent": "Asia",
+    "collection": "asia_wuhan",
+    "regionLabel": "东帝汶山海秘境（帝力·阿陶罗岛潜水·拉梅劳山·包考·雅科岛）",
+    "routeFocus": "核心7日（帝力耶稣山观海/抗战博物馆/塔伊斯织布市集-渡轮登全球珊瑚物种最丰富的阿陶罗岛浮潜生态村-利基萨海岸旧垒）+ 延长8日（毛比西咖啡山镇与攀登东帝汶最高峰拉梅劳山日出-包考葡式古城-洛斯帕洛斯高脚屋与最东端圣岛雅科无人白沙滩）",
+    "capitalZh": "帝力",
+    "capitalEn": "Dili",
+    "lat": -8.5569,
+    "lng": 125.5603,
+    "visaForChinaPassport": {
+      "type": "落地签",
+      "summary": "乘机抵达帝力机场可办理落地签（30美元现金，停留30天，需备返程机票、酒店单与资金证明）；陆路口岸政策不同须提前核实。"
+    },
+    "wuhanAccess": {
+      "intro": "无直飞，须经新加坡或巴厘岛/吉隆坡转机飞抵帝力。",
+      "details": "主流路线为武汉飞新加坡/吉隆坡，再转巴厘岛登巴萨或直飞帝力（峇迪航空/新加坡航空合作联运），单程耗时往往需12-18小时含转机。",
+      "flightHours": "约12-18小时",
+      "roundTripRmbRange": [
+        4200,
+        7500
+      ],
+      "transferHubs": [
+        "新加坡樟宜",
+        "巴厘岛登巴萨",
+        "吉隆坡KLIA"
+      ]
+    },
+    "bestSeason": "5-10月（南半球干季）",
+    "avgDailyBudgetRmb": 580
+  },
+  {
+    "worker": "sea-mainland",
+    "slug": "mm-classic-bagan-inle-mandalay",
+    "countryIso2": "MM",
+    "countryNameZh": "缅甸",
+    "countryNameEn": "Myanmar",
+    "continent": "Asia",
+    "collection": "budget_paradise",
+    "regionLabel": "缅甸经典佛国环线（仰光·蒲甘千塔·曼德勒·茵莱湖）",
+    "routeFocus": "核心7日（仰光瑞光大金塔/昂山市场/环城小火车-蒲甘两千佛塔日出日落与波巴山火山修道院）+ 延长8日（曼德勒皇城/乌本柚木桥日落/敏贡与实皆山-格劳山城轻徒步-茵莱湖单脚划船渔夫与卡古佛塔林，含最新局势与安全核查提示）",
+    "capitalZh": "内比都",
+    "capitalEn": "Naypyidaw",
+    "lat": 19.7633,
+    "lng": 96.0785,
+    "visaForChinaPassport": {
+      "type": "落地签",
+      "summary": "支持仰光/曼德勒等指定国际机场旅游落地签（需备美金现金、行程单与酒店预订单）或在线申请e-Visa，停留30天；严禁走非正规陆路。"
+    },
+    "wuhanAccess": {
+      "intro": "无直飞，须经昆明、广州或曼谷转机抵达仰光。",
+      "details": "武汉飞昆明或广州（约1.5-2小时）后转飞仰光国际机场（约2.5-3小时），总耗时约6-10小时；国内段局势变动大，出行前务必核实航班与安全形势。",
+      "flightHours": "约6-10小时",
+      "roundTripRmbRange": [
+        1800,
+        3800
+      ],
+      "transferHubs": [
+        "昆明长水",
+        "广州白云",
+        "曼谷素万那普"
+      ]
+    },
+    "bestSeason": "11-2月",
+    "avgDailyBudgetRmb": 320
+  },
+  {
+    "worker": "sea-mainland",
+    "slug": "mm-south-mon-ngapali",
+    "countryIso2": "MM",
+    "countryNameZh": "缅甸",
+    "countryNameEn": "Myanmar",
+    "continent": "Asia",
+    "collection": "budget_paradise",
+    "regionLabel": "缅甸南部与西海岸（勃固·吉谛瑜大金石·帕安喀斯特·毛淡棉·额布里海滩）",
+    "routeFocus": "核心7日（仰光出发-勃固古都卧佛与大塔-吉谛瑜山巅悬空大金石朝圣-帕安佐卡宾山峰林溶洞与稻田水塔）+ 延长8日（毛淡棉殖民山港与世界最大卧佛-比卢岛手工烟斗村-西海岸丹兑额布里椰林白沙滩慢度假，含区域出行安全提示）",
+    "capitalZh": "内比都",
+    "capitalEn": "Naypyidaw",
+    "lat": 19.7633,
+    "lng": 96.0785,
+    "visaForChinaPassport": {
+      "type": "落地签",
+      "summary": "支持仰光/曼德勒等指定国际机场旅游落地签（需备美金现金、行程单与酒店预订单）或在线申请e-Visa，停留30天；严禁走非正规陆路。"
+    },
+    "wuhanAccess": {
+      "intro": "无直飞，须经昆明、广州或曼谷转机抵达仰光。",
+      "details": "武汉飞昆明或广州（约1.5-2小时）后转飞仰光国际机场（约2.5-3小时），总耗时约6-10小时；国内段局势变动大，出行前务必核实航班与安全形势。",
+      "flightHours": "约6-10小时",
+      "roundTripRmbRange": [
+        1800,
+        3800
+      ],
+      "transferHubs": [
+        "昆明长水",
+        "广州白云",
+        "曼谷素万那普"
+      ]
+    },
+    "bestSeason": "11-2月",
+    "avgDailyBudgetRmb": 320
+  },
+  {
+    "worker": "sea-mainland",
+    "slug": "vn-north-loop-hagiang-sapa",
+    "countryIso2": "VN",
+    "countryNameZh": "越南",
+    "countryNameEn": "Vietnam",
+    "continent": "Asia",
+    "collection": "budget_paradise",
+    "regionLabel": "越北高山环线（河内·河江马皮岭·同文高原·高平板约瀑布·沙巴番西邦）",
+    "routeFocus": "核心7日（河内北上河江环线官坝双乳山/安明松林/同文世界地质公园/马皮岭深峡儒桂河划船-苗旺民族市集）+ 延长8日（高平三海湖与板约中越跨国瀑布-老街北河周末大集-沙巴梯田民族徒步与番西邦峰中南半岛最高云海）",
+    "capitalZh": "河内",
+    "capitalEn": "Hanoi",
+    "lat": 21.0278,
+    "lng": 105.8342,
+    "visaForChinaPassport": {
+      "type": "电子签",
+      "summary": "可在越南官方系统申请单次或多次电子签（e-Visa），最长停留90天，约3-5个工作日出签；富国岛直飞可享30天免签。"
+    },
+    "wuhanAccess": {
+      "intro": "经广州、南宁、昆明或直飞包机可便捷抵达河内、岘港及胡志明市。",
+      "details": "武汉飞广州/南宁/昆明约1.5-2小时后转飞河内、胡志明市或岘港（含中转约5-8小时）；亦可乘高铁至南宁/东兴口岸陆路入境北越，旺季偶有武汉直飞芽庄/富国包机。",
+      "flightHours": "约4.5-8小时",
+      "roundTripRmbRange": [
+        1300,
+        2800
+      ],
+      "transferHubs": [
+        "广州白云",
+        "昆明长水",
+        "南宁吴圩/陆路"
+      ]
+    },
+    "bestSeason": "11-4月（分区看南北）",
+    "avgDailyBudgetRmb": 260
+  },
+  {
+    "worker": "sea-mainland",
+    "slug": "vn-south-central-phuquoc",
+    "countryIso2": "VN",
+    "countryNameZh": "越南",
+    "countryNameEn": "Vietnam",
+    "continent": "Asia",
+    "collection": "budget_paradise",
+    "regionLabel": "越南中南高原与富国岛（胡志明·大叻花城·邦美蜀·归仁·湄公河·富国岛）",
+    "routeFocus": "核心7日（胡志明市深度街区与古芝地道-大叻法式避暑花城/疯狂屋/咖啡庄园-邦美蜀大象瀑布-归仁与富安玄武岩海蚀崖小众海岸）+ 延长8日（芹苴盖兰水上市场与槟椥椰林河网-迪石乘快船登免签富国岛南岛四岛浮潜/海星沙滩与珍珠海岸）",
+    "capitalZh": "河内",
+    "capitalEn": "Hanoi",
+    "lat": 21.0278,
+    "lng": 105.8342,
+    "visaForChinaPassport": {
+      "type": "电子签",
+      "summary": "可在越南官方系统申请单次或多次电子签（e-Visa），最长停留90天，约3-5个工作日出签；富国岛直飞可享30天免签。"
+    },
+    "wuhanAccess": {
+      "intro": "经广州、南宁、昆明或直飞包机可便捷抵达河内、岘港及胡志明市。",
+      "details": "武汉飞广州/南宁/昆明约1.5-2小时后转飞河内、胡志明市或岘港（含中转约5-8小时）；亦可乘高铁至南宁/东兴口岸陆路入境北越，旺季偶有武汉直飞芽庄/富国包机。",
+      "flightHours": "约4.5-8小时",
+      "roundTripRmbRange": [
+        1300,
+        2800
+      ],
+      "transferHubs": [
+        "广州白云",
+        "昆明长水",
+        "南宁吴圩/陆路"
+      ]
+    },
+    "bestSeason": "11-4月（分区看南北）",
+    "avgDailyBudgetRmb": 260
+  },
+  {
+    "worker": "sea-mainland",
+    "slug": "th-isan-east-gulf",
+    "countryIso2": "TH",
+    "countryNameZh": "泰国",
+    "countryNameEn": "Thailand",
+    "continent": "Asia",
+    "collection": "asia_wuhan",
+    "regionLabel": "泰国东北部伊桑与东泰国湾（考艾·呵叻高棉古迹·乌隆红莲海·廊开·象岛/阁骨岛）",
+    "routeFocus": "核心7日（曼谷东北出城探考艾世界遗产雨林酒庄-呵叻披迈与武里南帕侬蓝火山高棉石寺-乌隆红莲湖早舟与廊开湄公河雕塑园）+ 延长8日（尖竹汶法式天主堂与宝石老街-达叻乘船探象岛雨林瀑布与小众秘境阁骨岛果冻玻璃海）",
+    "capitalZh": "曼谷",
+    "capitalEn": "Bangkok",
+    "lat": 13.7563,
+    "lng": 100.5018,
+    "visaForChinaPassport": {
+      "type": "免签",
+      "summary": "中泰互免普通护照签证，单次旅游免签停留最长30天（每180天累计不超90天）；入境需备好电子入境卡（TDAC）与返程机票等。"
+    },
+    "wuhanAccess": {
+      "intro": "武汉常年直飞曼谷、普吉等热门口岸，航班频密且票价亲民。",
+      "details": "东航、南航、亚航等运营武汉直飞曼谷素万那普/廊曼（约3.5小时）及直飞普吉岛航线；去清迈、甲米或苏梅可在曼谷、昆明或广州轻松中转。",
+      "flightHours": "约3.5-6小时",
+      "roundTripRmbRange": [
+        1100,
+        2600
+      ],
+      "transferHubs": [
+        "武汉直飞",
+        "曼谷素万那普/廊曼",
+        "广州白云"
+      ]
+    },
+    "bestSeason": "11-2月",
+    "avgDailyBudgetRmb": 340
+  },
+  {
+    "worker": "sea-mainland",
+    "slug": "my-sarawak-borneo-rainforest",
+    "countryIso2": "MY",
+    "countryNameZh": "马来西亚",
+    "countryNameEn": "Malaysia",
+    "continent": "Asia",
+    "collection": "asia_wuhan",
+    "regionLabel": "东马砂拉越婆罗洲雨林（古晋·巴哥国家公园·姆鲁溶洞·美里·尼亚石洞）",
+    "routeFocus": "核心7日（古晋猫城河滨/婆罗洲文化博物馆/实蒙谷红毛猩猩保护区-巴哥国家公园海崖寻长鼻猴-砂拉越长屋与诗巫福州味老城）+ 延长8日（飞抵姆鲁国家公园世界遗产鹿洞百万蝙蝠出洞/清水洞/风洞与刀锋石林-美里尼亚史前洞穴与珊瑚海潜点）",
+    "capitalZh": "吉隆坡",
+    "capitalEn": "Kuala Lumpur",
+    "lat": 3.139,
+    "lng": 101.6869,
+    "visaForChinaPassport": {
+      "type": "免签",
+      "summary": "中马互免普通护照签证，单次入境免签停留最长30天；出发前3天内须在线填报马来西亚数字入境卡（MDAC）。"
+    },
+    "wuhanAccess": {
+      "intro": "武汉直飞吉隆坡及亚庇便利，是华中前往东南亚的核心跳板。",
+      "details": "南航、亚航等运营武汉直飞吉隆坡（约4.5-5小时），旺季亦有直飞亚庇（沙巴）；转飞槟城、兰卡威、斗湖（仙本那）可在吉隆坡便捷衔接，常有百元级境内低价航段。",
+      "flightHours": "约4.5-7小时",
+      "roundTripRmbRange": [
+        1200,
+        2700
+      ],
+      "transferHubs": [
+        "武汉直飞",
+        "吉隆坡KLIA",
+        "广州白云"
+      ]
+    },
+    "bestSeason": "3-9月（西海岸全年宜游）",
+    "avgDailyBudgetRmb": 340
+  },
+  {
+    "worker": "sea-mainland",
+    "slug": "my-east-coast-islands-taman-negara",
+    "countryIso2": "MY",
+    "countryNameZh": "马来西亚",
+    "countryNameEn": "Malaysia",
+    "continent": "Asia",
+    "collection": "asia_wuhan",
+    "regionLabel": "西马东海岸玻璃海与国家公园（吉隆坡·金马仑·大汉山雨林·停泊岛·热浪岛·刁曼岛）",
+    "routeFocus": "核心7日（吉隆坡出发-金马仑高原翠绿茶山与苔藓森林-大汉山国家公园1.3亿年雨林树冠吊桥与木舟急流-哥打巴鲁传统马来文化）+ 延长8日（停泊岛海龟鲨鱼浮潜-热浪岛白沙滩-登嘉楼水晶清真寺-关丹与刁曼岛雨林珊瑚海）",
+    "capitalZh": "吉隆坡",
+    "capitalEn": "Kuala Lumpur",
+    "lat": 3.139,
+    "lng": 101.6869,
+    "visaForChinaPassport": {
+      "type": "免签",
+      "summary": "中马互免普通护照签证，单次入境免签停留最长30天；出发前3天内须在线填报马来西亚数字入境卡（MDAC）。"
+    },
+    "wuhanAccess": {
+      "intro": "武汉直飞吉隆坡及亚庇便利，是华中前往东南亚的核心跳板。",
+      "details": "南航、亚航等运营武汉直飞吉隆坡（约4.5-5小时），旺季亦有直飞亚庇（沙巴）；转飞槟城、兰卡威、斗湖（仙本那）可在吉隆坡便捷衔接，常有百元级境内低价航段。",
+      "flightHours": "约4.5-7小时",
+      "roundTripRmbRange": [
+        1200,
+        2700
+      ],
+      "transferHubs": [
+        "武汉直飞",
+        "吉隆坡KLIA",
+        "广州白云"
+      ]
+    },
+    "bestSeason": "3-9月（西海岸全年宜游）",
+    "avgDailyBudgetRmb": 340
+  },
+  {
+    "worker": "sea-mainland",
+    "slug": "kh-mekong-cardamom-battambang",
+    "countryIso2": "KH",
+    "countryNameZh": "柬埔寨",
+    "countryNameEn": "Cambodia",
+    "continent": "Asia",
+    "collection": "budget_paradise",
+    "regionLabel": "柬埔寨湄公河与豆蔻山秘境（柏威夏古寺·桔井淡水豚·蒙多基里·马德望·豆蔻山）",
+    "routeFocus": "核心7日（暹粒东北探贡开金字塔与柏威夏悬崖世遗神庙-上丁湿林与桔井乘舟追踪湄公河伊洛瓦底江豚-蒙多基里大象保护谷与布斯拉瀑布）+ 延长8日（金边中转西进马德望竹火车与万千蝙蝠溶洞-豆蔻山脉奇帕生态河谷雨林木屋与皮划艇）",
+    "capitalZh": "金边",
+    "capitalEn": "Phnom Penh",
+    "lat": 11.5564,
+    "lng": 104.9282,
+    "visaForChinaPassport": {
+      "type": "落地签",
+      "summary": "支持机场落地签（30美元现金，停留30天）或提前办理电子签（e-Visa）；入境前须在线填报Cambodia e-Arrival电子入境卡。"
+    },
+    "wuhanAccess": {
+      "intro": "经广州、昆明或金边转机抵达暹粒吴哥新国际机场。",
+      "details": "武汉飞广州/昆明/南宁约1.5-2小时后转飞金边或暹粒（航段约2.5-3小时），总耗时约6-9小时；暹粒新机场距市区较远需提前预约接机。",
+      "flightHours": "约6-9小时",
+      "roundTripRmbRange": [
+        1800,
+        3400
+      ],
+      "transferHubs": [
+        "广州白云",
+        "昆明长水",
+        "金边"
+      ]
+    },
+    "bestSeason": "11-2月",
+    "avgDailyBudgetRmb": 310
+  },
+  {
+    "worker": "sea-mainland",
+    "slug": "la-south-pakse-bolaven-si-phan-don",
+    "countryIso2": "LA",
+    "countryNameZh": "老挝",
+    "countryNameEn": "Laos",
+    "continent": "Asia",
+    "collection": "budget_paradise",
+    "regionLabel": "老挝南部秘境（万象·他曲喀斯特孔洛洞·巴色·波罗芬高原·瓦普寺·四千美岛）",
+    "routeFocus": "核心7日（万象南下他曲喀斯特环线乘舟穿越7.5公里孔洛地下暗河溶洞-沙湾拿吉恐龙馆与法式老街-巴色古城与波罗芬高原双子瀑布及咖啡庄园）+ 延长8日（占巴塞世界遗产瓦普山高棉神庙-湄公河最宽处四千美岛东德/东孔岛骑行观孔帕蓬亚洲最大瀑布与日落慢游）",
+    "capitalZh": "万象",
+    "capitalEn": "Vientiane",
+    "lat": 17.9757,
+    "lng": 102.6331,
+    "visaForChinaPassport": {
+      "type": "落地签",
+      "summary": "支持口岸及机场落地签（20美元现金，停留30天，需带证件照）或官方eVisa提前申请；注意部分陆路口岸需留意小费现象。"
+    },
+    "wuhanAccess": {
+      "intro": "飞/高铁至昆明后搭中老铁路国际列车直达琅勃拉邦与万象。",
+      "details": "特色方式是武汉直飞昆明（约2小时）或高铁至昆明南，再乘D87/D88中老铁路直达琅勃拉邦、万荣、万象（昆明至万象约9.5小时）；亦可经昆明/广州直飞万象。",
+      "flightHours": "飞5-8小时 / 铁路联运约14小时",
+      "roundTripRmbRange": [
+        1400,
+        3000
+      ],
+      "transferHubs": [
+        "昆明长水",
+        "昆明南中老铁路",
+        "广州白云"
+      ]
+    },
+    "bestSeason": "11-2月",
+    "avgDailyBudgetRmb": 260
+  },
+  {
+    "worker": "sea-mainland",
+    "slug": "sg-urban-islands-bintan",
+    "countryIso2": "SG",
+    "countryNameZh": "新加坡",
+    "countryNameEn": "Singapore",
+    "continent": "Asia",
+    "collection": "asia_wuhan",
+    "regionLabel": "新加坡建筑美学与外岛+民丹岛跨海双境（狮城深度人文·南部山脊·外岛·印尼民丹岛）",
+    "routeFocus": "核心7日（星耀樟宜-中峇鲁/加东如切娘惹建筑与组屋市井美食-南部山脊/麦里芝树梢吊桥与双溪布洛湿地-圣约翰/拉扎鲁斯白滩/龟屿外岛跳岛）+ 延长8日（丹那美拉渡轮55分钟跨海印尼民丹岛蓝湖黄金沙丘/红树林萤火虫/丹戎槟榔旧城海鲜与巴淡慢海岛）",
+    "capitalZh": "新加坡",
+    "capitalEn": "Singapore",
+    "lat": 1.3521,
+    "lng": 103.8198,
+    "visaForChinaPassport": {
+      "type": "免签",
+      "summary": "中新互免普通护照签证，单次入境免签停留最长30天；出发前3天内须提交免费电子入境卡（SGAC）。"
+    },
+    "wuhanAccess": {
+      "intro": "武汉直飞新加坡樟宜机场，航程约5小时。",
+      "details": "南航、酷航等执飞武汉直飞新加坡航线约4.5-5小时，全年稳定；樟宜机场也是中转前往印尼巴厘岛、澳大利亚、新西兰与马尔代夫的顶级枢纽。",
+      "flightHours": "约4.5-5.5小时",
+      "roundTripRmbRange": [
+        1500,
+        3400
+      ],
+      "transferHubs": [
+        "武汉直飞",
+        "广州白云",
+        "香港国际"
+      ]
+    },
+    "bestSeason": "全年皆宜（2-4月相对干爽）",
+    "avgDailyBudgetRmb": 920
+  },
+  {
+    "worker": "asia-south-central",
+    "slug": "in-golden-triangle-rajasthan-varanasi",
+    "countryIso2": "IN",
+    "countryNameZh": "印度",
+    "countryNameEn": "India",
+    "continent": "Asia",
+    "collection": "budget_paradise",
+    "regionLabel": "印度金三角·拉贾斯坦四彩之城与瓦拉纳西恒河",
+    "routeFocus": "核心7日（德里红堡/胡马雍陵/阿克萨达姆-阿格拉泰姬陵日出与阿格拉堡-斋浦尔粉红城琥珀堡风之宫-焦特布尔蓝城梅兰加尔堡）+ 延长8日（乌代布尔白城皮丘拉湖-杰伊瑟尔梅尔金色古堡塔尔沙漠-瓦拉纳西恒河晨舟夜祭与鹿野苑）",
+    "capitalZh": "新德里",
+    "capitalEn": "New Delhi",
+    "lat": 28.6139,
+    "lng": 77.209,
+    "visaForChinaPassport": {
+      "type": "贴纸签",
+      "summary": "目前印度对中国普通护照主要受理贴纸旅游签（需通过签证中心递交详尽材料与行程资金证明，审理周期约2-4周，政策变动需实时核实）。"
+    },
+    "wuhanAccess": {
+      "intro": "无直飞，主流经曼谷、新加坡、吉隆坡或香港中转至新德里/孟买。",
+      "details": "武汉飞曼谷/吉隆坡/新加坡/香港后转靛蓝、泰航、新航飞新德里、孟买或加尔各答，总耗时约8-13小时；亦可关注中印直航复航动态。",
+      "flightHours": "约8-13小时",
+      "roundTripRmbRange": [
+        2800,
+        5600
+      ],
+      "transferHubs": [
+        "曼谷素万那普",
+        "新加坡樟宜",
+        "吉隆坡KLIA"
+      ]
+    },
+    "bestSeason": "10-3月",
+    "avgDailyBudgetRmb": 340
+  },
+  {
+    "worker": "asia-south-central",
+    "slug": "pk-karakoram-hunza-lahore",
+    "countryIso2": "PK",
+    "countryNameZh": "巴基斯坦",
+    "countryNameEn": "Pakistan",
+    "continent": "Asia",
+    "collection": "budget_paradise",
+    "regionLabel": "巴基斯坦喀喇昆仑中巴天路与拉合尔人文",
+    "routeFocus": "核心7日（伊斯兰堡费萨尔清真寺与塔克西拉犍陀罗遗址-沿喀喇昆仑公路北上南迦帕尔巴特峰-罕萨山谷巴尔蒂特古堡/阿塔巴德蓝湖/帕苏冰川尖峰）+ 延长8日（斯卡都香格里拉湖与冷沙漠-白沙瓦老城巴扎-拉合尔古堡/巴德夏希清真寺与印巴瓦嘎降旗仪式）",
+    "capitalZh": "伊斯兰堡",
+    "capitalEn": "Islamabad",
+    "lat": 33.6844,
+    "lng": 73.0479,
+    "visaForChinaPassport": {
+      "type": "电子签",
+      "summary": "支持官方e-Visa平台在线申办（中国公民多享免签证费简化通道，常规批30-90天，需附邀请函或正规酒店订单）。"
+    },
+    "wuhanAccess": {
+      "intro": "经北京、乌鲁木齐、西安或成都转机飞往伊斯兰堡/拉合尔。",
+      "details": "武汉飞北京/乌鲁木齐/成都（约2-3.5小时）后转国航、南航或巴基斯坦航空飞伊斯兰堡或拉合尔（约3.5-5.5小时）；亦可从新疆喀什经红其拉甫口岸陆路进入罕萨。",
+      "flightHours": "约8-13小时",
+      "roundTripRmbRange": [
+        3200,
+        6200
+      ],
+      "transferHubs": [
+        "乌鲁木齐天山",
+        "北京首都",
+        "西安咸阳"
+      ]
+    },
+    "bestSeason": "4月（杏花）/ 9-10月（彩林）",
+    "avgDailyBudgetRmb": 340
+  },
+  {
+    "worker": "asia-south-central",
+    "slug": "bd-dhaka-sundarbans-sylhet",
+    "countryIso2": "BD",
+    "countryNameZh": "孟加拉国",
+    "countryNameEn": "Bangladesh",
+    "continent": "Asia",
+    "collection": "budget_paradise",
+    "regionLabel": "孟加拉国三角洲人文·红树林湿地与锡尔赫特茶山",
+    "routeFocus": "核心7日（达卡老城拉尔巴格堡/阿赫桑曼济勒粉红宫/萨达尔加特百船渡口-巴盖尔哈德历史清真寺城-库尔纳乘生态木船深入世界遗产孙德尔本斯红树林）+ 延长8日（帕哈普尔世界遗产佛教遗址-锡尔赫特斯里曼加尔翠绿茶园与拉塔古尔水上森林-科克斯巴扎尔绵长海岸）",
+    "capitalZh": "达卡",
+    "capitalEn": "Dhaka",
+    "lat": 23.8103,
+    "lng": 90.4125,
+    "visaForChinaPassport": {
+      "type": "落地签",
+      "summary": "达卡沙阿贾拉勒国际机场对中国普通护照旅游者开放落地签（费用约50美元现金，停留30天，须备回程机票、酒店确认单及资金证明）。"
+    },
+    "wuhanAccess": {
+      "intro": "经昆明或广州直飞达卡最为便捷。",
+      "details": "武汉飞昆明长水或广州白云（约1.5-2小时）后转东航、南航或孟加拉航空直飞达卡（约2.5-3.5小时），总耗时约6-9小时。",
+      "flightHours": "约6-9小时",
+      "roundTripRmbRange": [
+        2300,
+        4600
+      ],
+      "transferHubs": [
+        "昆明长水",
+        "广州白云",
+        "曼谷素万那普"
+      ]
+    },
+    "bestSeason": "11-2月",
+    "avgDailyBudgetRmb": 260
+  },
+  {
+    "worker": "asia-south-central",
+    "slug": "bt-paro-thimphu-punakha-bumthang",
+    "countryIso2": "BT",
+    "countryNameZh": "不丹",
+    "countryNameEn": "Bhutan",
+    "continent": "Asia",
+    "collection": "asia_wuhan",
+    "regionLabel": "不丹喜马拉雅雷龙之国（帕罗虎穴寺·廷布·普纳卡·布姆唐）",
+    "routeFocus": "核心7日（帕罗宗与海拔3120米悬崖虎穴寺朝圣徒步-廷布大佛/扎西确宗/传统造纸与射箭-多雄拉山口108佛塔遥望雪山与普纳卡宗双河古堡）+ 延长8日（富毕卡冰川湿地黑颈鹤谷-通萨宗要塞-布姆唐圣谷古老佛寺与传统松针热石浴）",
+    "capitalZh": "廷布",
+    "capitalEn": "Thimphu",
+    "lat": 27.4728,
+    "lng": 89.639,
+    "visaForChinaPassport": {
+      "type": "电子签",
+      "summary": "须通过不丹授权旅行社提交行程并缴纳每日可持续发展费（SDF，成人每晚100美元，有效期政策需按最新官方公告确认）及签证费后获取电子入境许可。"
+    },
+    "wuhanAccess": {
+      "intro": "无直飞，须先飞曼谷、加德满都或新加坡转不丹航空抵达帕罗。",
+      "details": "武汉飞曼谷（约3.5小时）或加德满都，再转乘Drukair/Bhutan Airlines飞帕罗机场（航程约3-4小时）；帕罗降落穿过峡谷极为考验机长技术，也常因天气延误。",
+      "flightHours": "约9-14小时（含转机）",
+      "roundTripRmbRange": [
+        5200,
+        9500
+      ],
+      "transferHubs": [
+        "曼谷素万那普",
+        "加德满都",
+        "新加坡樟宜"
+      ]
+    },
+    "bestSeason": "3-5月 / 9-11月",
+    "avgDailyBudgetRmb": 2100
+  },
+  {
+    "worker": "asia-south-central",
+    "slug": "mv-male-local-islands-atolls",
+    "countryIso2": "MV",
+    "countryNameZh": "马尔代夫",
+    "countryNameEn": "Maldives",
+    "continent": "Asia",
+    "collection": "asia_wuhan",
+    "regionLabel": "马尔代夫居民岛跳岛控费与环礁浮潜（马累·马富士·迪古拉·芭环礁）",
+    "routeFocus": "核心7日（马累与胡鲁马累中转-公渡/快艇登马富士岛与古莉岛出海追护士鲨/魔鬼鱼/沉船浮潜-拉斯杜环礁珊瑚墙与拖尾白沙洲）+ 延长8日（南阿里环礁迪古拉岛追鲸鲨-乌库拉斯生态岛与托杜果园岛-搭配1日度假村日游体验水屋与玻璃海）",
+    "capitalZh": "马累",
+    "capitalEn": "Malé",
+    "lat": 4.1755,
+    "lng": 73.5093,
+    "visaForChinaPassport": {
+      "type": "免签",
+      "summary": "中马（马尔代夫）互免普通护照签证，停留最长30天；出发前96小时内须免费填报IMUGA电子健康/入境申报表。"
+    },
+    "wuhanAccess": {
+      "intro": "经昆明、成都、上海、广州或新加坡/吉隆坡一程中转抵达马累。",
+      "details": "武汉飞昆明/成都/上海/广州（约1.5-2.5小时）转直飞马累（约5-6.5小时），或搭新航/亚航经新加坡/吉隆坡转机；水飞接驳仅白天运行需卡好落地时间。",
+      "flightHours": "约8.5-12小时",
+      "roundTripRmbRange": [
+        3200,
+        6800
+      ],
+      "transferHubs": [
+        "新加坡樟宜",
+        "昆明长水",
+        "成都天府"
+      ]
+    },
+    "bestSeason": "11-4月",
+    "avgDailyBudgetRmb": 2600
+  },
+  {
+    "worker": "asia-south-central",
+    "slug": "mn-ulaanbaatar-gobi-khuvsgul",
+    "countryIso2": "MN",
+    "countryNameZh": "蒙古",
+    "countryNameEn": "Mongolia",
+    "continent": "Asia",
+    "collection": "asia_wuhan",
+    "regionLabel": "蒙古国大草原·南戈壁沙漠与库苏古尔蓝湖",
+    "routeFocus": "核心7日（乌兰巴托甘丹寺/成吉思汗巨像/特勒吉国家公园乌龟石-哈拉和林古都额尔德尼召寺-鄂尔浑峡谷瀑布入住草原牧民蒙古包）+ 延长8日（南戈壁洪果尔大沙丘/巴彦扎格火焰崖恐龙遗迹/尤林冰峡-北上西伯利亚明珠库苏古尔湖骑马访查坦驯鹿营地）",
+    "capitalZh": "乌兰巴托",
+    "capitalEn": "Ulaanbaatar",
+    "lat": 47.8864,
+    "lng": 106.9057,
+    "visaForChinaPassport": {
+      "type": "电子签",
+      "summary": "可通过蒙古官方平台申请旅游电子签（eVisa），单次停留通常30天，出签较快（约3个工作日）；亦可经领馆办理贴纸签。"
+    },
+    "wuhanAccess": {
+      "intro": "武汉无直飞，主流经北京首都或二连浩特/呼和浩特转进。",
+      "details": "武汉飞北京约2小时，再转蒙古航空或国航飞乌兰巴托约2小时15分；预算党也可高铁或飞至呼和浩特/二连浩特后经陆路进京蒙铁路。",
+      "flightHours": "约6-10小时（含中转）",
+      "roundTripRmbRange": [
+        2600,
+        4800
+      ],
+      "transferHubs": [
+        "北京首都",
+        "呼和浩特白塔",
+        "二连浩特陆路"
+      ]
+    },
+    "bestSeason": "6-8月",
+    "avgDailyBudgetRmb": 580
+  },
+  {
+    "worker": "asia-south-central",
+    "slug": "kg-issyk-kul-ala-archa-song-kul",
+    "countryIso2": "KG",
+    "countryNameZh": "吉尔吉斯斯坦",
+    "countryNameEn": "Kyrgyzstan",
+    "continent": "Asia",
+    "collection": "budget_paradise",
+    "regionLabel": "吉尔吉斯斯坦天山蓝湖与游牧毡房（比什凯克·伊塞克湖·卡拉科尔·松湖）",
+    "routeFocus": "核心7日（比什凯克奥什大巴扎-阿拉阿查雪峰峡谷徒步-托克马克碎叶城布拉纳古塔-伊塞克湖南岸童话红岩峡谷与猎鹰表演）+ 延长8日（卡拉科尔东干木清真寺/七牛红岩/阿尔金阿拉善雪山温泉-海拔3016米松湖草原骑马住游牧毡房-奥什圣山巴扎）",
+    "capitalZh": "比什凯克",
+    "capitalEn": "Bishkek",
+    "lat": 42.8746,
+    "lng": 74.5698,
+    "visaForChinaPassport": {
+      "type": "电子签",
+      "summary": "支持官方e-Visa申请旅游签（常规30天，需提前约5-7个工作日在线提交）；持有有效美/英/申根等签者或在特定过境条件下亦有简化入境规定，行前请复核。"
+    },
+    "wuhanAccess": {
+      "intro": "经乌鲁木齐、西安或北京转飞比什凯克，也可由阿拉木图陆路入境。",
+      "details": "武汉飞乌鲁木齐（约4小时）转直飞比什凯克仅约1.5-2小时；亦可飞阿拉木图后乘跨境大巴或包车约4小时经陆路口岸前往比什凯克。",
+      "flightHours": "约7-11小时",
+      "roundTripRmbRange": [
+        2600,
+        5200
+      ],
+      "transferHubs": [
+        "乌鲁木齐天山",
+        "西安咸阳",
+        "阿拉木图陆路"
+      ]
+    },
+    "bestSeason": "6-9月",
+    "avgDailyBudgetRmb": 300
+  },
+  {
+    "worker": "asia-south-central",
+    "slug": "tj-pamir-highway-fann-mountains",
+    "countryIso2": "TJ",
+    "countryNameZh": "塔吉克斯坦",
+    "countryNameEn": "Tajikistan",
+    "continent": "Asia",
+    "collection": "budget_paradise",
+    "regionLabel": "塔吉克斯坦帕米尔天路与范恩高山七湖",
+    "routeFocus": "核心7日（杜尚别鲁达基公园/国家博物馆/希萨尔古堡-北进范恩山脉彭吉肯特七彩高山湖与伊斯坎德尔翡翠湖徒步-苦盏丝路古城巴扎）+ 延长8日（越野挑战M41帕米尔公路霍罗格-喷赤河瓦罕走廊远望兴都库什与古堡温泉-穆尔加布高原与卡拉库里雪山蓝湖）",
+    "capitalZh": "杜尚别",
+    "capitalEn": "Dushanbe",
+    "lat": 38.5598,
+    "lng": 68.787,
+    "visaForChinaPassport": {
+      "type": "电子签",
+      "summary": "可在官方门户申办e-Visa（若走帕米尔公路须同步勾选GBAO山地自治州特别许可）；部分时段审核偏严须预留足够时间。"
+    },
+    "wuhanAccess": {
+      "intro": "经乌鲁木齐、迪拜或阿拉木图/塔什干中转飞抵杜尚别。",
+      "details": "武汉飞乌鲁木齐后转索蒙航空/南航飞杜尚别（直航段约3小时），或先免签飞塔什干再陆路/短飞至杜尚别及苦盏。",
+      "flightHours": "约9-14小时",
+      "roundTripRmbRange": [
+        3400,
+        6600
+      ],
+      "transferHubs": [
+        "乌鲁木齐天山",
+        "塔什干",
+        "迪拜国际"
+      ]
+    },
+    "bestSeason": "6-9月",
+    "avgDailyBudgetRmb": 360
+  },
+  {
+    "worker": "asia-south-central",
+    "slug": "tm-ashgabat-darvaza-merv",
+    "countryIso2": "TM",
+    "countryNameZh": "土库曼斯坦",
+    "countryNameEn": "Turkmenistan",
+    "continent": "Asia",
+    "collection": "global_flagship",
+    "regionLabel": "土库曼斯坦白色大理石之都与地狱之门",
+    "routeFocus": "核心7日（阿什哈巴德白色大理石建筑群/尼萨帕提亚世界遗产/地毯馆与汗血宝马场-卡拉库姆沙漠达瓦扎燃烧天然气坑“地狱之门”星空蒙古包露营）+ 延长8日（库尼亚乌尔根奇中世纪尖塔群-马雷丝路重镇梅尔夫古城-诺胡尔山地古村与土库曼巴什扬吉卡拉五彩大峡谷）",
+    "capitalZh": "阿什哈巴德",
+    "capitalEn": "Ashgabat",
+    "lat": 37.9601,
+    "lng": 58.3261,
+    "visaForChinaPassport": {
+      "type": "贴纸签",
+      "summary": "拒签率与门槛高：须经当地授权旅行社先办官方邀请函（LOI），凭函在使领馆或指定口岸换领贴纸签，行程须全程由导游陪同。"
+    },
+    "wuhanAccess": {
+      "intro": "经北京、乌鲁木齐、伊斯坦布尔或迪拜转机飞往阿什哈巴德。",
+      "details": "武汉飞北京/乌鲁木齐后转土库曼斯坦航空或经伊斯坦布尔/迪拜衔接阿什哈巴德，亦可从乌兹别克斯坦希瓦经达沙古兹陆路口岸随团过境。",
+      "flightHours": "约10-16小时",
+      "roundTripRmbRange": [
+        4500,
+        8800
+      ],
+      "transferHubs": [
+        "北京首都",
+        "伊斯坦布尔",
+        "迪拜国际"
+      ]
+    },
+    "bestSeason": "4-5月 / 9-10月",
+    "avgDailyBudgetRmb": 1150
+  },
+  {
+    "worker": "asia-south-central",
+    "slug": "af-kabul-bamiyan-herat-reference",
+    "countryIso2": "AF",
+    "countryNameZh": "阿富汗",
+    "countryNameEn": "Afghanistan",
+    "continent": "Asia",
+    "collection": "budget_paradise",
+    "regionLabel": "阿富汗丝路文明与班达米尔蓝湖文化参考志（高安全风险预警）",
+    "routeFocus": "核心7日（严格前置外交部最高级安全提醒与通行许可合规说明；人文地理参考串联喀布尔巴布尔花园/国家博物馆-巴米扬千年佛龛峡谷与红城-班达米尔国家公园宝石蓝堰塞湖群）+ 延长8日（马扎里沙里夫蓝色圣寺-丝路之母巴尔赫古城-赫拉特星期五清真寺与宣礼塔，附安全替代行程建议）",
+    "capitalZh": "喀布尔",
+    "capitalEn": "Kabul",
+    "lat": 34.5553,
+    "lng": 69.2075,
+    "visaForChinaPassport": {
+      "type": "贴纸签",
+      "summary": "须提前向阿富汗驻外使领馆申办纸质/贴纸签证且审批严格，境内各省还需办理额外通行许可；当前不建议普通旅游前往。"
+    },
+    "wuhanAccess": {
+      "intro": "无直飞，常规需经乌鲁木齐、迪拜或伊斯坦布尔转机至喀布尔。",
+      "details": "武汉飞迪拜/乌鲁木齐后衔接少量区域航司飞抵喀布尔国际机场，航班极不稳定且保险公司大多拒保普通旅游保单。",
+      "flightHours": "约12-20小时",
+      "roundTripRmbRange": [
+        5500,
+        11000
+      ],
+      "transferHubs": [
+        "迪拜国际",
+        "乌鲁木齐天山",
+        "伊斯坦布尔"
+      ]
+    },
+    "bestSeason": "5-6月 / 9-10月（仅作气候参考）",
+    "avgDailyBudgetRmb": 750
+  },
+  {
+    "worker": "asia-south-central",
+    "slug": "am-yerevan-sevan-tatev-dilijan",
+    "countryIso2": "AM",
+    "countryNameZh": "亚美尼亚",
+    "countryNameEn": "Armenia",
+    "continent": "Asia",
+    "collection": "budget_paradise",
+    "regionLabel": "亚美尼亚雪山修道院与粉红之城全景",
+    "routeFocus": "核心7日（埃里温粉红凝灰岩阶梯/白兰地厂/周末跳蚤市场-加尼希腊式神庙与格加尔德石窟修道院-霍尔维拉普凝望亚拉腊圣山-埃奇米阿津大教堂）+ 延长8日（高原塞凡湖半岛-迪利然森林与哈格帕特世界遗产修道院-阿雷尼酒村、诺拉万克红岩峡谷与塔特夫世界最长空中缆车）",
+    "capitalZh": "埃里温",
+    "capitalEn": "Yerevan",
+    "lat": 40.1792,
+    "lng": 44.4991,
+    "visaForChinaPassport": {
+      "type": "免签",
+      "summary": "中亚（亚美尼亚）互免普通护照签证，每180天内累计免签停留最长90天，凭有效护照顺畅入境。"
+    },
+    "wuhanAccess": {
+      "intro": "通常先飞乌鲁木齐至埃里温，或经格鲁吉亚第比利斯陆路过境。",
+      "details": "主流联游路线为先飞乌鲁木齐—第比利斯后乘火车/小巴约5-6小时陆路进埃里温；亦可经迪拜、多哈或乌鲁木齐直飞（季节航班）直达埃里温。",
+      "flightHours": "约11-16小时",
+      "roundTripRmbRange": [
+        3600,
+        6800
+      ],
+      "transferHubs": [
+        "乌鲁木齐天山",
+        "迪拜国际",
+        "第比利斯陆路"
+      ]
+    },
+    "bestSeason": "5-6月 / 9-10月",
+    "avgDailyBudgetRmb": 310
+  },
+  {
+    "worker": "asia-south-central",
+    "slug": "az-baku-gobustan-sheki-quba",
+    "countryIso2": "AZ",
+    "countryNameZh": "阿塞拜疆",
+    "countryNameEn": "Azerbaijan",
+    "continent": "Asia",
+    "collection": "budget_paradise",
+    "regionLabel": "阿塞拜疆里海火焰之都与高加索古镇",
+    "routeFocus": "核心7日（巴库世界遗产内城少女塔/火焰塔夜景/扎哈阿利耶夫中心-戈布斯坦史前岩画与沸腾泥火山-巴库近郊拜火神庙与长明火神山）+ 延长8日（沙马基-拉希季石板铜匠山村-舍基汗王宫琉璃彩窗与丝路古驿站-库巴与高加索云端克纳利克千年石村）",
+    "capitalZh": "巴库",
+    "capitalEn": "Baku",
+    "lat": 40.4093,
+    "lng": 49.8671,
+    "visaForChinaPassport": {
+      "type": "免签",
+      "summary": "中阿互免普通护照签证（2025年7月16日正式生效），单次停留最长30天（每180天内累计不超90天）。"
+    },
+    "wuhanAccess": {
+      "intro": "经乌鲁木齐、北京或迪拜/多哈转机直飞巴库盖达尔·阿利耶夫机场。",
+      "details": "南航/阿塞拜疆航空常有乌鲁木齐、北京直飞巴库航线（约4-7小时），武汉出发含中转约11-15小时；巴库亦常作为飞往格鲁吉亚第比利斯的顺游首站。",
+      "flightHours": "约11-16小时",
+      "roundTripRmbRange": [
+        3400,
+        6400
+      ],
+      "transferHubs": [
+        "乌鲁木齐天山",
+        "北京首都",
+        "迪拜国际"
+      ]
+    },
+    "bestSeason": "4-6月 / 9-10月",
+    "avgDailyBudgetRmb": 380
+  },
+  {
+    "worker": "asia-south-central",
+    "slug": "cy-larnaca-paphos-troodos-nicosia",
+    "countryIso2": "CY",
+    "countryNameZh": "塞浦路斯",
+    "countryNameEn": "Cyprus",
+    "continent": "Asia",
+    "collection": "global_flagship",
+    "regionLabel": "塞浦路斯爱神之岛与东西分裂古城",
+    "routeFocus": "核心7日（拉纳卡盐湖火烈鸟与海滨棕榈道-利马索尔老港与库里翁临海古剧场-帕福斯世界遗产马赛克与阿佛洛狄忒爱神巨岩日落）+ 延长8日（阿卡马斯半岛蓝泻湖与爱神浴池-特罗多斯山世界遗产彩绘教堂村落与酒庄-尼科西亚绿线双城跨越及阿依纳帕海蚀拱门）",
+    "capitalZh": "尼科西亚",
+    "capitalEn": "Nicosia",
+    "lat": 35.1856,
+    "lng": 33.3823,
+    "visaForChinaPassport": {
+      "type": "贴纸签",
+      "summary": "非申根但承认有效多次申根/保加利亚/罗马尼亚/克罗地亚签证免签入境（须先用过申根或合规规则）；否则需单独申办塞浦路斯贴纸签。"
+    },
+    "wuhanAccess": {
+      "intro": "无直飞，须经迪拜、多哈、伊斯坦布尔或雅典转机至拉纳卡。",
+      "details": "武汉飞北上广或迪拜/多哈后衔接阿联酋航空、卡塔尔航空飞拉纳卡（LCA），总耗时约14-19小时；亦常作为希腊雅典联游顺站。",
+      "flightHours": "约14-19小时",
+      "roundTripRmbRange": [
+        4800,
+        8200
+      ],
+      "transferHubs": [
+        "迪拜国际",
+        "多哈哈马德",
+        "北京首都"
+      ]
+    },
+    "bestSeason": "4-6月 / 9-10月",
+    "avgDailyBudgetRmb": 640
+  },
+  {
+    "worker": "asia-mideast",
+    "slug": "ae-dubai-abudhabi-hatta",
+    "countryIso2": "AE",
+    "countryNameZh": "阿联酋",
+    "countryNameEn": "United Arab Emirates",
+    "continent": "Asia",
+    "collection": "asia_wuhan",
+    "regionLabel": "阿联酋双城奇迹与哈塔绿洲（迪拜·阿布扎比·沙迦·哈塔）",
+    "routeFocus": "核心7日（迪拜阿法迪老城/黄金香料市集水上的士-哈利法塔/未来博物馆/朱美拉棕榈岛-红沙冲沙-阿布扎比谢赫扎耶德大清真寺与海上卢浮宫）+ 延长8日（阿布扎比总统府/萨迪亚特海滩-阿莱茵世界遗产椰枣绿洲-沙迦文化区-哈塔山区蓝湖皮划艇与富查伊拉阿曼湾浮潜）",
+    "capitalZh": "阿布扎比",
+    "capitalEn": "Abu Dhabi",
+    "lat": 24.4539,
+    "lng": 54.3773,
+    "visaForChinaPassport": {
+      "type": "免签",
+      "summary": "中阿（阿联酋）互免普通护照签证，单次入境免签停留最长30天（每180天内累计不超90天），带好护照即走。"
+    },
+    "wuhanAccess": {
+      "intro": "武汉直飞迪拜常态化运行，中转前往欧非亦极具优势。",
+      "details": "南航、东航等运营武汉直飞迪拜航线（约8小时）；飞阿布扎比亦可经迪拜大巴1.5小时直达，或在北京、上海、广州转机阿提哈德航空。",
+      "flightHours": "约8-11小时",
+      "roundTripRmbRange": [
+        3200,
+        6200
+      ],
+      "transferHubs": [
+        "武汉直飞",
+        "迪拜国际",
+        "广州白云"
+      ]
+    },
+    "bestSeason": "11-3月",
+    "avgDailyBudgetRmb": 920
+  },
+  {
+    "worker": "asia-mideast",
+    "slug": "sa-riyadh-alula-jeddah-abha",
+    "countryIso2": "SA",
+    "countryNameZh": "沙特阿拉伯",
+    "countryNameEn": "Saudi Arabia",
+    "continent": "Asia",
+    "collection": "asia_wuhan",
+    "regionLabel": "沙特阿拉伯火星奇岩与红海古城（利雅得·埃尔奥拉·吉达·艾卜哈）",
+    "routeFocus": "核心7日（利雅得德拉伊耶土城世遗/王国中心天空桥/世界之崖百米悬崖-飞抵埃尔奥拉黑格拉纳巴泰巨岩古墓/大象岩星空/马拉亚世界最大镜面建筑）+ 延长8日（吉达巴拉德珊瑚石老城木窗与红海浮潜-塔伊夫玫瑰山路-南部高原艾卜哈云雾梯田与里贾尔阿尔马彩石古村）",
+    "capitalZh": "利雅得",
+    "capitalEn": "Riyadh",
+    "lat": 24.7136,
+    "lng": 46.6753,
+    "visaForChinaPassport": {
+      "type": "电子签",
+      "summary": "支持官方eVisa在线申请（含强制医疗险，约1年多次往返、单次90天，出签极快）；亦支持利雅得/吉达等机场办理落地签。"
+    },
+    "wuhanAccess": {
+      "intro": "经北京、上海、广州或迪拜/多哈转机直达利雅得或吉达。",
+      "details": "武汉飞北上广或香港后转沙特航空、国航、南航、东航直飞利雅得（约9-10小时），亦可先飞迪拜/多哈转飞吉达或埃尔奥拉机场。",
+      "flightHours": "约12-17小时",
+      "roundTripRmbRange": [
+        4000,
+        7600
+      ],
+      "transferHubs": [
+        "广州白云",
+        "北京首都",
+        "迪拜国际"
+      ]
+    },
+    "bestSeason": "11-3月",
+    "avgDailyBudgetRmb": 1050
+  },
+  {
+    "worker": "asia-mideast",
+    "slug": "om-muscat-nizwa-wahiba-salalah",
+    "countryIso2": "OM",
+    "countryNameZh": "阿曼",
+    "countryNameEn": "Oman",
+    "continent": "Asia",
+    "collection": "asia_wuhan",
+    "regionLabel": "阿曼一千零一夜峡谷沙漠与乳香海岸（马斯喀特·尼兹瓦·瓦希巴·塞拉莱）",
+    "routeFocus": "核心7日（马斯喀特苏丹卡布斯大清真寺/马特拉老市集/皇家歌剧院-比马天坑与瓦迪沙卜碧水泳峡-苏尔造船厂与拉斯金兹海龟滩-瓦希巴沙海星空营地）+ 延长8日（尼兹瓦古堡周五羊市与世界遗产阿夫拉贾水渠-绿山玫瑰梯田与太阳山阿拉伯大峡谷-南部飞抵塞拉莱乳香古港与喷泉海崖）",
+    "capitalZh": "马斯喀特",
+    "capitalEn": "Muscat",
+    "lat": 23.588,
+    "lng": 58.3829,
+    "visaForChinaPassport": {
+      "type": "免签",
+      "summary": "阿曼对中国普通护照实行免签政策，旅游停留最长14天（需备好返程机票、酒店确认单及合规医疗保险）。"
+    },
+    "wuhanAccess": {
+      "intro": "经迪拜、多哈、阿布扎比或北京/广州中转飞抵马斯喀特。",
+      "details": "主流为武汉直飞迪拜（约8小时）后转阿曼航空约1小时飞马斯喀特，或直接从迪拜自驾约4.5小时陆路过境；亦可经北京大兴（阿曼航线动态核实）或广州/多哈联运。",
+      "flightHours": "约10-15小时",
+      "roundTripRmbRange": [
+        3800,
+        6800
+      ],
+      "transferHubs": [
+        "迪拜国际",
+        "多哈哈马德",
+        "阿布扎比"
+      ]
+    },
+    "bestSeason": "10-4月（塞拉莱7-9月雨绿季）",
+    "avgDailyBudgetRmb": 780
+  },
+  {
+    "worker": "asia-mideast",
+    "slug": "qa-doha-inland-sea-al-zubarah",
+    "countryIso2": "QA",
+    "countryNameZh": "卡塔尔",
+    "countryNameEn": "Qatar",
+    "continent": "Asia",
+    "collection": "asia_wuhan",
+    "regionLabel": "卡塔尔多哈建筑美学与沙漠内海",
+    "routeFocus": "核心7日（多哈贝聿铭伊斯兰艺术博物馆与努维尔“沙漠玫瑰”国家博物馆-瓦其夫百年老市集/猎鹰医院-卡塔拉文化村与珍珠岛-四驱冲沙赴豪尔艾阿代德沙漠内海奇景）+ 延长8日（北部祖巴拉古堡世界遗产-阿尔塔基拉红树林紫岛皮划艇-卢赛尔新城/教育城清真寺与西岸沙漠巨碑雕塑）",
+    "capitalZh": "多哈",
+    "capitalEn": "Doha",
+    "lat": 25.2854,
+    "lng": 51.531,
+    "visaForChinaPassport": {
+      "type": "免签",
+      "summary": "中卡互免普通护照签证，单次入境免签停留最长30天；可免费畅游市井，中转旅客亦可预订卡航超值停留套餐。"
+    },
+    "wuhanAccess": {
+      "intro": "经北京、上海、广州、成都或香港转机直飞多哈哈马德机场。",
+      "details": "武汉飞北上广/成都/香港约1.5-2.5小时后转卡塔尔航空直飞多哈（约8-9小时）；多哈是连接武汉与南欧、非洲、南美的核心五星枢纽。",
+      "flightHours": "约11-15小时",
+      "roundTripRmbRange": [
+        3400,
+        6500
+      ],
+      "transferHubs": [
+        "广州白云",
+        "成都天府",
+        "北京首都"
+      ]
+    },
+    "bestSeason": "11-3月",
+    "avgDailyBudgetRmb": 860
+  },
+  {
+    "worker": "asia-mideast",
+    "slug": "bh-manama-muharraq-hawar",
+    "countryIso2": "BH",
+    "countryNameZh": "巴林",
+    "countryNameEn": "Bahrain",
+    "continent": "Asia",
+    "collection": "asia_wuhan",
+    "regionLabel": "巴林珍珠之路与波斯湾古堡群岛",
+    "routeFocus": "核心7日（麦纳麦巴林国家博物馆/法塔赫大清真寺/巴布巴林香料集市-世界遗产巴林堡日落与迪尔蒙千年古墓群-穆哈拉格世遗采珠之路古宅）+ 延长8日（沙漠孤树生命之树与巴林国际F1赛道-阿迈利传统陶艺村与皇家骆驼农场-阿尔达尔岛与哈瓦尔群岛蓝海观海牛鸟类慢游）",
+    "capitalZh": "麦纳麦",
+    "capitalEn": "Manama",
+    "lat": 26.2285,
+    "lng": 50.586,
+    "visaForChinaPassport": {
+      "type": "落地签",
+      "summary": "支持麦纳麦国际机场办理落地签（停留14天，约5巴林第纳尔）或提前在线申办电子签（eVisa），手续简便。"
+    },
+    "wuhanAccess": {
+      "intro": "经迪拜、多哈或广州转机飞往巴林国际机场。",
+      "details": "武汉飞广州/上海转海湾航空直飞，或经迪拜/多哈短飞约1小时直抵麦纳麦，总耗时约12-16小时；亦可从沙特达曼经法赫德国王大桥陆路入境。",
+      "flightHours": "约12-16小时",
+      "roundTripRmbRange": [
+        3800,
+        6800
+      ],
+      "transferHubs": [
+        "迪拜国际",
+        "多哈哈马德",
+        "广州白云"
+      ]
+    },
+    "bestSeason": "11-3月",
+    "avgDailyBudgetRmb": 720
+  },
+  {
+    "worker": "asia-mideast",
+    "slug": "kw-kuwait-city-failaka-mutla",
+    "countryIso2": "KW",
+    "countryNameZh": "科威特",
+    "countryNameEn": "Kuwait",
+    "continent": "Asia",
+    "collection": "global_flagship",
+    "regionLabel": "科威特海湾地标与法拉卡岛古迹",
+    "routeFocus": "核心7日（科威特塔海湾观景-大清真寺与穆巴拉基亚百年阿拉伯老集市-谢赫贾比尔文化中心/萨杜贝都因织锦馆与阿卜杜拉萨利姆文化区）+ 延长8日（乘渡轮登法拉卡岛探古希腊神庙遗迹与海岛旧村-塔里克·拉贾卜伊斯兰艺术馆-穆特拉沙漠悬崖观星与萨米亚海滨慢游）",
+    "capitalZh": "科威特城",
+    "capitalEn": "Kuwait City",
+    "lat": 29.3759,
+    "lng": 47.9774,
+    "visaForChinaPassport": {
+      "type": "贴纸签",
+      "summary": "通常需提前向使领馆申请旅游/商务签证或符合指定高端条件（如特定酒店担保/GCC居留）方能办落地/电子签，出行前务必确认最新政策。"
+    },
+    "wuhanAccess": {
+      "intro": "经迪拜、多哈、广州或北京中转飞往科威特国际机场。",
+      "details": "武汉飞广州转科威特航空（约8.5小时），或经迪拜/多哈短飞衔接（总耗时约12-17小时）。",
+      "flightHours": "约12-17小时",
+      "roundTripRmbRange": [
+        4000,
+        7400
+      ],
+      "transferHubs": [
+        "广州白云",
+        "迪拜国际",
+        "多哈哈马德"
+      ]
+    },
+    "bestSeason": "11-3月",
+    "avgDailyBudgetRmb": 780
+  },
+  {
+    "worker": "asia-mideast",
+    "slug": "jo-amman-petra-wadirum-deadsea",
+    "countryIso2": "JO",
+    "countryNameZh": "约旦",
+    "countryNameEn": "Jordan",
+    "continent": "Asia",
+    "collection": "global_flagship",
+    "regionLabel": "约旦玫瑰古城佩特拉·火星沙漠与死海",
+    "routeFocus": "核心7日（安曼城堡山罗马剧场-杰拉什“中东庞贝”古罗马城-马达巴圣地马赛克与尼泊山-佩特拉玫瑰古城日出蛇道/卡兹尼神殿/代尔修道院与佩特拉之夜）+ 延长8日（瓦迪拉姆月亮谷红沙吉普与星空营地-红海亚喀巴沉船珊瑚浮潜-死海零重力漂浮与瓦迪穆吉布峡谷溯溪）",
+    "capitalZh": "安曼",
+    "capitalEn": "Amman",
+    "lat": 31.9454,
+    "lng": 35.9284,
+    "visaForChinaPassport": {
+      "type": "落地签",
+      "summary": "安曼阿丽亚皇后机场开放落地签（约40第纳尔，停留30天）；建议行前购买Jordan Pass且停留满3晚即可免除签证费并包含佩特拉等核心门票。"
+    },
+    "wuhanAccess": {
+      "intro": "经迪拜、多哈、伊斯坦布尔或北京/上海中转飞往安曼。",
+      "details": "武汉直飞迪拜或经北上广转卡航/阿联酋航空飞安曼，总耗时约13-18小时；也常与埃及开罗联动飞红海或直飞短跳约1.5小时。",
+      "flightHours": "约13-18小时",
+      "roundTripRmbRange": [
+        4500,
+        7800
+      ],
+      "transferHubs": [
+        "迪拜国际",
+        "多哈哈马德",
+        "北京首都"
+      ]
+    },
+    "bestSeason": "3-5月 / 9-11月",
+    "avgDailyBudgetRmb": 720
+  },
+  {
+    "worker": "asia-mideast",
+    "slug": "il-jerusalem-telaviv-galilee-eilat",
+    "countryIso2": "IL",
+    "countryNameZh": "以色列",
+    "countryNameEn": "Israel",
+    "continent": "Asia",
+    "collection": "global_flagship",
+    "regionLabel": "以色列圣城文明·特拉维夫白城与红海（含局势安全核查预警）",
+    "routeFocus": "核心7日（前置安全局势与航线核查；特拉维夫包豪斯白城/雅法千年石港/卡梅尔市集-凯撒利亚海滨剧场/海法巴哈伊空中花园/阿卡十字军地下城-耶路撒冷老城四大区哭墙、圣墓教堂与橄榄山）+ 延长8日（加利利湖与拿撒勒-马萨达要塞日出与死海恩戈地绿洲-内盖夫大陨石坑与红海埃拉特）",
+    "capitalZh": "耶路撒冷",
+    "capitalEn": "Jerusalem",
+    "lat": 31.7683,
+    "lng": 35.2137,
+    "visaForChinaPassport": {
+      "type": "贴纸签",
+      "summary": "须提前办理以色列旅游签证（及按最新规则填报ETA-IL电子行前授权，具体随双边及局势政策变动，出发前必查使馆公告）。"
+    },
+    "wuhanAccess": {
+      "intro": "经北京、上海、深圳、迪拜或欧洲枢纽转机飞抵特拉维夫。",
+      "details": "视国际航司实时恢复情况而定，常规可经北上深或迪拜/雅典/伊斯坦布尔转飞特拉维夫本·古里安机场，耗时约13-19小时。",
+      "flightHours": "约13-19小时",
+      "roundTripRmbRange": [
+        4800,
+        9200
+      ],
+      "transferHubs": [
+        "迪拜国际",
+        "北京首都",
+        "雅典"
+      ]
+    },
+    "bestSeason": "3-5月 / 10-11月",
+    "avgDailyBudgetRmb": 1050
+  },
+  {
+    "worker": "asia-mideast",
+    "slug": "ps-bethlehem-ramallah-jericho-hebron",
+    "countryIso2": "PS",
+    "countryNameZh": "巴勒斯坦",
+    "countryNameEn": "Palestine",
+    "continent": "Asia",
+    "collection": "budget_paradise",
+    "regionLabel": "巴勒斯坦圣地古镇与橄榄山谷文化志（含高安全与口岸预警）",
+    "routeFocus": "核心7日（严格前置口岸通行与局势安全预警；约旦河西岸伯利恒圣诞大教堂/隔离墙艺术街区-巴蒂尔世界遗产古梯田-拉姆安拉文化街区与泰伊贝精酿古村）+ 延长8日（万年古城杰里科与希沙姆宫生命之树马赛克-瓦迪凯尔特荒漠悬崖圣乔治修道院-纳布卢斯橄榄皂老城与希伯伦琉璃作坊）",
+    "capitalZh": "拉姆安拉",
+    "capitalEn": "Ramallah",
+    "lat": 31.9038,
+    "lng": 35.2034,
+    "visaForChinaPassport": {
+      "type": "贴纸签",
+      "summary": "入境口岸由以色列实际控制，须持有效以色列签证或经约旦陆路口岸按最新许可放行；加沙地带完全封闭且极度危险严禁前往。"
+    },
+    "wuhanAccess": {
+      "intro": "无独立国际机场，通常经特拉维夫或约旦安曼陆路转进西岸。",
+      "details": "须先飞抵以色列特拉维夫或约旦安曼，经检查站与陆路口岸（如侯赛因桥）进入西岸拉姆安拉/伯利恒，口岸通行时间极不确定。",
+      "flightHours": "约14-20小时（含口岸通关）",
+      "roundTripRmbRange": [
+        4800,
+        9000
+      ],
+      "transferHubs": [
+        "迪拜国际",
+        "安曼",
+        "特拉维夫"
+      ]
+    },
+    "bestSeason": "3-5月 / 10-11月（仅作气候参考）",
+    "avgDailyBudgetRmb": 560
+  },
+  {
+    "worker": "asia-mideast",
+    "slug": "lb-beirut-baalbek-byblos-kadisha",
+    "countryIso2": "LB",
+    "countryNameZh": "黎巴嫩",
+    "countryNameEn": "Lebanon",
+    "continent": "Asia",
+    "collection": "budget_paradise",
+    "regionLabel": "黎巴嫩腓尼基古港与雪松圣谷文化志（含局势安全核查预警）",
+    "routeFocus": "核心7日（前置安全局势核查与区域提醒；贝鲁特国家博物馆/劳舍鸽子岩/杰塔绝美喀斯特溶洞-七千年港口比布鲁斯石城-巴特伦腓尼基海墙柠檬水街）+ 延长8日（卡迪沙圣谷修道院与黎巴嫩雪松林-巴勒贝克震撼罗马太阳神巨柱神庙与贝卡酒庄-赛达海堡与提尔古罗马遗迹）",
+    "capitalZh": "贝鲁特",
+    "capitalEn": "Beirut",
+    "lat": 33.8938,
+    "lng": 35.5018,
+    "visaForChinaPassport": {
+      "type": "落地签",
+      "summary": "贝鲁特机场对中国普通护照旅游者原则上开放免费1个月落地签（须无以色列入境章或痕记，备好回程票与酒店地址）；出发前必查最新局势与领馆通知。"
+    },
+    "wuhanAccess": {
+      "intro": "经迪拜、多哈或伊斯坦布尔转机飞抵贝鲁特。",
+      "details": "武汉飞北上广或直飞迪拜后转中东航空/阿联酋航空/卡航飞往贝鲁特，正常航程约13-18小时，需关注地区停航变动。",
+      "flightHours": "约13-18小时",
+      "roundTripRmbRange": [
+        4600,
+        8600
+      ],
+      "transferHubs": [
+        "迪拜国际",
+        "多哈哈马德",
+        "伊斯坦布尔"
+      ]
+    },
+    "bestSeason": "4-5月 / 9-10月（仅作气候参考）",
+    "avgDailyBudgetRmb": 580
+  },
+  {
+    "worker": "asia-mideast",
+    "slug": "ir-tehran-isfahan-shiraz-yazd",
+    "countryIso2": "IR",
+    "countryNameZh": "伊朗",
+    "countryNameEn": "Iran",
+    "continent": "Asia",
+    "collection": "budget_paradise",
+    "regionLabel": "伊朗波斯帝国纵贯（德黑兰·卡尚·伊斯法罕·亚兹德·设拉子·霍尔木兹）",
+    "routeFocus": "核心7日（德黑兰古列斯坦镜宫/大巴扎-卡尚塔巴塔巴依豪宅与阿卜亚内红土村-伊斯法罕伊玛目广场清真寺、聚礼清真寺与三十三孔桥夜韵）+ 延长8日（亚兹德世界遗产风塔泥城与拜火圣殿-设拉子粉红清真寺、波斯波利斯阿契美尼德帝国废墟-波斯湾格什姆与霍尔木兹七彩地质岛）",
+    "capitalZh": "德黑兰",
+    "capitalEn": "Tehran",
+    "lat": 35.6892,
+    "lng": 51.389,
+    "visaForChinaPassport": {
+      "type": "免签",
+      "summary": "伊朗对中国普通护照实行单方面旅游免签，单次停留最长21天（护照不盖入境章，保留电子记录）；出发前须留意最新区域安全风险与航班动态。"
+    },
+    "wuhanAccess": {
+      "intro": "经北京、乌鲁木齐、广州、迪拜或曼谷转机飞往德黑兰。",
+      "details": "武汉飞北上广或乌鲁木齐转马汉航空/南航飞德黑兰伊玛目霍梅尼机场，亦可经迪拜转机（总耗时约12-17小时）。",
+      "flightHours": "约12-17小时",
+      "roundTripRmbRange": [
+        3800,
+        7400
+      ],
+      "transferHubs": [
+        "乌鲁木齐天山",
+        "迪拜国际",
+        "北京首都"
+      ]
+    },
+    "bestSeason": "3-5月 / 9-11月",
+    "avgDailyBudgetRmb": 320
+  },
+  {
+    "worker": "asia-mideast",
+    "slug": "iq-baghdad-babylon-erbil-marshes",
+    "countryIso2": "IQ",
+    "countryNameZh": "伊拉克",
+    "countryNameEn": "Iraq",
+    "continent": "Asia",
+    "collection": "budget_paradise",
+    "regionLabel": "伊拉克两河文明摇篮与库尔德山城（含区域安全合规提示）",
+    "routeFocus": "核心7日（前置签证与安全合规指引；巴格达伊拉克国家博物馆/穆塔纳比千年书街/泰西封萨珊大拱门-巴比伦遗址与卡尔巴拉/纳杰夫圣殿-乌尔塔庙与奇巴伊什美索不达米亚芦苇沼泽摇舟）+ 延长8日（巴士拉老港-飞抵库尔德自治区埃尔比勒六千年山丘城堡-拉旺杜兹峡谷与雅兹迪圣地拉莱什）",
+    "capitalZh": "巴格达",
+    "capitalEn": "Baghdad",
+    "lat": 33.3152,
+    "lng": 44.3661,
+    "visaForChinaPassport": {
+      "type": "电子签",
+      "summary": "伊拉克逐步面向中国等国开放官方旅游电子签（eVisa，含南部与库尔德斯坦区分，费用约75-160美元），政策频繁更新出发前务必核实口岸适用范围。"
+    },
+    "wuhanAccess": {
+      "intro": "经迪拜、多哈或伊斯坦布尔转机飞抵巴格达或埃尔比勒。",
+      "details": "武汉直飞迪拜或经广州/北京转卡航飞巴格达/巴士拉/埃尔比勒，总耗时约12-18小时。",
+      "flightHours": "约12-18小时",
+      "roundTripRmbRange": [
+        4200,
+        7800
+      ],
+      "transferHubs": [
+        "迪拜国际",
+        "多哈哈马德",
+        "伊斯坦布尔"
+      ]
+    },
+    "bestSeason": "11-3月",
+    "avgDailyBudgetRmb": 650
+  },
+  {
+    "worker": "asia-mideast",
+    "slug": "sy-damascus-palmyra-aleppo-krak",
+    "countryIso2": "SY",
+    "countryNameZh": "叙利亚",
+    "countryNameEn": "Syria",
+    "continent": "Asia",
+    "collection": "budget_paradise",
+    "regionLabel": "叙利亚黎凡特古文明参考志（高安全风险预警）",
+    "routeFocus": "核心7日（严格前置外交部高风险与局势变动预警；人文地理志梳理大马士革倭马亚大清真寺、直街与老城大巴扎-马卢拉阿拉姆语山崖古镇-布斯拉玄武岩罗马大剧场）+ 延长8日（世界遗产骑士堡十字军要塞-哈马奥龙特斯河巨型木水车-阿勒颇古堡与帕尔米拉沙漠古城人文档案，附约旦安全替代线）",
+    "capitalZh": "大马士革",
+    "capitalEn": "Damascus",
+    "lat": 33.5138,
+    "lng": 36.2765,
+    "visaForChinaPassport": {
+      "type": "落地签",
+      "summary": "近年政局更迭后入境与签证政策变动频繁（部分口岸曾设落地签或事前安全许可），严禁未获官方与外交部确认前擅自出行。"
+    },
+    "wuhanAccess": {
+      "intro": "国际直航极为有限，传统经迪拜/开罗转飞大马士革或从贝鲁特/安曼陆路进入。",
+      "details": "航线恢复状况极不稳定且随时可能中断，须在确有必要前往时向航司与使馆核实实时口岸情况。",
+      "flightHours": "约14-24小时",
+      "roundTripRmbRange": [
+        5200,
+        10500
+      ],
+      "transferHubs": [
+        "迪拜国际",
+        "开罗",
+        "安曼陆路"
+      ]
+    },
+    "bestSeason": "4-5月 / 10月（仅作气候参考）",
+    "avgDailyBudgetRmb": 780
+  },
+  {
+    "worker": "asia-mideast",
+    "slug": "ye-socotra-dragonblood-lagoon",
+    "countryIso2": "YE",
+    "countryNameZh": "也门",
+    "countryNameEn": "Yemen",
+    "continent": "Asia",
+    "collection": "global_flagship",
+    "regionLabel": "也门索科特拉外星植物群岛秘境（严格避开本土冲突区）",
+    "routeFocus": "核心7日（经阿布扎比包机直飞索科特拉岛哈迪布，严格强调切勿前往也门本土；德特瓦白沙嘴泻湖-舒瓦布海豚湾-迪克萨姆高原外星龙血树林与菲尔米欣露营）+ 延长8日（霍姆希尔天然悬崖无边碧池-阿赫尔百米临海巨沙丘-霍克石灰岩巨洞-迪哈姆里珊瑚保护区与南部诺格德沙滩星空）",
+    "capitalZh": "萨那",
+    "capitalEn": "Sana'a",
+    "lat": 15.3694,
+    "lng": 44.191,
+    "visaForChinaPassport": {
+      "type": "贴纸签",
+      "summary": "本土暂不建议任何旅行；前往索科特拉岛一般须经正规授权地接代办特别落地许可并由阿联酋阿布扎比乘指定包机进出，手续昂贵且受地区局势影响。"
+    },
+    "wuhanAccess": {
+      "intro": "仅索科特拉岛有季节性经阿布扎比直飞包机，本土航线高度受限。",
+      "details": "武汉飞阿布扎比/迪拜（约8-11小时）后搭乘每周极少班次的阿布扎比—索科特拉包机（约2.5小时），班期极其脆弱须全程跟团。",
+      "flightHours": "约15-24小时（含周转）",
+      "roundTripRmbRange": [
+        7500,
+        14000
+      ],
+      "transferHubs": [
+        "阿布扎比",
+        "迪拜国际"
+      ]
+    },
+    "bestSeason": "10-4月（索科特拉避开飓风季风期）",
+    "avgDailyBudgetRmb": 1400
+  },
+  {
+    "worker": "europe-west-north",
+    "slug": "de-bavaria-rhine-berlin-rail",
+    "countryIso2": "DE",
+    "countryNameZh": "德国",
+    "countryNameEn": "Germany",
+    "continent": "Europe",
+    "collection": "global_flagship",
+    "regionLabel": "德国浪漫之路·巴伐利亚阿尔卑斯与柏林铁路全景",
+    "routeFocus": "核心7日（慕尼黑玛利亚广场/宁芬堡与HB啤酒馆-新天鹅堡/楚格峰齿轮火车-贝希特斯加登国王湖与魔法森林-纽伦堡与罗滕堡中世纪城墙）+ 延长8日（海德堡古堡与莱茵河谷左岸游船列车-科隆大教堂-柏林博物馆岛/勃兰登堡门/东边画廊与德累斯顿易北河巴洛克）",
+    "capitalZh": "柏林",
+    "capitalEn": "Berlin",
+    "lat": 52.52,
+    "lng": 13.405,
+    "visaForChinaPassport": {
+      "type": "贴纸签",
+      "summary": "需提前通过德国签证中心（VFS）办理申根签证，材料审核较为严谨，务必保证行程与酒店真实一致。"
+    },
+    "wuhanAccess": {
+      "intro": "经北京、上海、广州或香港转机直抵法兰克福、慕尼黑最为顺畅。",
+      "details": "汉莎航空、国航、东航、南航广泛覆盖京沪穗港至FRA/MUC航线，再换乘城际铁路直达柏林或科隆，总时长约13-16小时。",
+      "flightHours": "约13-16小时",
+      "roundTripRmbRange": [
+        4300,
+        7600
+      ],
+      "transferHubs": [
+        "北京首都",
+        "上海浦东",
+        "广州白云",
+        "香港"
+      ]
+    },
+    "bestSeason": "5-9月 / 12月(圣诞集市)",
+    "avgDailyBudgetRmb": 600
+  },
+  {
+    "worker": "europe-west-north",
+    "slug": "at-vienna-salzburg-hallstatt-tyrol",
+    "countryIso2": "AT",
+    "countryNameZh": "奥地利",
+    "countryNameEn": "Austria",
+    "continent": "Europe",
+    "collection": "global_flagship",
+    "regionLabel": "奥地利音乐皇城·萨尔茨卡默古特湖区与蒂罗尔雪山",
+    "routeFocus": "核心7日（维也纳美泉宫/艺术史博物馆/金色大厅/百年咖啡馆-瓦豪河谷梅尔克修道院-萨尔茨堡要塞与莫扎特老城-哈尔施塔特与圣沃尔夫冈高山湖区）+ 延长8日（采尔湖与大钟山冰川风光-因斯布鲁克北链山缆车与蒂罗尔木屋山谷-格拉茨红顶老城ÖBB国铁环线）",
+    "capitalZh": "维也纳",
+    "capitalEn": "Vienna",
+    "lat": 48.2082,
+    "lng": 16.3738,
+    "visaForChinaPassport": {
+      "type": "贴纸签",
+      "summary": "属申根区，需提前在奥地利签证中心提交申根旅游签材料并录指纹，可与其他申根国联签。"
+    },
+    "wuhanAccess": {
+      "intro": "经北京、上海、法兰克福或迪拜转机飞往维也纳最便捷。",
+      "details": "国航、奥地利航空、东航及阿联酋/卡塔尔航空经京沪或中东枢纽衔接维也纳VIE，全程约13-17小时。",
+      "flightHours": "约13-17小时",
+      "roundTripRmbRange": [
+        4500,
+        7900
+      ],
+      "transferHubs": [
+        "北京首都",
+        "上海浦东",
+        "迪拜/多哈"
+      ]
+    },
+    "bestSeason": "5-9月 / 12月",
+    "avgDailyBudgetRmb": 650
+  },
+  {
+    "worker": "europe-west-north",
+    "slug": "nl-amsterdam-giethoorn-randstad",
+    "countryIso2": "NL",
+    "countryNameZh": "荷兰",
+    "countryNameEn": "Netherlands",
+    "continent": "Europe",
+    "collection": "global_flagship",
+    "regionLabel": "荷兰运河黄金时代·羊角村与风车花海铁路线",
+    "routeFocus": "核心7日（阿姆斯特丹运河带/国立博物馆/梵高美术馆-赞瑟斯汉斯风车村与福伦丹渔村-哈勒姆/库肯霍夫花田-乌得勒支下沉式运河码头）+ 延长8日（北方水乡羊角村电动小船慢游-代尔夫特蓝陶与海牙莫瑞泰斯美术馆-鹿特丹方块屋与小孩堤防风车群-马斯特里赫特天堂书店）",
+    "capitalZh": "阿姆斯特丹",
+    "capitalEn": "Amsterdam",
+    "lat": 52.3676,
+    "lng": 4.9041,
+    "visaForChinaPassport": {
+      "type": "贴纸签",
+      "summary": "属申根区，需通过VFS荷兰签证中心递签并录指纹，可覆盖申根29国行程。"
+    },
+    "wuhanAccess": {
+      "intro": "经北京、上海、广州、香港或厦门中转直飞阿姆斯特丹史基浦机场。",
+      "details": "荷航、南航、东航及厦航频繁执飞京沪穗港/厦门至AMS航线，总时长约13-17小时；史基浦机场直通火车站，20分钟进城。",
+      "flightHours": "约13-17小时",
+      "roundTripRmbRange": [
+        4500,
+        7900
+      ],
+      "transferHubs": [
+        "北京首都",
+        "上海浦东",
+        "广州白云",
+        "香港"
+      ]
+    },
+    "bestSeason": "4-5月(郁金香) / 6-9月",
+    "avgDailyBudgetRmb": 740
+  },
+  {
+    "worker": "europe-west-north",
+    "slug": "be-brussels-bruges-ghent-ardennes",
+    "countryIso2": "BE",
+    "countryNameZh": "比利时",
+    "countryNameEn": "Belgium",
+    "continent": "Europe",
+    "collection": "global_flagship",
+    "regionLabel": "比利时中世纪钟楼·巧克力精酿与阿登森林",
+    "routeFocus": "核心7日（布鲁塞尔世界遗产大广场/漫画墙/原子球塔-根特香草河岸与《神秘羔羊》祭坛画-布鲁日爱之湖/钟楼与运河-安特卫普中央车站与鲁本斯故居）+ 延长8日（鲁汶百年学府与梅赫伦钟楼-迪南默兹河绝壁萨克斯城-阿登森林布永城堡与特拉普修道院精酿巡礼）",
+    "capitalZh": "布鲁塞尔",
+    "capitalEn": "Brussels",
+    "lat": 50.8503,
+    "lng": 4.3517,
+    "visaForChinaPassport": {
+      "type": "贴纸签",
+      "summary": "属申根区，需提前申请比利时申根签或持有效申根签证经邻国火车入境。"
+    },
+    "wuhanAccess": {
+      "intro": "经北京、上海或香港转机飞布鲁塞尔，或经巴黎/阿姆斯特丹乘高铁抵达。",
+      "details": "海南航空与国航等有北京/上海至布鲁塞尔BRU航线；若飞巴黎CDG或阿姆斯特丹AMS再搭Eurostar高铁仅需1.5-2小时。",
+      "flightHours": "约13-17小时",
+      "roundTripRmbRange": [
+        4500,
+        7800
+      ],
+      "transferHubs": [
+        "北京首都",
+        "上海浦东",
+        "巴黎",
+        "阿姆斯特丹"
+      ]
+    },
+    "bestSeason": "5-9月",
+    "avgDailyBudgetRmb": 630
+  },
+  {
+    "worker": "europe-west-north",
+    "slug": "lu-luxembourg-vianden-mullerthal",
+    "countryIso2": "LU",
+    "countryNameZh": "卢森堡",
+    "countryNameEn": "Luxembourg",
+    "continent": "Europe",
+    "collection": "global_flagship",
+    "regionLabel": "卢森堡全国免费公交·悬崖城堡与小瑞士徒步",
+    "routeFocus": "核心7日（卢森堡市悬崖要塞/博克炮台/格伦德峡谷老城-全程免费国铁公交直达维安登童话古堡与雨果故居-埃希特纳赫修道院古镇）+ 延长8日（穆勒塔尔“小瑞士”巨岩瀑布步道-摩泽尔河谷申根协定纪念地与雷米希酒乡-北部克莱沃摄影展与布尔沙伊德城堡全景）",
+    "capitalZh": "卢森堡市",
+    "capitalEn": "Luxembourg",
+    "lat": 49.6116,
+    "lng": 6.1319,
+    "visaForChinaPassport": {
+      "type": "贴纸签",
+      "summary": "属申根区，持任意申根有效签证即可入境，无需单独另办。"
+    },
+    "wuhanAccess": {
+      "intro": "飞法兰克福、巴黎或布鲁塞尔后转乘高铁/跨城巴士最为便捷。",
+      "details": "武汉出发经北京/上海/香港至FRA、CDG或BRU（约13-16小时），再换乘2-3小时铁路或巴士直达卢森堡市。",
+      "flightHours": "约15-19小时",
+      "roundTripRmbRange": [
+        4700,
+        8200
+      ],
+      "transferHubs": [
+        "法兰克福",
+        "巴黎",
+        "布鲁塞尔"
+      ]
+    },
+    "bestSeason": "5-9月",
+    "avgDailyBudgetRmb": 720
+  },
+  {
+    "worker": "europe-west-north",
+    "slug": "ie-dublin-wild-atlantic-ring",
+    "countryIso2": "IE",
+    "countryNameZh": "爱尔兰",
+    "countryNameEn": "Ireland",
+    "continent": "Europe",
+    "collection": "global_flagship",
+    "regionLabel": "爱尔兰翡翠岛野性大西洋之路与都柏林文学城",
+    "routeFocus": "核心7日（都柏林圣三一学院凯尔经/健力士酒厂/圣殿酒吧音乐与威克洛冰川修道院谷-高威海港-阿伦群岛骑行与百米莫赫悬崖断岸）+ 延长8日（丁格尔半岛大西洋悬崖公路-凯里环线与基拉尼国家公园-科克英语市场/布拉尼城堡与北部多尼戈尔斯利夫里格绝壁）",
+    "capitalZh": "都柏林",
+    "capitalEn": "Dublin",
+    "lat": 53.3498,
+    "lng": -6.2603,
+    "visaForChinaPassport": {
+      "type": "贴纸签",
+      "summary": "需单独申请爱尔兰签证；若已持标注BIVS的英国短期访问签且首次从英国入境，可免签进入爱尔兰（务必核验签注）。"
+    },
+    "wuhanAccess": {
+      "intro": "优先乘武汉直飞伦敦航线，再换乘约1.5小时短途航班抵达都柏林。",
+      "details": "也可经北京、上海、香港或迪拜/多哈转机前往都柏林DUB，全程约14-18小时。",
+      "flightHours": "约14-18小时",
+      "roundTripRmbRange": [
+        4800,
+        8600
+      ],
+      "transferHubs": [
+        "伦敦",
+        "迪拜/多哈",
+        "北京首都",
+        "上海浦东"
+      ]
+    },
+    "bestSeason": "5-9月",
+    "avgDailyBudgetRmb": 720
+  },
+  {
+    "worker": "europe-west-north",
+    "slug": "dk-copenhagen-aarhus-skagen-bornholm",
+    "countryIso2": "DK",
+    "countryNameZh": "丹麦",
+    "countryNameEn": "Denmark",
+    "continent": "Europe",
+    "collection": "global_flagship",
+    "regionLabel": "丹麦童话设计王国·日德兰双海交汇与波恩霍尔姆岛",
+    "routeFocus": "核心7日（哥本哈根新港彩屋/小美人鱼/路易斯安那滨海现代美术馆-北西兰腓特烈水堡与哈姆雷特克伦堡-欧登塞安徒生故里与里伯千年维京小镇）+ 延长8日（奥胡斯彩虹环美术馆与露天老城-斯卡恩北海波罗的海双海交汇沙嘴与流沙灯塔-波恩霍尔姆阳光悬崖岛骑行）",
+    "capitalZh": "哥本哈根",
+    "capitalEn": "Copenhagen",
+    "lat": 55.6761,
+    "lng": 12.5683,
+    "visaForChinaPassport": {
+      "type": "贴纸签",
+      "summary": "属申根区，需申请丹麦申根签；若拟前往格陵兰或法罗群岛，须在签证申请时特别注明并在贴纸签上加注对应许可。"
+    },
+    "wuhanAccess": {
+      "intro": "经北京、上海、香港或中东转机飞抵哥本哈根机场最省心。",
+      "details": "国航/北欧航空/东航/卡塔尔航空经京沪、香港或多哈衔接CPH，总计约13-17小时；机场地铁15分钟直达新港市中心。",
+      "flightHours": "约13-17小时",
+      "roundTripRmbRange": [
+        4600,
+        8400
+      ],
+      "transferHubs": [
+        "北京首都",
+        "上海浦东",
+        "香港",
+        "多哈"
+      ]
+    },
+    "bestSeason": "5-9月",
+    "avgDailyBudgetRmb": 1000
+  },
+  {
+    "worker": "europe-west-north",
+    "slug": "se-stockholm-gotland-abisko",
+    "countryIso2": "SE",
+    "countryNameZh": "瑞典",
+    "countryNameEn": "Sweden",
+    "continent": "Europe",
+    "collection": "global_flagship",
+    "regionLabel": "瑞典千岛之都·维斯比古城与拉普兰极光纵贯",
+    "routeFocus": "核心7日（斯德哥尔摩老城/瓦萨沉船博物馆/地铁地下艺术画廊/群岛蒸汽船-乌普萨拉古都-乘船登哥特兰岛维斯比世界遗产玫瑰古城墙）+ 延长8日（哥德堡西海岸花岗岩群岛渔村-乘SJ夜火车北上北极圈基律纳-阿比斯库极光蓝洞国家公园与国王小径峡谷徒步）",
+    "capitalZh": "斯德哥尔摩",
+    "capitalEn": "Stockholm",
+    "lat": 59.3293,
+    "lng": 18.0686,
+    "visaForChinaPassport": {
+      "type": "贴纸签",
+      "summary": "属申根区，需提前申请瑞典申根旅游签或持有效申根签证入境。"
+    },
+    "wuhanAccess": {
+      "intro": "经北京、上海、香港或赫尔辛基/哥本哈根转机直抵斯德哥尔摩。",
+      "details": "国航、东航、芬兰航空等经京沪或赫尔辛基衔接斯德哥尔摩ARN，全程约13-17小时。",
+      "flightHours": "约13-17小时",
+      "roundTripRmbRange": [
+        4800,
+        8600
+      ],
+      "transferHubs": [
+        "北京首都",
+        "上海浦东",
+        "赫尔辛基",
+        "哥本哈根"
+      ]
+    },
+    "bestSeason": "6-8月 / 12-2月(阿比斯库极光)",
+    "avgDailyBudgetRmb": 920
+  },
+  {
+    "worker": "europe-west-north",
+    "slug": "fi-helsinki-lakeland-lapland",
+    "countryIso2": "FI",
+    "countryNameZh": "芬兰",
+    "countryNameEn": "Finland",
+    "continent": "Europe",
+    "collection": "global_flagship",
+    "regionLabel": "芬兰设计海港·千湖桑拿与罗瓦涅米极光北极圈",
+    "routeFocus": "核心7日（赫尔辛基芬兰堡海上要塞/岩石教堂/颂歌图书馆与海滨木烟桑拿-波尔沃红木河镇-图尔库群岛老城与坦佩雷工业湖城）+ 延长8日（萨翁林纳奥拉维水中城堡与塞马湖环抱森林-VR双层夜火车北抵罗瓦涅米圣诞老人村-伊纳里湖萨米文化与萨里塞尔卡极光森林）",
+    "capitalZh": "赫尔辛基",
+    "capitalEn": "Helsinki",
+    "lat": 60.1699,
+    "lng": 24.9384,
+    "visaForChinaPassport": {
+      "type": "贴纸签",
+      "summary": "属申根区，需提前通过芬兰签证中心申请申根签，旺季冬季玻璃屋出行建议提前2-3个月办签。"
+    },
+    "wuhanAccess": {
+      "intro": "经上海、北京或香港搭乘芬兰航空等转机飞抵赫尔辛基最快捷。",
+      "details": "上海/北京/广州/香港赴赫尔辛基HEL飞行距离较西欧更短，总含转机时间约13-16小时；再飞罗瓦涅米或乘夜卧火车直达北极圈。",
+      "flightHours": "约13-16小时",
+      "roundTripRmbRange": [
+        4700,
+        8800
+      ],
+      "transferHubs": [
+        "上海浦东",
+        "北京首都",
+        "香港"
+      ]
+    },
+    "bestSeason": "12-3月(极光圣诞) / 6-8月(湖区)",
+    "avgDailyBudgetRmb": 1050
+  },
+  {
+    "worker": "europe-west-north",
+    "slug": "fo-torshavn-vagar-kalsoy-mykines",
+    "countryIso2": "FO",
+    "countryNameZh": "法罗群岛",
+    "countryNameEn": "Faroe Islands",
+    "continent": "Europe",
+    "collection": "global_flagship",
+    "regionLabel": "法罗群岛北大西洋海上悬崖湖与海鹦秘境",
+    "routeFocus": "核心7日（沃格岛“海上悬湖”Sørvágsvatn与加萨达鲁悬崖瀑布-乘渡轮登米基内斯岛寻海鹦灯塔-托尔斯港红屋老议会区与基尔丘伯黑木草顶屋）+ 延长8日（斯特莱默岛萨克森黑沙峡湾与蒂约努维克双巨石-卡尔斯岛Kallur刀锋灯塔-杰格夫峡谷村与南岛苏德岛绝壁）",
+    "capitalZh": "托尔斯港",
+    "capitalEn": "Torshavn",
+    "lat": 62.0079,
+    "lng": -6.791,
+    "visaForChinaPassport": {
+      "type": "贴纸签",
+      "summary": "不在申根区内！必须向丹麦使领馆申请明确标注“Valid for the Faroe Islands”的特别签证签注，普通申根签不可入境。"
+    },
+    "wuhanAccess": {
+      "intro": "需先从武汉中转至哥本哈根或雷克雅未克，再转乘约2小时航班抵达。",
+      "details": "先飞哥本哈根CPH（约13-17小时），换乘大西洋航空或北欧航空飞往沃格岛机场FAE，全程含衔接约18-24小时。",
+      "flightHours": "约18-24小时",
+      "roundTripRmbRange": [
+        7200,
+        12500
+      ],
+      "transferHubs": [
+        "哥本哈根",
+        "雷克雅未克"
+      ]
+    },
+    "bestSeason": "5-8月",
+    "avgDailyBudgetRmb": 1250
+  },
+  {
+    "worker": "europe-west-north",
+    "slug": "ad-pyrenees-valleys-caldea-trails",
+    "countryIso2": "AD",
+    "countryNameZh": "安道尔",
+    "countryNameEn": "Andorra",
+    "continent": "Europe",
+    "collection": "global_flagship",
+    "regionLabel": "安道尔比利牛斯高山湖谷·罗马石屋与温泉公国",
+    "routeFocus": "核心7日（巴塞罗那直达大巴入山，强调须持多次申根签；安道尔城山谷石屋老区与Caldea未来感玻璃温泉-奥尔迪诺文化谷与特里斯泰纳三座冰川高山湖徒步）+ 延长8日（世界遗产马德里乌冰川山谷-卡尼略悬崖观景台与藏族桥-帕斯德拉卡萨山口与罗马式石教堂深度漫游）",
+    "capitalZh": "安道尔城",
+    "capitalEn": "Andorra la Vella",
+    "lat": 42.5063,
+    "lng": 1.5218,
+    "visaForChinaPassport": {
+      "type": "贴纸签",
+      "summary": "安道尔本身无独立签证，但必须持两次或多次有效申根签证（因需出申根再返西/法，单次申根无法再次入境西法！）。"
+    },
+    "wuhanAccess": {
+      "intro": "先从武汉转机飞往巴塞罗那或图卢兹，再搭直达大巴3小时入山。",
+      "details": "武汉经京沪或迪拜/多哈飞巴塞罗那BCN（约14-18小时），机场及市区有高频直达巴士往返安道尔城。",
+      "flightHours": "约17-21小时",
+      "roundTripRmbRange": [
+        4600,
+        8200
+      ],
+      "transferHubs": [
+        "巴塞罗那",
+        "图卢兹"
+      ]
+    },
+    "bestSeason": "12-3月(滑雪) / 6-9月(徒步)",
+    "avgDailyBudgetRmb": 520
+  },
+  {
+    "worker": "europe-west-north",
+    "slug": "li-vaduz-malbun-alpine-trail",
+    "countryIso2": "LI",
+    "countryNameZh": "列支敦士登",
+    "countryNameEn": "Liechtenstein",
+    "continent": "Europe",
+    "collection": "global_flagship",
+    "regionLabel": "列支敦士登邮票王国·阿尔卑斯鹰道与莱茵河谷",
+    "routeFocus": "核心7日（苏黎世火车接驳LIEmobil公交入国-瓦杜兹城堡盘山步道/国家邮票美术馆/旧莱茵木桥与王室葡萄园-特里森贝格瓦尔瑟高山木屋村）+ 延长8日（马尔邦高山避暑滑雪谷乘缆车走鹰隼步道-分段徒步75公里“列支敦士登之路”精华段串起11市镇与古腾堡古堡）",
+    "capitalZh": "瓦杜兹",
+    "capitalEn": "Vaduz",
+    "lat": 47.141,
+    "lng": 9.5209,
+    "visaForChinaPassport": {
+      "type": "贴纸签",
+      "summary": "属申根区，持有效申根签证即可从瑞士或奥地利乘LIEmobil公交直接进入。"
+    },
+    "wuhanAccess": {
+      "intro": "经苏黎世或维也纳转火车加公交2小时内即达瓦杜兹。",
+      "details": "武汉飞苏黎世ZRH（约13-17小时）后乘SBB火车至Sargans站再换乘LIEmobil 11路巴士半小时直抵瓦杜兹。",
+      "flightHours": "约15-19小时",
+      "roundTripRmbRange": [
+        4700,
+        8400
+      ],
+      "transferHubs": [
+        "苏黎世",
+        "维也纳",
+        "慕尼黑"
+      ]
+    },
+    "bestSeason": "5-9月",
+    "avgDailyBudgetRmb": 1050
+  },
+  {
+    "worker": "europe-west-north",
+    "slug": "mc-monaco-riviera-villages",
+    "countryIso2": "MC",
+    "countryNameZh": "摩纳哥",
+    "countryNameEn": "Monaco",
+    "continent": "Europe",
+    "collection": "global_flagship",
+    "regionLabel": "摩纳哥蔚蓝海岸袖珍公国与周边山海明珠",
+    "routeFocus": "核心7日（尼斯铁路公交直达，住宿善用邻城控费；摩纳哥岩亲王宫换岗/海洋博物馆/圣尼古拉大教堂-蒙特卡洛赌场花园/F1发卡弯与日本庭园）+ 延长8日（丰维耶玫瑰园与亲王老爷车馆-悬崖异域仙人掌园-无缝短途串游芒通柠檬城/埃兹鹰巢村/卡普费拉海岸步道）",
+    "capitalZh": "摩纳哥城",
+    "capitalEn": "Monaco",
+    "lat": 43.7384,
+    "lng": 7.4246,
+    "visaForChinaPassport": {
+      "type": "贴纸签",
+      "summary": "虽非独立欧盟国，但与申根区无缝连通，持任意有效申根签证即可从法国直接进入。"
+    },
+    "wuhanAccess": {
+      "intro": "飞法国尼斯后乘30分钟海景火车或大巴直达摩纳哥。",
+      "details": "武汉经巴黎、北京、上海或迪拜飞尼斯NCE（约14-18小时），换乘TER海景列车25分钟直达摩纳哥蒙特卡洛站。",
+      "flightHours": "约15-19小时",
+      "roundTripRmbRange": [
+        4700,
+        8300
+      ],
+      "transferHubs": [
+        "巴黎",
+        "尼斯",
+        "迪拜"
+      ]
+    },
+    "bestSeason": "4-6月 / 9-10月",
+    "avgDailyBudgetRmb": 1200
+  },
+  {
+    "worker": "europe-west-north",
+    "slug": "sm-guaita-titano-romagna-hills",
+    "countryIso2": "SM",
+    "countryNameZh": "圣马力诺",
+    "countryNameEn": "San Marino",
+    "continent": "Europe",
+    "collection": "global_flagship",
+    "regionLabel": "圣马力诺蒂塔诺山巅三塔共和国与亚平宁古城",
+    "routeFocus": "核心7日（里米尼直达大巴盘山登国-蒂塔诺山世界遗产瓜伊塔第一塔/切斯塔第二塔/蒙塔莱第三塔女巫岭步道-自由广场换岗与邮票钱币馆）+ 延长8日（博尔戈马焦雷缆车与中世纪九堡村落环形徒步-顺游周边圣莱奥悬崖堡、文艺复兴乌尔比诺古城与里米尼亚得里亚海岸）",
+    "capitalZh": "圣马力诺市",
+    "capitalEn": "San Marino",
+    "lat": 43.9424,
+    "lng": 12.4578,
+    "visaForChinaPassport": {
+      "type": "贴纸签",
+      "summary": "与意大利无缝衔接，无独立边检，持有效申根签证即可自由进入。"
+    },
+    "wuhanAccess": {
+      "intro": "先飞意大利博洛尼亚或罗马，再转火车至里米尼搭直达巴士上山。",
+      "details": "由里米尼Rimini火车站门口搭乘Bonelli国际接驳大巴约50分钟直达山城入口。",
+      "flightHours": "约15-20小时",
+      "roundTripRmbRange": [
+        4500,
+        7900
+      ],
+      "transferHubs": [
+        "罗马",
+        "博洛尼亚",
+        "米兰"
+      ]
+    },
+    "bestSeason": "4-6月 / 9-10月",
+    "avgDailyBudgetRmb": 480
+  },
+  {
+    "worker": "europe-west-north",
+    "slug": "va-vatican-museums-pilgrim-rome",
+    "countryIso2": "VA",
+    "countryNameZh": "梵蒂冈",
+    "countryNameEn": "Vatican City",
+    "continent": "Europe",
+    "collection": "global_flagship",
+    "regionLabel": "梵蒂冈城国艺术圣殿与罗马台伯河深度人文",
+    "routeFocus": "核心7日（深度聚焦梵蒂冈城国与教廷艺术：梵蒂冈博物馆拉斐尔画室与西斯廷天顶画、圣彼得大教堂米开朗基罗圣殇/登穹顶/地下教皇墓与瑞士卫队、梵蒂冈花园预约与圣天使堡秘密走廊）+ 延长8日（罗马教廷治外法权四大宗座圣殿、冈道尔夫堡教皇夏宫火山湖、特拉斯提弗列与奥斯提亚古港艺术慢旅）",
+    "capitalZh": "梵蒂冈城",
+    "capitalEn": "Vatican City",
+    "lat": 41.9022,
+    "lng": 12.4539,
+    "visaForChinaPassport": {
+      "type": "贴纸签",
+      "summary": "无独立边检与签证，持有效申根签证从罗马步行穿过圣彼得广场白线即入。"
+    },
+    "wuhanAccess": {
+      "intro": "随罗马行程直达，从武汉飞罗马FCO后乘地铁A线Ottaviano站即抵。",
+      "details": "与意大利完全一致，经京沪穗或迪拜/多哈飞罗马约13-17小时，梵蒂冈位于罗马市区内无需二次长途交通。",
+      "flightHours": "约13-17小时",
+      "roundTripRmbRange": [
+        4400,
+        7800
+      ],
+      "transferHubs": [
+        "罗马",
+        "上海浦东",
+        "北京首都"
+      ]
+    },
+    "bestSeason": "4-6月 / 9-10月",
+    "avgDailyBudgetRmb": 620
+  },
+  {
+    "worker": "europe-west-north",
+    "slug": "mt-valletta-mdina-gozo-comino",
+    "countryIso2": "MT",
+    "countryNameZh": "马耳他",
+    "countryNameEn": "Malta",
+    "continent": "Europe",
+    "collection": "global_flagship",
+    "regionLabel": "马耳他骑士团蜜色古城·蓝湖与戈佐巨石神庙",
+    "routeFocus": "核心7日（瓦莱塔世界遗产骑士团圣约翰大教堂/上下巴拉卡花园与三姐妹城传统摇橹船-姆迪纳寂静古城-马尔萨什洛克彩船渔市与蓝洞海蚀悬崖）+ 延长8日（哈扎伊姆五千年史前巨石神庙-早班船登科米诺岛蓝泻湖避人潮-戈佐岛维多利亚城堡/盐田/拉姆拉红沙滩与内陆海）",
+    "capitalZh": "瓦莱塔",
+    "capitalEn": "Valletta",
+    "lat": 35.8989,
+    "lng": 14.5146,
+    "visaForChinaPassport": {
+      "type": "贴纸签",
+      "summary": "属申根区，持有效申根签证即可从欧洲各地低价航空直飞入境。"
+    },
+    "wuhanAccess": {
+      "intro": "经罗马、法兰克福、伊斯坦布尔或迪拜转机飞往马耳他最方便。",
+      "details": "武汉经京沪或中东飞罗马FCO/伊斯坦布尔IST/法兰克福FRA后再转1.5-2.5小时短途航班抵MLA，全程约15-20小时。",
+      "flightHours": "约15-20小时",
+      "roundTripRmbRange": [
+        4800,
+        8600
+      ],
+      "transferHubs": [
+        "罗马",
+        "伊斯坦布尔",
+        "法兰克福",
+        "迪拜"
+      ]
+    },
+    "bestSeason": "4-6月 / 9-11月",
+    "avgDailyBudgetRmb": 490
+  },
+  {
+    "worker": "europe-east-balkans",
+    "slug": "cz-prague-ck-moravia-bohemia",
+    "countryIso2": "CZ",
+    "countryNameZh": "捷克",
+    "countryNameEn": "Czechia",
+    "continent": "Europe",
+    "collection": "budget_paradise",
+    "regionLabel": "捷克波希米亚童话古城与摩拉维亚酒乡",
+    "routeFocus": "核心7日（布拉格城堡/查理大桥晨雾/天文钟与伏尔塔瓦河-库特纳霍拉人骨教堂与圣芭芭拉教堂-捷克克鲁姆洛夫CK小镇红顶河湾）+ 延长8日（卡罗维发利温泉回廊-波希米亚瑞士天然砂岩石拱-布尔诺与莱德尼采世遗城堡酒庄-奥洛穆茨巴洛克之城）",
+    "capitalZh": "布拉格",
+    "capitalEn": "Prague",
+    "lat": 50.0755,
+    "lng": 14.4378,
+    "visaForChinaPassport": {
+      "type": "贴纸签",
+      "summary": "属申根区，需提前办理捷克申根签或凭其他申根国签发的有效签证入境。"
+    },
+    "wuhanAccess": {
+      "intro": "经北京、迪拜、多哈或法兰克福/维也纳转机至布拉格最为方便。",
+      "details": "海南航空/国航及阿联酋/卡塔尔航空衔接布拉格PRG约13-17小时；也可先飞维也纳再乘4小时舒适火车直达。",
+      "flightHours": "约13-17小时",
+      "roundTripRmbRange": [
+        4300,
+        7600
+      ],
+      "transferHubs": [
+        "北京首都",
+        "维也纳",
+        "法兰克福",
+        "迪拜"
+      ]
+    },
+    "bestSeason": "5-6月 / 9-10月",
+    "avgDailyBudgetRmb": 420
+  },
+  {
+    "worker": "europe-east-balkans",
+    "slug": "pl-krakow-zakopane-warsaw-gdansk",
+    "countryIso2": "PL",
+    "countryNameZh": "波兰",
+    "countryNameEn": "Poland",
+    "continent": "Europe",
+    "collection": "budget_paradise",
+    "regionLabel": "波兰皇城克拉科夫·塔特拉雪山与琥珀海港",
+    "routeFocus": "核心7日（华沙重生老城/肖邦公园与牛奶吧-克拉科夫瓦维尔城堡/维利奇卡地下盐矿教堂/奥斯威辛纪念馆-扎科帕内塔特拉山海洋之眼徒步）+ 延长8日（弗罗茨瓦夫寻百尊小矮人彩城-托伦哥白尼红砖古城-马尔堡世界最大砖堡与格但斯克琥珀海港）",
+    "capitalZh": "华沙",
+    "capitalEn": "Warsaw",
+    "lat": 52.2297,
+    "lng": 21.0122,
+    "visaForChinaPassport": {
+      "type": "贴纸签",
+      "summary": "属申根区，需提前办理波兰申根签或持其他申根国有效签证入境。"
+    },
+    "wuhanAccess": {
+      "intro": "经北京、上海、法兰克福或伊斯坦布尔转机抵达华沙。",
+      "details": "国航/波兰航空等有北京至华沙WAW航线，亦可经慕尼黑/法兰克福/迪拜转机，全程约13-17小时。",
+      "flightHours": "约13-17小时",
+      "roundTripRmbRange": [
+        4200,
+        7400
+      ],
+      "transferHubs": [
+        "北京首都",
+        "法兰克福",
+        "伊斯坦布尔"
+      ]
+    },
+    "bestSeason": "5-9月",
+    "avgDailyBudgetRmb": 340
+  },
+  {
+    "worker": "europe-east-balkans",
+    "slug": "hu-budapest-danube-balaton-tokaj",
+    "countryIso2": "HU",
+    "countryNameZh": "匈牙利",
+    "countryNameEn": "Hungary",
+    "continent": "Europe",
+    "collection": "budget_paradise",
+    "regionLabel": "匈牙利多瑙明珠布达佩斯·温泉与托卡伊酒乡",
+    "routeFocus": "核心7日（布达佩斯国会大厦夜景/渔人堡/塞切尼百年温泉/废墟酒吧与中央大市场-多瑙河湾圣安德烈艺术镇/维谢格拉德要塞/埃斯泰尔戈姆大教堂）+ 延长8日（巴拉顿湖蒂豪尼薰衣草半岛与黑维兹天然温泉湖-佩奇彩陶老城-埃格尔公牛血酒窖与托卡伊世界遗产贵腐酒乡）",
+    "capitalZh": "布达佩斯",
+    "capitalEn": "Budapest",
+    "lat": 47.4979,
+    "lng": 19.0402,
+    "visaForChinaPassport": {
+      "type": "贴纸签",
+      "summary": "属申根区，需提前申请匈牙利申根签（VFS受理）或持有效申根签入境。"
+    },
+    "wuhanAccess": {
+      "intro": "经北京、上海、广州或中东转机直飞布达佩斯最便捷。",
+      "details": "国航、东航、南航均开设京沪穗至布达佩斯BUD航线（如上海浦东/北京/广州/西安等），总时长约13-16小时，机票经常有高性价比促销。",
+      "flightHours": "约13-16小时",
+      "roundTripRmbRange": [
+        4000,
+        7200
+      ],
+      "transferHubs": [
+        "北京首都",
+        "上海浦东",
+        "广州白云"
+      ]
+    },
+    "bestSeason": "4-6月 / 9-10月",
+    "avgDailyBudgetRmb": 390
+  },
+  {
+    "worker": "europe-east-balkans",
+    "slug": "sk-bratislava-high-tatras-spis",
+    "countryIso2": "SK",
+    "countryNameZh": "斯洛伐克",
+    "countryNameEn": "Slovakia",
+    "continent": "Europe",
+    "collection": "budget_paradise",
+    "regionLabel": "斯洛伐克高塔特拉高山湖与中世纪古堡纵贯",
+    "routeFocus": "核心7日（布拉迪斯拉发多瑙河老城/蓝教堂/德温悬崖古堡-班斯卡什佳夫尼察银矿世遗山城-弗尔科利内茨彩木屋村与博伊尼采童话城堡）+ 延长8日（高塔特拉山斯特尔布斯凯高山湖与洛姆尼茨基雪峰缆车-斯洛伐克天堂铁梯瀑布峡谷-中欧最大斯皮什城堡与科希策老城）",
+    "capitalZh": "布拉迪斯拉发",
+    "capitalEn": "Bratislava",
+    "lat": 48.1486,
+    "lng": 17.1077,
+    "visaForChinaPassport": {
+      "type": "贴纸签",
+      "summary": "属申根区，持任意有效申根签证即可从维也纳或布达佩斯轻松乘车/游船进入。"
+    },
+    "wuhanAccess": {
+      "intro": "飞维也纳后乘1小时大巴或火车直达布拉迪斯拉发最便捷。",
+      "details": "武汉经京沪或迪拜/多哈飞维也纳VIE（约13-16小时），机场门口就有每半小时一班的跨国大巴直达市区。",
+      "flightHours": "约14-18小时",
+      "roundTripRmbRange": [
+        4500,
+        7900
+      ],
+      "transferHubs": [
+        "维也纳",
+        "布达佩斯",
+        "北京首都"
+      ]
+    },
+    "bestSeason": "5-9月",
+    "avgDailyBudgetRmb": 340
+  },
+  {
+    "worker": "europe-east-balkans",
+    "slug": "si-ljubljana-bled-soca-piran",
+    "countryIso2": "SI",
+    "countryNameZh": "斯洛文尼亚",
+    "countryNameEn": "Slovenia",
+    "continent": "Europe",
+    "collection": "budget_paradise",
+    "regionLabel": "斯洛文尼亚布莱德湖·翡翠索查河与皮兰海岸",
+    "routeFocus": "核心7日（卢布尔雅那龙桥城堡-布莱德湖心钟楼与温特加翡翠木栈峡谷-博希尼冰川湖与沃格尔山缆车-什科茨扬世界遗产地下大峡谷溶洞）+ 延长8日（特里格拉夫国家公园索查翡翠河谷与维尔希奇山口-普利雅玛洞穴古堡-亚得里亚海皮兰威尼斯红顶半岛与马里博尔千年老藤酒庄）",
+    "capitalZh": "卢布尔雅那",
+    "capitalEn": "Ljubljana",
+    "lat": 46.0569,
+    "lng": 14.5058,
+    "visaForChinaPassport": {
+      "type": "贴纸签",
+      "summary": "属申根区，持任意有效申根签证即可从意大利威尼斯/奥地利/克罗地亚顺路进入。"
+    },
+    "wuhanAccess": {
+      "intro": "经维也纳、法兰克福或伊斯坦布尔转机至卢布尔雅那，或飞威尼斯陆路直达。",
+      "details": "通常先飞威尼斯VCE、维也纳VIE或萨格勒布ZAG（约13-16小时），再乘2-3小时巴士或自驾进境，比直飞卢布尔雅那选择更多、价格更省。",
+      "flightHours": "约15-19小时",
+      "roundTripRmbRange": [
+        4600,
+        8000
+      ],
+      "transferHubs": [
+        "威尼斯",
+        "维也纳",
+        "伊斯坦布尔",
+        "法兰克福"
+      ]
+    },
+    "bestSeason": "5-6月 / 9-10月",
+    "avgDailyBudgetRmb": 480
+  },
+  {
+    "worker": "europe-east-balkans",
+    "slug": "hr-zagreb-plitvice-split-dubrovnik",
+    "countryIso2": "HR",
+    "countryNameZh": "克罗地亚",
+    "countryNameEn": "Croatia",
+    "continent": "Europe",
+    "collection": "global_flagship",
+    "regionLabel": "克罗地亚十六湖翡翠瀑布与达尔马提亚古城海岛",
+    "routeFocus": "核心7日（萨格勒布老城/失恋博物馆-普利特维采十六湖世界遗产翡翠瀑布-扎达尔海风琴日落-斯普利特戴克里先皇宫与特罗吉尔石城）+ 延长8日（渡轮跳岛赫瓦尔与科尔丘拉古城-杜布罗夫尼克君临城墙与洛克鲁姆岛-伊斯特拉半岛罗维尼海湾与普拉古罗马竞技场）",
+    "capitalZh": "萨格勒布",
+    "capitalEn": "Zagreb",
+    "lat": 45.815,
+    "lng": 15.9819,
+    "visaForChinaPassport": {
+      "type": "贴纸签",
+      "summary": "已正式加入申根区（2023年起），持有效申根签证即可自由通行，无须单独另办。"
+    },
+    "wuhanAccess": {
+      "intro": "经北京、上海、维也纳、法兰克福或伊斯坦布尔转机赴萨格勒布/杜布罗夫尼克。",
+      "details": "可乘航司联程至ZAG、SPU或DBV，或飞维也纳/布达佩斯后乘大巴入境，全程约14-18小时。",
+      "flightHours": "约14-18小时",
+      "roundTripRmbRange": [
+        4700,
+        8200
+      ],
+      "transferHubs": [
+        "伊斯坦布尔",
+        "维也纳",
+        "法兰克福",
+        "多哈"
+      ]
+    },
+    "bestSeason": "5-6月 / 9-10月",
+    "avgDailyBudgetRmb": 560
+  },
+  {
+    "worker": "europe-east-balkans",
+    "slug": "ba-sarajevo-mostar-jajce-una",
+    "countryIso2": "BA",
+    "countryNameZh": "波黑",
+    "countryNameEn": "Bosnia and Herzegovina",
+    "continent": "Europe",
+    "collection": "budget_paradise",
+    "regionLabel": "波黑免签东西文明交汇·莫斯塔尔古桥与翡翠峡谷",
+    "routeFocus": "核心7日（全境专注波黑深度免签体验：萨拉热窝拉丁桥/巴什察尔希亚铜器街/缆车与黄堡日落-乘最美峡谷列车抵莫斯塔尔世遗古桥/布拉加伊悬崖修道院与克拉维采瀑布）+ 延长8日（特雷比涅古桥酒乡-波奇泰利石城-亚伊采城中大瀑布与水车-特拉夫尼克古堡与乌纳国家公园翡翠飞瀑）",
+    "capitalZh": "萨拉热窝",
+    "capitalEn": "Sarajevo",
+    "lat": 43.8563,
+    "lng": 18.4131,
+    "visaForChinaPassport": {
+      "type": "免签",
+      "summary": "中波互免普通护照签证！每180天内累计可免签停留不超过90天。"
+    },
+    "wuhanAccess": {
+      "intro": "经伊斯坦布尔、迪拜或先飞免签贝尔格莱德再转机/大巴直达萨拉热窝。",
+      "details": "土航经伊斯坦布尔飞萨拉热窝SJJ最顺畅，亦可从贝尔格莱德乘约7小时风景山路大巴入境，总飞行约14-18小时。",
+      "flightHours": "约14-18小时",
+      "roundTripRmbRange": [
+        4500,
+        7900
+      ],
+      "transferHubs": [
+        "伊斯坦布尔",
+        "贝尔格莱德",
+        "维也纳",
+        "迪拜"
+      ]
+    },
+    "bestSeason": "5-6月 / 9-10月",
+    "avgDailyBudgetRmb": 260
+  },
+  {
+    "worker": "europe-east-balkans",
+    "slug": "me-kotor-durmitor-skadar-budva",
+    "countryIso2": "ME",
+    "countryNameZh": "黑山",
+    "countryNameEn": "Montenegro",
+    "continent": "Europe",
+    "collection": "budget_paradise",
+    "regionLabel": "黑山南欧最美科托尔峡湾与杜米托尔雪山",
+    "routeFocus": "核心7日（专注黑山全境深度：科托尔世界遗产古城登千级城墙-佩拉斯特湖心双岛-洛夫琴山25道发卡弯与采蒂涅旧都-布德瓦老城与圣斯特凡岛）+ 延长8日（斯库台湖马蹄湾泛舟观鸟-奥斯特罗格悬崖白修道院-杜米托尔国家公园黑湖/塔拉河大峡谷桥与普罗克莱蒂耶秘境山谷）",
+    "capitalZh": "波德戈里察",
+    "capitalEn": "Podgorica",
+    "lat": 42.4304,
+    "lng": 19.2594,
+    "visaForChinaPassport": {
+      "type": "贴纸签",
+      "summary": "个人自由行须提前办理黑山签证（持有效多次美签/英签/申根签或居留通常可享短期豁免；2026年底政策随欧盟入盟收紧，出发前务必复核领馆最新公告）。"
+    },
+    "wuhanAccess": {
+      "intro": "经伊斯坦布尔、维也纳或贝尔格莱德转机飞波德戈里察/蒂瓦特。",
+      "details": "先飞贝尔格莱德或伊斯坦布尔再接约1小时短途航班，也可由克罗地亚杜布罗夫尼克自驾/巴士1.5小时跨关抵达，总耗时约14-19小时。",
+      "flightHours": "约14-19小时",
+      "roundTripRmbRange": [
+        4600,
+        8200
+      ],
+      "transferHubs": [
+        "伊斯坦布尔",
+        "贝尔格莱德",
+        "杜布罗夫尼克"
+      ]
+    },
+    "bestSeason": "5-6月 / 9-10月",
+    "avgDailyBudgetRmb": 360
+  },
+  {
+    "worker": "europe-east-balkans",
+    "slug": "mk-skopje-ohrid-matka-bitola",
+    "countryIso2": "MK",
+    "countryNameZh": "北马其顿",
+    "countryNameEn": "North Macedonia",
+    "continent": "Europe",
+    "collection": "budget_paradise",
+    "regionLabel": "北马其顿奥赫里德古湖修道院与马特卡峡谷",
+    "routeFocus": "核心7日（斯科普里石桥老巴扎/要塞与千禧十字缆车-马特卡翡翠峡谷划舟探弗雷洛溶洞-泰托沃彩绘清真寺-马夫罗沃水下圣尼古拉教堂）+ 延长8日（奥赫里德世界双遗古湖卡内奥悬崖教堂/圣瑙姆清泉修道院与古剧场-比托拉老街与佩利斯特山-普里莱普巨岩古堡与蒂克韦什酒乡）",
+    "capitalZh": "斯科普里",
+    "capitalEn": "Skopje",
+    "lat": 41.9981,
+    "lng": 21.4254,
+    "visaForChinaPassport": {
+      "type": "贴纸签",
+      "summary": "个人需提前办理签证；持有效多次申根、美、英、加签证通常可短期免签停留（单次≤15天），务必行前核验最新规定。"
+    },
+    "wuhanAccess": {
+      "intro": "经伊斯坦布尔、维也纳或贝尔格莱德转机飞抵斯科普里。",
+      "details": "土航经伊斯坦布尔航线最稳定，亦可从阿尔巴尼亚地拉那或塞尔维亚贝尔格莱德陆路大巴进入，总耗时约14-19小时。",
+      "flightHours": "约14-19小时",
+      "roundTripRmbRange": [
+        4600,
+        8200
+      ],
+      "transferHubs": [
+        "伊斯坦布尔",
+        "贝尔格莱德",
+        "维也纳"
+      ]
+    },
+    "bestSeason": "5-6月 / 9-10月",
+    "avgDailyBudgetRmb": 240
+  },
+  {
+    "worker": "europe-east-balkans",
+    "slug": "bg-sofia-rila-plovdiv-veliko-tarnovo",
+    "countryIso2": "BG",
+    "countryNameZh": "保加利亚",
+    "countryNameEn": "Bulgaria",
+    "continent": "Europe",
+    "collection": "budget_paradise",
+    "regionLabel": "保加利亚里拉修道院·玫瑰谷与黑海古镇",
+    "routeFocus": "核心7日（索非亚涅夫斯基大教堂与维托沙山-世界遗产里拉彩绘修道院与里拉七高山湖徒步-普罗夫迪夫六千年古城与罗马剧场）+ 延长8日（卡赞勒克玫瑰谷与希普卡山口-大特尔诺沃山城要塞与巴尔干古村-内塞伯尔黑海半岛古城与贝洛格拉奇克奇石要塞）",
+    "capitalZh": "索非亚",
+    "capitalEn": "Sofia",
+    "lat": 42.6977,
+    "lng": 23.3219,
+    "visaForChinaPassport": {
+      "type": "贴纸签",
+      "summary": "已加入申根区（含空海及陆路全面通行），持任意有效申根签证即可进入。"
+    },
+    "wuhanAccess": {
+      "intro": "经伊斯坦布尔、多哈、迪拜或欧洲枢纽转机前往索非亚。",
+      "details": "土航与汉莎/奥地利航空衔接索非亚SOF最便捷，总耗时约14-18小时。",
+      "flightHours": "约14-18小时",
+      "roundTripRmbRange": [
+        4500,
+        7900
+      ],
+      "transferHubs": [
+        "伊斯坦布尔",
+        "多哈",
+        "法兰克福",
+        "维也纳"
+      ]
+    },
+    "bestSeason": "5-6月(玫瑰季) / 9-10月",
+    "avgDailyBudgetRmb": 260
+  },
+  {
+    "worker": "europe-east-balkans",
+    "slug": "ro-transylvania-bucharest-maramures",
+    "countryIso2": "RO",
+    "countryNameZh": "罗马尼亚",
+    "countryNameEn": "Romania",
+    "continent": "Europe",
+    "collection": "budget_paradise",
+    "regionLabel": "罗马尼亚特兰西瓦尼亚城堡·锡吉什瓦拉与彩绘修道院",
+    "routeFocus": "核心7日（布加勒斯特老城与议会宫-锡纳亚佩莱什王宫与布兰吸血鬼堡-布拉索夫黑教堂-世界遗产锡吉什瓦拉中世纪彩城与锡比乌眼睛屋顶）+ 延长8日（图尔达赛博地下盐矿-穿越特兰斯法格拉桑盘山天路-布科维纳外墙湿壁画修道院-马拉穆列什木教堂与欢乐墓园）",
+    "capitalZh": "布加勒斯特",
+    "capitalEn": "Bucharest",
+    "lat": 44.4268,
+    "lng": 26.1025,
+    "visaForChinaPassport": {
+      "type": "贴纸签",
+      "summary": "已加入申根区，持任意有效申根签证即可入境畅行。"
+    },
+    "wuhanAccess": {
+      "intro": "经伊斯坦布尔、多哈或欧洲枢纽转机前往布加勒斯特。",
+      "details": "可经伊斯坦布尔IST、法兰克福FRA、慕尼黑MUC或多哈DOH衔接布加勒斯特OTP，全程约14-18小时。",
+      "flightHours": "约14-18小时",
+      "roundTripRmbRange": [
+        4500,
+        7900
+      ],
+      "transferHubs": [
+        "伊斯坦布尔",
+        "多哈",
+        "法兰克福",
+        "巴黎"
+      ]
+    },
+    "bestSeason": "6-10月",
+    "avgDailyBudgetRmb": 290
+  },
+  {
+    "worker": "europe-east-balkans",
+    "slug": "ee-tallinn-lahemaa-tartu-saaremaa",
+    "countryIso2": "EE",
+    "countryNameZh": "爱沙尼亚",
+    "countryNameEn": "Estonia",
+    "continent": "Europe",
+    "collection": "budget_paradise",
+    "regionLabel": "爱沙尼亚中世纪塔林·沼泽栈道与萨雷马风车岛",
+    "routeFocus": "核心7日（塔林世界遗产红顶老城/托姆比亚观景台/特利斯基维创意街区-拉赫马国家公园维鲁高位沼泽木栈道与百年庄园-帕尔努波罗的海松林白滩）+ 延长8日（渡轮赴萨雷马岛库雷萨雷古堡/安格拉风车与陨石坑湖-塔尔图百年大学城-佩普西湖洋葱古村落）",
+    "capitalZh": "塔林",
+    "capitalEn": "Tallinn",
+    "lat": 59.437,
+    "lng": 24.7536,
+    "visaForChinaPassport": {
+      "type": "贴纸签",
+      "summary": "属申根区，持任意有效申根签证即可从赫尔辛基乘渡轮或航空直达。"
+    },
+    "wuhanAccess": {
+      "intro": "先飞芬兰赫尔辛基，再乘2小时跨海游轮或短途航班抵达塔林最省力。",
+      "details": "武汉经京沪港飞赫尔辛基HEL（约13-16小时），码头乘Tallink/Viking Line渡轮即可横渡芬兰湾入塔林。",
+      "flightHours": "约15-19小时",
+      "roundTripRmbRange": [
+        4800,
+        8600
+      ],
+      "transferHubs": [
+        "赫尔辛基",
+        "斯德哥尔摩",
+        "法兰克福"
+      ]
+    },
+    "bestSeason": "5-9月",
+    "avgDailyBudgetRmb": 450
+  },
+  {
+    "worker": "europe-east-balkans",
+    "slug": "lv-riga-sigulda-rundale-kuldiga",
+    "countryIso2": "LV",
+    "countryNameZh": "拉脱维亚",
+    "countryNameEn": "Latvia",
+    "continent": "Europe",
+    "collection": "budget_paradise",
+    "regionLabel": "拉脱维亚里加新艺术之都·高亚城堡谷与欧洲最宽瀑布",
+    "routeFocus": "核心7日（里加汉萨老城/阿尔伯特街新艺术建筑群/飞艇棚中央市场-尤尔马拉白沙滩木别墅-高亚国家公园锡古尔达缆车与采西斯中世纪城堡）+ 延长8日（伦达莱巴洛克黄金夏宫-库尔迪加欧洲最宽天然瀑布与红砖桥-科尔卡双海交汇角与利耶帕亚波罗的海旧炮台）",
+    "capitalZh": "里加",
+    "capitalEn": "Riga",
+    "lat": 56.9496,
+    "lng": 24.1052,
+    "visaForChinaPassport": {
+      "type": "贴纸签",
+      "summary": "属申根区，持任意有效申根签证即可入境。"
+    },
+    "wuhanAccess": {
+      "intro": "经赫尔辛基、法兰克福、伊斯坦布尔或北京转机抵达里加。",
+      "details": "可经HEL/FRA/IST接波罗的海航空赴里加RIX，或与塔林、维尔纽斯之间搭Lux Express豪华巴士（约4小时）。",
+      "flightHours": "约14-19小时",
+      "roundTripRmbRange": [
+        4800,
+        8600
+      ],
+      "transferHubs": [
+        "赫尔辛基",
+        "法兰克福",
+        "伊斯坦布尔"
+      ]
+    },
+    "bestSeason": "5-9月 / 10月初(赏秋)",
+    "avgDailyBudgetRmb": 380
+  },
+  {
+    "worker": "europe-east-balkans",
+    "slug": "lt-vilnius-trakai-curonian-spit",
+    "countryIso2": "LT",
+    "countryNameZh": "立陶宛",
+    "countryNameEn": "Lithuania",
+    "continent": "Europe",
+    "collection": "budget_paradise",
+    "regionLabel": "立陶宛巴洛克维尔纽斯·湖中红堡与库尔斯沙嘴",
+    "routeFocus": "核心7日（维尔纽斯巴洛克老城/乌祖皮斯艺术区/格季米纳斯塔-特拉凯湖心红砖水堡-考纳斯现代主义双河老城与帕扎伊斯利斯修道院）+ 延长8日（希奥利艾十万十字架山-克莱佩达乘渡轮登世界遗产库尔斯沙嘴尼达大沙丘与女巫木雕山-德鲁斯基宁凯松林温泉）",
+    "capitalZh": "维尔纽斯",
+    "capitalEn": "Vilnius",
+    "lat": 54.6872,
+    "lng": 25.2797,
+    "visaForChinaPassport": {
+      "type": "贴纸签",
+      "summary": "属申根区，持其他申根国签发的有效签证即可轻松陆路或航空进入。"
+    },
+    "wuhanAccess": {
+      "intro": "经赫尔辛基、法兰克福、华沙或伊斯坦布尔转机赴维尔纽斯。",
+      "details": "也可飞华沙或里加后乘Lux Express跨国巴士抵达维尔纽斯，全程飞行含转机约14-19小时。",
+      "flightHours": "约14-19小时",
+      "roundTripRmbRange": [
+        4800,
+        8600
+      ],
+      "transferHubs": [
+        "华沙",
+        "赫尔辛基",
+        "法兰克福",
+        "伊斯坦布尔"
+      ]
+    },
+    "bestSeason": "5-9月",
+    "avgDailyBudgetRmb": 360
+  },
+  {
+    "worker": "europe-east-balkans",
+    "slug": "md-chisinau-orheiul-vechi-cricova",
+    "countryIso2": "MD",
+    "countryNameZh": "摩尔多瓦",
+    "countryNameEn": "Moldova",
+    "continent": "Europe",
+    "collection": "budget_paradise",
+    "regionLabel": "摩尔多瓦地下酒城·悬崖修道院与德涅斯特风情",
+    "routeFocus": "核心7日（基希讷乌凯旋门与中央集市-克里科瓦120公里地下汽车通行葡萄酒城-旧奥尔海伊河湾悬崖洞穴修道院与布图切尼农庄）+ 延长8日（吉尼斯世界最大酒窖米列什蒂米奇-索罗卡中世纪圆堡与茨波瓦峡谷瀑布-普尔卡里名庄与蒂拉斯波尔苏联时光胶囊日游）",
+    "capitalZh": "基希讷乌",
+    "capitalEn": "Chisinau",
+    "lat": 47.0105,
+    "lng": 28.8638,
+    "visaForChinaPassport": {
+      "type": "电子签",
+      "summary": "可提前在线申请摩尔多瓦eVisa；持有效多次申根签证或欧美居留者亦可按规定免签进入，行前务必复核。"
+    },
+    "wuhanAccess": {
+      "intro": "经伊斯坦布尔、维也纳或罗马尼亚布加勒斯特转机抵达基希讷乌。",
+      "details": "武汉经伊斯坦布尔转机赴基希讷乌RMO最稳定，全程约15-20小时；也可从罗马尼亚雅西陆路巴士入境。",
+      "flightHours": "约15-20小时",
+      "roundTripRmbRange": [
+        4900,
+        8800
+      ],
+      "transferHubs": [
+        "伊斯坦布尔",
+        "维也纳",
+        "布加勒斯特"
+      ]
+    },
+    "bestSeason": "5-6月 / 9-10月",
+    "avgDailyBudgetRmb": 230
+  },
+  {
+    "worker": "europe-east-balkans",
+    "slug": "ua-kyiv-lviv-carpathians-reference",
+    "countryIso2": "UA",
+    "countryNameZh": "乌克兰",
+    "countryNameEn": "Ukraine",
+    "continent": "Europe",
+    "collection": "budget_paradise",
+    "regionLabel": "乌克兰金顶基辅·利沃夫咖啡老城与喀尔巴阡文化志（高安全风险预警）",
+    "routeFocus": "核心7日（严格前置外交部战时安全提醒与暂勿前往警告；地理人文志梳理基辅圣索菲亚金顶大教堂/佩乔尔斯克洞窟修道院/安德烈斜坡-利沃夫世界遗产咖啡与歌剧老城）+ 延长8日（喀尔巴阡山木教堂与雅列姆切峡谷-卡缅涅茨峡谷堡垒-切尔诺夫策世遗大学与敖德萨黑海阶梯文化档案）",
+    "capitalZh": "基辅",
+    "capitalEn": "Kyiv",
+    "lat": 50.4501,
+    "lng": 30.5234,
+    "visaForChinaPassport": {
+      "type": "电子签",
+      "summary": "此前开放电子签与团队免签政策，但受战争局势影响签证与口岸开放高度受限，目前常规赴乌旅游暂不建议。"
+    },
+    "wuhanAccess": {
+      "intro": "民航领空关闭，目前无常规直飞或中转民航航班，仅供未来恢复参考。",
+      "details": "往常经北京/伊斯坦布尔/华沙转机至基辅KBP（约14-18小时）；当前仅可通过波兰/摩尔多瓦等陆路口岸进出且风险极高，非必要切勿前往。",
+      "flightHours": "民航停飞（往常约14-18小时）",
+      "roundTripRmbRange": [
+        4800,
+        8800
+      ],
+      "transferHubs": [
+        "华沙(陆路停运预警)",
+        "伊斯坦布尔"
+      ]
+    },
+    "bestSeason": "暂不建议前往（和平期5-9月最佳）",
+    "avgDailyBudgetRmb": 260
+  },
+  {
+    "worker": "europe-east-balkans",
+    "slug": "by-minsk-mir-nesvizh-brest",
+    "countryIso2": "BY",
+    "countryNameZh": "白俄罗斯",
+    "countryNameEn": "Belarus",
+    "continent": "Europe",
+    "collection": "budget_paradise",
+    "regionLabel": "白俄罗斯免签古堡·欧洲野牛森林与明斯克",
+    "routeFocus": "核心7日（明斯克胜利广场/泪岛/国家图书馆钻石大厦与杜杜特基民俗庄园-世界遗产米尔湖畔红白古堡-涅斯维日拉济维乌王宫花园）+ 延长8日（布列斯特英雄要塞与街灯点亮仪式-别洛韦日世界遗产原始森林寻欧洲野牛-格罗德诺欧洲老城与维捷布斯克夏加尔故乡）",
+    "capitalZh": "明斯克",
+    "capitalEn": "Minsk",
+    "lat": 53.9006,
+    "lng": 27.559,
+    "visaForChinaPassport": {
+      "type": "免签",
+      "summary": "中白互免普通护照签证！单次停留不超过30天，一年内累计不超过90天。"
+    },
+    "wuhanAccess": {
+      "intro": "经北京直飞明斯克或先乘武汉直飞莫斯科再转短途航班/夜火车。",
+      "details": "国航有北京—明斯克MSQ航线，也可经武汉直飞莫斯科后转俄航/白俄航约1.5小时或卧铺列车前往，全程约13-17小时。",
+      "flightHours": "约13-17小时",
+      "roundTripRmbRange": [
+        4200,
+        7400
+      ],
+      "transferHubs": [
+        "北京首都",
+        "莫斯科",
+        "伊斯坦布尔"
+      ]
+    },
+    "bestSeason": "5-9月",
+    "avgDailyBudgetRmb": 260
+  },
+  {
+    "worker": "europe-east-balkans",
+    "slug": "ru-moscow-stpetersburg-goldenring-baikal",
+    "countryIso2": "RU",
+    "countryNameZh": "俄罗斯",
+    "countryNameEn": "Russia",
+    "continent": "Europe",
+    "collection": "budget_paradise",
+    "regionLabel": "俄罗斯双都艺术殿堂·金环古镇与贝加尔湖纵贯",
+    "routeFocus": "核心7日（莫斯科红场克里姆林宫/地下宫殿地铁/特列季亚科夫画廊-金环谢尔盖耶夫与苏兹达尔洋葱头古镇-游隼高铁赴圣彼得堡冬宫/夏宫/滴血大教堂）+ 延长8日（飞抵伊尔库茨克木刻花窗老城-利斯特维扬卡与奥利洪岛萨满岩南北线追蓝冰/草原-环湖观光小火车与乌兰乌德）",
+    "capitalZh": "莫斯科",
+    "capitalEn": "Moscow",
+    "lat": 55.7558,
+    "lng": 37.6173,
+    "visaForChinaPassport": {
+      "type": "免签",
+      "summary": "2025年12月起实施临时免签政策并已延长至2027年12月31日！中国普通护照可免签赴俄旅游/商务停留不超过30天（出发前请核验最新延长期限）。"
+    },
+    "wuhanAccess": {
+      "intro": "武汉天河机场直飞莫斯科谢列梅捷沃机场，中部最快捷洲际航线之一。",
+      "details": "南航执飞武汉WUH—莫斯科SVO直飞航班（约9小时），亦可经北京/上海/哈尔滨/成都中转至莫斯科或圣彼得堡，价格往往十分亲民。",
+      "flightHours": "约9小时(直飞) / 12-16小时(中转)",
+      "roundTripRmbRange": [
+        2800,
+        5600
+      ],
+      "transferHubs": [
+        "武汉直飞",
+        "北京首都",
+        "上海浦东",
+        "哈尔滨"
+      ]
+    },
+    "bestSeason": "6-9月(金秋白夜) / 1-3月(蓝冰极光)",
+    "avgDailyBudgetRmb": 420
+  },
+  {
+    "worker": "americas-central-north",
+    "slug": "gl-ilulissat-nuuk-south-fjords",
+    "countryIso2": "GL",
+    "countryNameZh": "格陵兰",
+    "countryNameEn": "Greenland",
+    "continent": "North America",
+    "collection": "global_flagship",
+    "regionLabel": "格陵兰巨型冰山峡湾·伊卢利萨特与努克北极圈",
+    "routeFocus": "核心7日（经丹麦/冰岛飞抵伊卢利萨特世界遗产冰峡湾-木栈道与帆船近绕巨型冰山-埃琪冰川冰崩观景与奥卡特苏特因纽特彩屋渔村）+ 延长8日（西西缪特极圈苔原-首都努克峡湾观鲸与因纽特木乃伊馆-南格陵兰维京绿谷与纳尔萨苏阿克冰盖徒步）",
+    "capitalZh": "努克",
+    "capitalEn": "Nuuk",
+    "lat": 64.1814,
+    "lng": -51.6941,
+    "visaForChinaPassport": {
+      "type": "贴纸签",
+      "summary": "不在申根区内！必须向丹麦使领馆申请明确加注“Valid for Greenland”的特别贴纸签，普通申根签无效。"
+    },
+    "wuhanAccess": {
+      "intro": "经哥本哈根或冰岛雷克雅未克转机直抵努克或伊卢利萨特。",
+      "details": "武汉经京沪或香港飞哥本哈根CPH（约13-17小时），再换乘格陵兰航空飞往努克GOH或坎格鲁斯瓦克/伊卢利萨特JAV，全程常超22-28小时。",
+      "flightHours": "约22-28小时",
+      "roundTripRmbRange": [
+        11000,
+        21000
+      ],
+      "transferHubs": [
+        "哥本哈根",
+        "雷克雅未克"
+      ]
+    },
+    "bestSeason": "6-8月(冰山午夜日) / 2-3月(极光犬拉雪橇)",
+    "avgDailyBudgetRmb": 1950
+  },
+  {
+    "worker": "americas-central-north",
+    "slug": "bm-hamilton-stgeorge-pink-beaches",
+    "countryIso2": "BM",
+    "countryNameZh": "百慕大",
+    "countryNameEn": "Bermuda",
+    "continent": "North America",
+    "collection": "global_flagship",
+    "regionLabel": "百慕大粉红沙滩·圣乔治世遗古镇与水晶溶洞",
+    "routeFocus": "核心7日（汉密尔顿粉彩港城与海上渡轮网-马蹄湾粉红沙滩与南岸连环隐秘海湾步道-吉布斯山铸铁灯塔与水晶奇幻蓝池钟乳洞）+ 延长8日（圣乔治世界遗产四百年英伦古镇与未完成教堂-皇家海军造船厂海豚堡-蓝洞保护区浮潜与百慕大旧铁路海景步道骑行）",
+    "capitalZh": "汉密尔顿",
+    "capitalEn": "Hamilton",
+    "lat": 32.2949,
+    "lng": -64.7814,
+    "visaForChinaPassport": {
+      "type": "贴纸签",
+      "summary": "持有效多次美国、加拿大或英国签证（入境后剩余有效期≥45天）可免签进入百慕大停留；否则需提前申请英国海外领地百慕大签证。"
+    },
+    "wuhanAccess": {
+      "intro": "经纽约、波士顿、多伦多或伦敦转机直抵百慕大国际机场。",
+      "details": "从美东纽约/波士顿飞百慕大BDA仅约2小时，亦可乘武汉直飞伦敦转英航航班，总耗时约20-26小时。",
+      "flightHours": "约20-26小时",
+      "roundTripRmbRange": [
+        9500,
+        17500
+      ],
+      "transferHubs": [
+        "纽约",
+        "多伦多",
+        "伦敦"
+      ]
+    },
+    "bestSeason": "5-10月(暖水海滩) / 4月",
+    "avgDailyBudgetRmb": 1450
+  },
+  {
+    "worker": "americas-central-north",
+    "slug": "bz-ambergris-bluehole-sanignacio",
+    "countryIso2": "BZ",
+    "countryNameZh": "伯利兹",
+    "countryNameEn": "Belize",
+    "continent": "North America",
+    "collection": "global_flagship",
+    "regionLabel": "伯利兹世界大蓝洞·加勒比小岛与玛雅洞穴",
+    "routeFocus": "核心7日（伯利兹城快船赴库克岛赤脚慢生活-霍尔陈海洋保护区与护士鲨鳐鱼同游-安伯格里斯岛与世界自然奇迹大蓝洞航拍/深潜）+ 延长8日（圣伊格纳西奥雨林-ATM玛雅祭祀水洞探秘-苏南图尼奇神庙俯瞰危地马拉边境-普拉森西亚椰林半岛与拉马奈河舟遗迹）",
+    "capitalZh": "贝尔莫潘",
+    "capitalEn": "Belmopan",
+    "lat": 17.251,
+    "lng": -88.759,
+    "visaForChinaPassport": {
+      "type": "贴纸签",
+      "summary": "持有效多次美签或申根签可免签入境停留（需行前核验最新条例及免签费用）；否则需提前办理伯利兹贴纸签（无建交使馆）。"
+    },
+    "wuhanAccess": {
+      "intro": "经美国休斯敦/迈阿密或墨西哥坎昆/巴拿马城中转飞伯利兹城BZE。",
+      "details": "可经墨西哥城/坎昆陆路巴士入伯利兹，或航空转机BZE，全程约22-28小时。",
+      "flightHours": "约22-28小时",
+      "roundTripRmbRange": [
+        9500,
+        18500
+      ],
+      "transferHubs": [
+        "休斯敦(需美签)",
+        "迈阿密(需美签)",
+        "巴拿马城"
+      ]
+    },
+    "bestSeason": "12-5月",
+    "avgDailyBudgetRmb": 820
+  },
+  {
+    "worker": "americas-central-north",
+    "slug": "gt-antigua-atitlan-tikal-semuc",
+    "countryIso2": "GT",
+    "countryNameZh": "危地马拉",
+    "countryNameEn": "Guatemala",
+    "continent": "North America",
+    "collection": "budget_paradise",
+    "regionLabel": "危地马拉火山古城安提瓜·阿蒂特兰湖与蒂卡尔玛雅金字塔",
+    "routeFocus": "核心7日（安提瓜世界遗产殖民彩城与拱门-夜宿阿卡特南戈火山营地震撼直击富埃戈活火山喷发-阿蒂特兰火山湖环湖玛雅船游与奇奇卡斯特南戈大市集）+ 延长8日（塞穆克钱佩翠绿天然石灰岩梯池-佛洛雷斯湖心彩城与蒂卡尔雨林日出玛雅高塔-利文斯顿加勒比河谷）",
+    "capitalZh": "危地马拉城",
+    "capitalEn": "Guatemala City",
+    "lat": 14.6349,
+    "lng": -90.5069,
+    "visaForChinaPassport": {
+      "type": "贴纸签",
+      "summary": "危地马拉与我国未建交，目前个人需提前向驻第三国使领馆申请贴纸签（无常规美/申根免签待遇！务必行前核查领事规定）。"
+    },
+    "wuhanAccess": {
+      "intro": "经马德里直飞或经墨西哥城/巴拿马城/美国枢纽转机抵达危地马拉城GUA。",
+      "details": "无直飞，推荐经马德里MAD（伊比利亚航空）或墨西哥城MEX/巴拿马城PTY中转至GUA，全程约22-28小时。",
+      "flightHours": "约22-28小时",
+      "roundTripRmbRange": [
+        9200,
+        17800
+      ],
+      "transferHubs": [
+        "马德里",
+        "墨西哥城",
+        "巴拿马城",
+        "休斯敦(需美签)"
+      ]
+    },
+    "bestSeason": "11-4月(旱季)",
+    "avgDailyBudgetRmb": 340
+  },
+  {
+    "worker": "americas-central-north",
+    "slug": "sv-santa-ana-ruta-flores-el-tunco",
+    "countryIso2": "SV",
+    "countryNameZh": "萨尔瓦多",
+    "countryNameEn": "El Salvador",
+    "continent": "North America",
+    "collection": "budget_paradise",
+    "regionLabel": "萨尔瓦多火山翡翠口·鲜花咖啡之路与黑沙冲浪",
+    "routeFocus": "核心7日（圣萨尔瓦多老城彩虹教堂与国家图书馆-圣安娜活火山登顶俯瞰翡翠硫磺口-科阿特佩克火山湖与世界遗产霍亚德塞伦“美洲庞贝”）+ 延长8日（鲜花之路华尤阿七瀑布/阿塔科壁画咖啡镇-苏奇托托殖民湖镇-埃尔通科与埃尔宗特太平洋黑沙滩日落冲浪）",
+    "capitalZh": "圣萨尔瓦多",
+    "capitalEn": "San Salvador",
+    "lat": 13.6929,
+    "lng": -89.2182,
+    "visaForChinaPassport": {
+      "type": "电子签",
+      "summary": "持有效多次美、加或申根签证可免签/便捷入境；普通护照可提前申请萨尔瓦多电子/领馆旅游签（须提前确认最新通道）。"
+    },
+    "wuhanAccess": {
+      "intro": "经马德里或休斯敦/迈阿密/巴拿马城中转飞往圣萨尔瓦多SAL。",
+      "details": "伊比利亚航空有马德里至圣萨尔瓦多直航，或经巴拿马/美国中转，全程约22-28小时。",
+      "flightHours": "约22-28小时",
+      "roundTripRmbRange": [
+        9200,
+        17800
+      ],
+      "transferHubs": [
+        "马德里",
+        "巴拿马城",
+        "休斯敦(需美签)"
+      ]
+    },
+    "bestSeason": "11-4月(旱季)",
+    "avgDailyBudgetRmb": 360
+  },
+  {
+    "worker": "americas-central-north",
+    "slug": "hn-copan-roatan-pico-bonito",
+    "countryIso2": "HN",
+    "countryNameZh": "洪都拉斯",
+    "countryNameEn": "Honduras",
+    "continent": "North America",
+    "collection": "budget_paradise",
+    "regionLabel": "洪都拉斯科潘玛雅石雕与罗阿坦珊瑚海",
+    "routeFocus": "核心7日（圣佩德罗苏拉西进科潘世界遗产玛雅高浮雕石碑与金刚鹦鹉林-格拉西亚斯殖民古镇与温泉-约霍阿湖观鸟与普尔哈潘萨克瀑布）+ 延长8日（拉塞瓦皮科博尼托雨林吊桥漂流-乘船登乌蒂拉岛高性价比潜水考证追鲸鲨-罗阿坦西湾果冻海珊瑚礁）",
+    "capitalZh": "特古西加尔巴",
+    "capitalEn": "Tegucigalpa",
+    "lat": 14.0723,
+    "lng": -87.1921,
+    "visaForChinaPassport": {
+      "type": "贴纸签",
+      "summary": "持有效美签/加签/申根签证者（剩≥6个月）按CA-4周边规则常可豁免申请，具体仍以洪使馆最新口径为准；无前述签证须办贴纸签。"
+    },
+    "wuhanAccess": {
+      "intro": "经休斯敦/迈阿密/巴拿马城或马德里转机赴罗阿坦RTB或圣佩德罗苏拉SAP。",
+      "details": "若纯为潜水建议直飞罗阿坦岛RTB避开本土大城转场，总飞行耗时约22-29小时。",
+      "flightHours": "约22-29小时",
+      "roundTripRmbRange": [
+        9500,
+        18200
+      ],
+      "transferHubs": [
+        "休斯敦(需美签)",
+        "迈阿密(需美签)",
+        "巴拿马城"
+      ]
+    },
+    "bestSeason": "12-4月",
+    "avgDailyBudgetRmb": 420
+  },
+  {
+    "worker": "americas-central-north",
+    "slug": "ni-granada-ometepe-leon-cornislands",
+    "countryIso2": "NI",
+    "countryNameZh": "尼加拉瓜",
+    "countryNameEn": "Nicaragua",
+    "continent": "North America",
+    "collection": "budget_paradise",
+    "regionLabel": "尼加拉瓜双火山湖岛·火山滑沙与加勒比玉米岛",
+    "routeFocus": "核心7日（格拉纳达糖果色殖民老城与湖中三百小岛划舟-马萨亚火山口夜望沸腾熔岩-奥梅特佩双火山湖心岛骑行与天然泉池）+ 延长8日（莱昂白色世遗大教堂登顶与塞罗内格罗黑火山滑沙-圣胡安德尔苏尔海湾日落-飞抵无车加勒比秘境小玉米岛玻璃海）",
+    "capitalZh": "马那瓜",
+    "capitalEn": "Managua",
+    "lat": 12.115,
+    "lng": -86.2362,
+    "visaForChinaPassport": {
+      "type": "电子签",
+      "summary": "持有效美、加或申根签证者可在口岸缴卡费便捷入境；其他情况须提前向使馆提交入境申请/电子预审，行前核验最新政令。"
+    },
+    "wuhanAccess": {
+      "intro": "经美国枢纽/巴拿马城或墨西哥城中转飞往马那瓜MGA。",
+      "details": "也可飞圣何塞（哥斯达黎加）后乘大巴陆路北上进入格拉纳达，总飞行耗时约22-28小时。",
+      "flightHours": "约22-28小时",
+      "roundTripRmbRange": [
+        9200,
+        17800
+      ],
+      "transferHubs": [
+        "巴拿马城",
+        "墨西哥城",
+        "迈阿密(需美签)"
+      ]
+    },
+    "bestSeason": "12-4月(旱季)",
+    "avgDailyBudgetRmb": 310
+  },
+  {
+    "worker": "americas-central-north",
+    "slug": "cr-arenal-monteverde-manuelantonio",
+    "countryIso2": "CR",
+    "countryNameZh": "哥斯达黎加",
+    "countryNameEn": "Costa Rica",
+    "continent": "North America",
+    "collection": "global_flagship",
+    "regionLabel": "哥斯达黎加云雾雨林·树懒火山与双海生态天堂",
+    "routeFocus": "核心7日（圣何塞咖啡山谷-阿雷纳尔火山天然温泉与拉福图纳瀑布-里奥塞莱斯特天蓝河-蒙特维德云雾森林吊桥索道追踪凤尾绿咬鹃）+ 延长8日（曼努埃尔安东尼奥海滨雨林看树懒与金刚鹦鹉-奥萨半岛生态探秘-加勒比侧托尔图格罗海龟水道与别霍港慢海滩）",
+    "capitalZh": "圣何塞",
+    "capitalEn": "San Jose",
+    "lat": 9.9281,
+    "lng": -84.0907,
+    "visaForChinaPassport": {
+      "type": "贴纸签",
+      "summary": "持有效多次美国、加拿大（剩余有效期内，通常B1/B2/旅游签均可）或部分发达国家签证/居留者可免签停留≤30天；否则需提前向哥驻华使馆办签。"
+    },
+    "wuhanAccess": {
+      "intro": "经马德里/巴黎/法兰克福直飞，或经美国休斯敦/迈阿密/洛杉矶转机。",
+      "details": "武汉经京沪飞马德里/巴黎/法兰克福转伊比利亚/法航/汉莎直抵圣何塞SJO，或持美签经休斯敦转机，总耗时约20-26小时。",
+      "flightHours": "约20-26小时",
+      "roundTripRmbRange": [
+        8500,
+        16500
+      ],
+      "transferHubs": [
+        "马德里",
+        "巴黎",
+        "休斯敦(需美签)",
+        "巴拿马城"
+      ]
+    },
+    "bestSeason": "12-4月(旱季)",
+    "avgDailyBudgetRmb": 860
+  },
+  {
+    "worker": "americas-central-north",
+    "slug": "pa-panamacity-canal-sanblas-boquete",
+    "countryIso2": "PA",
+    "countryNameZh": "巴拿马",
+    "countryNameEn": "Panama",
+    "continent": "North America",
+    "collection": "global_flagship",
+    "regionLabel": "巴拿马运河奇迹·圣布拉斯原住民群岛与波克特云雾咖啡",
+    "routeFocus": "核心7日（巴拿马城卡斯科世遗老城与米拉弗洛雷斯运河船闸观巨轮过闸-运河观光铁路与加通湖猴岛-圣布拉斯库纳原住民365白沙小岛跳岛）+ 延长8日（巴鲁火山山麓波克特艺伎咖啡原乡云雾徒步-加勒比博卡斯德尔托罗水上彩屋群岛与海星红蛙海滩）",
+    "capitalZh": "巴拿马城",
+    "capitalEn": "Panama City",
+    "lat": 8.9824,
+    "lng": -79.5199,
+    "visaForChinaPassport": {
+      "type": "贴纸签",
+      "summary": "持已使用过至少一次且剩余有效期≥6个月的美、加、英、澳、日、韩、新加坡或欧盟国家多次签证者可免签停留≤30天；否则需提前申请巴拿马贴纸签。"
+    },
+    "wuhanAccess": {
+      "intro": "经伊斯坦布尔、巴黎、阿姆斯特丹或马德里转机直抵巴拿马城TOC。",
+      "details": "土航经伊斯坦布尔、荷航经阿姆斯特丹、法航经巴黎或美航经迈阿密均直通中美洲最大枢纽巴拿马城TOC，全程约20-25小时。",
+      "flightHours": "约20-25小时",
+      "roundTripRmbRange": [
+        8200,
+        15800
+      ],
+      "transferHubs": [
+        "伊斯坦布尔",
+        "阿姆斯特丹",
+        "巴黎",
+        "马德里"
+      ]
+    },
+    "bestSeason": "12-4月(旱季)",
+    "avgDailyBudgetRmb": 560
+  },
+  {
+    "worker": "americas-central-north",
+    "slug": "cu-havana-vinales-trinidad-varadero",
+    "countryIso2": "CU",
+    "countryNameZh": "古巴",
+    "countryNameEn": "Cuba",
+    "continent": "North America",
+    "collection": "budget_paradise",
+    "regionLabel": "古巴免签老爷车时光城·烟草山谷与加勒比粉白海滩",
+    "routeFocus": "核心7日（哈瓦那世遗老城四大广场/老爷车马雷贡海堤/莫罗古堡九点礼炮-比尼亚莱斯喀斯特雪茄种植谷骑马-西恩富戈斯法式港湾）+ 延长8日（特立尼达世界遗产彩屋鹅卵石城与安孔海滩-圣克拉拉切格瓦拉纪念碑-巴拉德罗或圣玛丽亚岛二十公里白沙滩）",
+    "capitalZh": "哈瓦那",
+    "capitalEn": "Havana",
+    "lat": 23.1136,
+    "lng": -82.3666,
+    "visaForChinaPassport": {
+      "type": "免签",
+      "summary": "2024年5月起古巴对中国普通护照实施免签入境（单次可停留不超过90天），需提前填报D'Viajeros电子入境健康海关二维码。"
+    },
+    "wuhanAccess": {
+      "intro": "经北京（国航哈瓦那航线）或经马德里/巴黎/多伦多/墨西哥城转机抵达。",
+      "details": "国航已开通北京经马德里飞哈瓦那HAV航线，亦可经巴黎CDG、多伦多YYZ或坎昆CUN中转，全程约20-26小时；切忌盲目经美国转机（美国对赴古巴管控严格）。",
+      "flightHours": "约20-26小时",
+      "roundTripRmbRange": [
+        8500,
+        16000
+      ],
+      "transferHubs": [
+        "北京首都",
+        "马德里",
+        "巴黎",
+        "墨西哥城"
+      ]
+    },
+    "bestSeason": "11-4月(旱季)",
+    "avgDailyBudgetRmb": 420
+  },
+  {
+    "worker": "americas-central-north",
+    "slug": "jm-kingston-bluemountains-negril",
+    "countryIso2": "JM",
+    "countryNameZh": "牙买加",
+    "countryNameEn": "Jamaica",
+    "continent": "North America",
+    "collection": "global_flagship",
+    "regionLabel": "牙买加免签蓝山咖啡·雷鬼之魂与七英里日落海滩",
+    "routeFocus": "核心7日（金斯敦鲍勃马利博物馆与德文府冰淇淋-蓝山国家公园登顶日出与原产庄园品咖啡-安东尼奥港蓝泻湖与竹筏漂流）+ 延长8日（奥乔里奥斯邓斯河海滨阶梯瀑布-法尔茅斯荧光泻湖夜游-内格里尔七英里白沙滩与里克悬崖跳水落日）",
+    "capitalZh": "金斯敦",
+    "capitalEn": "Kingston",
+    "lat": 18.0179,
+    "lng": -76.8099,
+    "visaForChinaPassport": {
+      "type": "免签",
+      "summary": "牙买加对中国普通护照实行旅游免签，单次停留不超过30天，需提前填写C5电子入境卡并备返程机票与住宿证明。"
+    },
+    "wuhanAccess": {
+      "intro": "经伦敦、法兰克福或美国迈阿密/亚特兰大转机飞往蒙特哥湾或金斯敦。",
+      "details": "无美加签者推荐经武汉直飞伦敦转维珍/英航/途易直航蒙特哥湾MBJ，全程约22-28小时。",
+      "flightHours": "约22-28小时",
+      "roundTripRmbRange": [
+        9500,
+        17500
+      ],
+      "transferHubs": [
+        "伦敦",
+        "迈阿密(需美签)",
+        "多伦多(需加签)"
+      ]
+    },
+    "bestSeason": "12-4月",
+    "avgDailyBudgetRmb": 720
+  },
+  {
+    "worker": "americas-central-north",
+    "slug": "do-santodomingo-samana-puntacana",
+    "countryIso2": "DO",
+    "countryNameZh": "多米尼加",
+    "countryNameEn": "Dominican Republic",
+    "continent": "North America",
+    "collection": "global_flagship",
+    "regionLabel": "多米尼加新大陆首城·萨马纳观鲸与加勒比海岸",
+    "routeFocus": "核心7日（圣多明各世界遗产美洲最老殖民城与三眼蓝洞-巴亚希贝出海绍纳岛海星浅滩-蓬塔卡纳白沙滩与土著眼天然翡翠池）+ 延长8日（拉斯特雷纳斯与萨马纳半岛冬春观座头鲸/柠檬瀑布-洛斯海蒂斯红树林溶洞-普拉塔港27级天然瀑布滑道与哈拉瓦科阿咖啡山城）",
+    "capitalZh": "圣多明各",
+    "capitalEn": "Santo Domingo",
+    "lat": 18.4861,
+    "lng": -69.9312,
+    "visaForChinaPassport": {
+      "type": "贴纸签",
+      "summary": "持有效美签/加签/英签/爱尔兰/申根签证或居留卡可免签入境停留30天；否则需提前申请旅游贴纸签。均需提前填写电子E-Ticket出入境表。"
+    },
+    "wuhanAccess": {
+      "intro": "经马德里、巴黎、法兰克福或美国迈阿密/纽约转机抵达蓬塔卡纳或圣多明各。",
+      "details": "无美签可从马德里/巴黎乘欧洲直飞航线抵SDQ或PUJ，总耗时约22-28小时。",
+      "flightHours": "约22-28小时",
+      "roundTripRmbRange": [
+        9200,
+        17500
+      ],
+      "transferHubs": [
+        "马德里",
+        "巴黎",
+        "迈阿密(需美签)",
+        "巴拿马城"
+      ]
+    },
+    "bestSeason": "12-4月(观鲸1-3月)",
+    "avgDailyBudgetRmb": 650
+  },
+  {
+    "worker": "americas-central-north",
+    "slug": "ht-cap-haitien-citadelle-jacmel-reference",
+    "countryIso2": "HT",
+    "countryNameZh": "海地",
+    "countryNameEn": "Haiti",
+    "continent": "North America",
+    "collection": "budget_paradise",
+    "regionLabel": "海地世界遗产山巅巨堡与加勒比艺术城文化志（高安全风险预警）",
+    "routeFocus": "核心7日（严格前置外交部极高安全预警与严禁涉险首都太子港提醒；地理人文志梳理北部海地角法式阳台老城-世界遗产拉费里埃山巅巨堡与无忧宫-拉巴迪绿湾）+ 延长8日（巴斯布鲁瀑布蓝潭-雅克梅勒纸塑狂欢艺术海岸-加勒比首位黑人共和国史档案，附多米尼加安全替代线）",
+    "capitalZh": "太子港",
+    "capitalEn": "Port-au-Prince",
+    "lat": 18.5944,
+    "lng": -72.3074,
+    "visaForChinaPassport": {
+      "type": "免签",
+      "summary": "政策上对中国普通护照免签停留90天，但受当地极端治安危机及航线受限影响，当前强烈不建议赴海地旅游。"
+    },
+    "wuhanAccess": {
+      "intro": "常规国际航线严重受限或停航，暂无安全便捷的观光路线。",
+      "details": "往常需经美国迈阿密或巴拿马转机至太子港PAP；当前安全等级为极高风险，非紧急必要切勿前往。",
+      "flightHours": "航线受限（往常约24-30小时）",
+      "roundTripRmbRange": [
+        10000,
+        20000
+      ],
+      "transferHubs": [
+        "迈阿密(航线受限预警)",
+        "巴拿马城"
+      ]
+    },
+    "bestSeason": "暂不建议前往（气候上12-4月干爽）",
+    "avgDailyBudgetRmb": 550
+  },
+  {
+    "worker": "americas-central-north",
+    "slug": "pr-sanjuan-elyunque-vieques-rincon",
+    "countryIso2": "PR",
+    "countryNameZh": "波多黎各",
+    "countryNameEn": "Puerto Rico",
+    "continent": "North America",
+    "collection": "global_flagship",
+    "regionLabel": "波多黎各老圣胡安要塞·荧光海湾与热带雨林",
+    "routeFocus": "核心7日（老圣胡安五百年蓝色鹅卵石巷/莫罗临海要塞与圣克里斯托瓦尔堡-云雀热带雨林瀑布栈道-法哈多夜间划透明舟探荧光海湾）+ 延长8日（乘渡轮跳库莱布拉岛弗拉门戈白滩与别克斯岛世界最亮蚊子湾荧光海-庞塞南岸彩城与林孔西海岸灯塔冲浪日落）",
+    "capitalZh": "圣胡安",
+    "capitalEn": "San Juan",
+    "lat": 18.4655,
+    "lng": -66.1057,
+    "visaForChinaPassport": {
+      "type": "贴纸签",
+      "summary": "美国海外自治邦，持有效美国B1/B2签证（及有效EVUS）即可免另办签证从美国本土直飞往返。"
+    },
+    "wuhanAccess": {
+      "intro": "飞美国旧金山/洛杉矶/纽约/迈阿密后再衔接美国国内航班赴圣胡安。",
+      "details": "武汉直飞旧金山或中转纽约/迈阿密，再飞圣胡安SJU（美东出发约3.5-4小时），总时长约20-26小时。",
+      "flightHours": "约20-26小时",
+      "roundTripRmbRange": [
+        7500,
+        14500
+      ],
+      "transferHubs": [
+        "迈阿密",
+        "纽约",
+        "旧金山"
+      ]
+    },
+    "bestSeason": "12-4月",
+    "avgDailyBudgetRmb": 780
+  },
+  {
+    "worker": "americas-central-north",
+    "slug": "bs-nassau-exuma-eleuthera-harbour",
+    "countryIso2": "BS",
+    "countryNameZh": "巴哈马",
+    "countryNameEn": "Bahamas",
+    "continent": "North America",
+    "collection": "global_flagship",
+    "regionLabel": "巴哈马免签玻璃海猪岛·哈伯粉红沙滩与埃克苏马群岛",
+    "routeFocus": "核心7日（拿骚老城女王阶梯/朗姆酒庄/鱼市海螺沙拉与天堂岛海岸-埃克苏马群岛出海大少校礁游泳小猪/护士鲨/雷球洞浮潜与拖尾白沙洲）+ 延长8日（伊柳塞拉岛玻璃窗桥双色大洋与女王浴池-哈伯岛三英里粉红沙滩高尔夫车慢游-安德罗斯蓝洞或大巴哈马湿地）",
+    "capitalZh": "拿骚",
+    "capitalEn": "Nassau",
+    "lat": 25.0443,
+    "lng": -77.3504,
+    "visaForChinaPassport": {
+      "type": "免签",
+      "summary": "中巴哈马互免普通护照签证！单次停留不超过30天（实际边检常见允许≤3个月，须备返程机票和酒店订单）。"
+    },
+    "wuhanAccess": {
+      "intro": "经美东迈阿密/纽约、加拿大多伦多或伦敦转机赴拿骚最方便。",
+      "details": "无直飞航线；经美国迈阿密转机仅飞1小时但须持美签，若无美签可走武汉直飞伦敦转英航直航拿骚NAS，或经巴拿马城中转。",
+      "flightHours": "约20-26小时",
+      "roundTripRmbRange": [
+        8500,
+        16500
+      ],
+      "transferHubs": [
+        "伦敦",
+        "迈阿密(需美签)",
+        "多伦多(需加签)"
+      ]
+    },
+    "bestSeason": "12-4月",
+    "avgDailyBudgetRmb": 1150
+  },
+  {
+    "worker": "americas-carib-south",
+    "slug": "ag-antigua-nelson-barbuda",
+    "countryIso2": "AG",
+    "countryNameZh": "安提瓜和巴布达",
+    "countryNameEn": "Antigua and Barbuda",
+    "continent": "North America",
+    "collection": "global_flagship",
+    "regionLabel": "安提瓜和巴布达免签365海滩·纳尔逊船坞与巴布达粉沙",
+    "routeFocus": "核心7日（圣约翰彩屋港市与大教堂-英吉利港世界遗产纳尔逊船坞与雪莉高地周日钢鼓日落-魔鬼桥海蚀岩与半月湾/迪肯森白沙滩）+ 延长8日（乘快渡登巴布达岛十七英里无人粉白沙滩与军舰鸟保护区-凯德斯礁双体船浮潜与无花果树雨林公路）",
+    "capitalZh": "圣约翰",
+    "capitalEn": "Saint John's",
+    "lat": 17.1175,
+    "lng": -61.8456,
+    "visaForChinaPassport": {
+      "type": "免签",
+      "summary": "2024年起中安互免普通护照签证！每180天内累计停留不超过90天（单次常见≤30天）。"
+    },
+    "wuhanAccess": {
+      "intro": "经伦敦转英航/维珍直飞圣约翰ANU是最无需美签的顺畅航线。",
+      "details": "也可经纽约、迈阿密或多伦多中转（需相应美/加签），全程约22-28小时。",
+      "flightHours": "约22-28小时",
+      "roundTripRmbRange": [
+        10500,
+        19500
+      ],
+      "transferHubs": [
+        "伦敦",
+        "迈阿密(需美签)",
+        "多伦多(需加签)"
+      ]
+    },
+    "bestSeason": "12-4月",
+    "avgDailyBudgetRmb": 1050
+  },
+  {
+    "worker": "americas-carib-south",
+    "slug": "aw-oranjestad-eaglebeach-arikok",
+    "countryIso2": "AW",
+    "countryNameZh": "阿鲁巴",
+    "countryNameEn": "Aruba",
+    "continent": "North America",
+    "collection": "global_flagship",
+    "regionLabel": "阿鲁巴飓风带外幸福岛·鹰海滩与仙人掌红崖",
+    "routeFocus": "核心7日（奥拉涅斯塔德糖果荷式运河街与免费有轨电车-全球顶级鹰海滩风吹树与棕榈滩日落-加利福尼亚灯塔与安蒂拉沉船浮潜）+ 延长8日（阿里科克国家公园仙人掌荒原/天然火山岩泳池/岩画溶洞-圣尼古拉斯街头壁画与婴儿海滩-火烈鸟沙滩体验攻略）",
+    "capitalZh": "奥拉涅斯塔德",
+    "capitalEn": "Oranjestad",
+    "lat": 12.5211,
+    "lng": -69.9683,
+    "visaForChinaPassport": {
+      "type": "贴纸签",
+      "summary": "持有效多次申根、美、加、英或爱尔兰签证者可免签入境停留（≤30天）；否则须提前申请荷属加勒比签证。"
+    },
+    "wuhanAccess": {
+      "intro": "经阿姆斯特丹（荷航直飞）或美国迈阿密/纽约转机抵达。",
+      "details": "无美签走北京/上海/广州—阿姆斯特丹AMS—阿鲁巴AUA是最顺畅通道，全程约20-26小时。",
+      "flightHours": "约20-26小时",
+      "roundTripRmbRange": [
+        8800,
+        16800
+      ],
+      "transferHubs": [
+        "阿姆斯特丹",
+        "迈阿密(需美签)",
+        "巴拿马城"
+      ]
+    },
+    "bestSeason": "全年皆宜（1-5月最佳）",
+    "avgDailyBudgetRmb": 1080
+  },
+  {
+    "worker": "americas-carib-south",
+    "slug": "bb-bridgetown-bathsheba-harrison",
+    "countryIso2": "BB",
+    "countryNameZh": "巴巴多斯",
+    "countryNameEn": "Barbados",
+    "continent": "North America",
+    "collection": "global_flagship",
+    "regionLabel": "巴巴多斯免签朗姆发源地·海龟湾与巴斯希巴巨岩",
+    "routeFocus": "核心7日（布里奇敦世界遗产英式老城与蒙特盖三百年朗姆酒庄-卡莱尔湾与野生玳瑁海龟沉船浮潜-奥伊斯廷斯周五飞鱼海鲜夜市）+ 延长8日（哈里森钟乳溶洞小火车与北部动物花洞悬崖-大西洋东岸巴斯希巴蘑菇岩惊涛-圣尼古拉斯古庄园蒸汽小火车与斯佩茨敦）",
+    "capitalZh": "布里奇敦",
+    "capitalEn": "Bridgetown",
+    "lat": 13.0969,
+    "lng": -59.6145,
+    "visaForChinaPassport": {
+      "type": "免签",
+      "summary": "中巴互免普通护照签证！单次停留不超过30天，需备返程机票与住宿证明。"
+    },
+    "wuhanAccess": {
+      "intro": "经伦敦直飞航线（武汉直飞伦敦接驳）或经北美/巴拿马转机抵达。",
+      "details": "无美签优选武汉—伦敦LHR—布里奇敦BGI路线，英航/维珍班次密集，全程约22-27小时。",
+      "flightHours": "约22-27小时",
+      "roundTripRmbRange": [
+        9800,
+        18500
+      ],
+      "transferHubs": [
+        "伦敦",
+        "迈阿密(需美签)",
+        "多伦多(需加签)"
+      ]
+    },
+    "bestSeason": "12-5月",
+    "avgDailyBudgetRmb": 980
+  },
+  {
+    "worker": "americas-carib-south",
+    "slug": "cw-willemstad-klein-christoffel",
+    "countryIso2": "CW",
+    "countryNameZh": "库拉索",
+    "countryNameEn": "Curaçao",
+    "continent": "North America",
+    "collection": "global_flagship",
+    "regionLabel": "库拉索世界遗产彩岸威廉斯塔德与小库拉索玻璃海",
+    "routeFocus": "核心7日（威廉斯塔德埃玛女王浮桥/糖果色荷式河岸/正宗蓝色库拉索酒庄-西岸格罗特克尼普与卡斯阿包果冻海湾-皮斯卡德拉与野生绿海龟浮潜）+ 延长8日（出海小库拉索无人白沙岛沉船灯塔-克里斯托费尔山日出登顶-谢特博卡海浪喷泉岩洞与哈托钟乳石洞）",
+    "capitalZh": "威廉斯塔德",
+    "capitalEn": "Willemstad",
+    "lat": 12.1696,
+    "lng": -68.99,
+    "visaForChinaPassport": {
+      "type": "贴纸签",
+      "summary": "持有效多次申根、美、加、英或爱尔兰签证者可免签入境；否则须提前办理荷属加勒比签证。"
+    },
+    "wuhanAccess": {
+      "intro": "经阿姆斯特丹（荷航直航）或巴拿马/迈阿密转机赴库拉索CUR。",
+      "details": "武汉经京沪穗港飞阿姆斯特丹AMS转荷航直飞库拉索CUR，全程约20-26小时。",
+      "flightHours": "约20-26小时",
+      "roundTripRmbRange": [
+        8600,
+        16500
+      ],
+      "transferHubs": [
+        "阿姆斯特丹",
+        "迈阿密(需美签)",
+        "巴拿马城"
+      ]
+    },
+    "bestSeason": "全年皆宜（1-5月晴燥最佳）",
+    "avgDailyBudgetRmb": 840
+  },
+  {
+    "worker": "americas-carib-south",
+    "slug": "dm-roseau-boilinglake-spermwhale",
+    "countryIso2": "DM",
+    "countryNameZh": "多米尼克",
+    "countryNameEn": "Dominica",
+    "continent": "North America",
+    "collection": "global_flagship",
+    "regionLabel": "多米尼克免签加勒比自然之岛·沸腾湖与抹香鲸海域",
+    "routeFocus": "核心7日（罗索老港植物园与特拉法加双瀑布-蒂图峡谷泳渡与三峰山世界遗产翡翠池-挑战全球第二大沸腾湖荒芜火山谷徒步）+ 延长8日（乘证船追踪常驻抹香鲸群-香槟礁海底火山气泡浮潜-朴茨茅斯印度河划舟与卡利纳戈原住民文化区）",
+    "capitalZh": "罗索",
+    "capitalEn": "Roseau",
+    "lat": 15.3092,
+    "lng": -61.3794,
+    "visaForChinaPassport": {
+      "type": "免签",
+      "summary": "中多互免普通护照签证！单次停留不超过30天（需备返程机票、酒店与资金证明）。"
+    },
+    "wuhanAccess": {
+      "intro": "经伦敦/巴黎飞巴巴多斯、安提瓜或圣卢西亚再转小型岛际支线航班抵达。",
+      "details": "暂无洲际直航，全程常需2-3次转机（如伦敦—巴巴多斯—罗索DOM），总时长约25-32小时。",
+      "flightHours": "约25-32小时",
+      "roundTripRmbRange": [
+        11500,
+        21500
+      ],
+      "transferHubs": [
+        "巴巴多斯",
+        "安提瓜",
+        "圣卢西亚"
+      ]
+    },
+    "bestSeason": "12-5月",
+    "avgDailyBudgetRmb": 720
+  },
+  {
+    "worker": "americas-carib-south",
+    "slug": "gd-stgeorges-underwater-carriacou",
+    "countryIso2": "GD",
+    "countryNameZh": "格林纳达",
+    "countryNameEn": "Grenada",
+    "continent": "North America",
+    "collection": "global_flagship",
+    "regionLabel": "格林纳达免签香料之岛·海底雕塑公园与卡里亚库岛",
+    "routeFocus": "核心7日（圣乔治马蹄彩港与肉豆蔻香料集市-莫利内尔全球首个海底雕塑公园浮潜-大安斯白沙滩与安南代尔雨林瀑布）+ 延长8日（大埃唐火山湖与七姐妹瀑布-贝尔蒙特可可巧克力庄园与水车朗姆酒厂-快船跳岛卡里亚库天堂白沙滩与无人沙洲）",
+    "capitalZh": "圣乔治",
+    "capitalEn": "Saint George's",
+    "lat": 12.0561,
+    "lng": -61.7488,
+    "visaForChinaPassport": {
+      "type": "免签",
+      "summary": "中格互免普通护照签证！单次停留不超过30天，需备返程机票和酒店订单。"
+    },
+    "wuhanAccess": {
+      "intro": "经伦敦直飞（武汉直飞伦敦接英航/维珍）或经巴巴多斯/迈阿密转机。",
+      "details": "无美签走武汉—伦敦LHR—格林纳达GND最便捷，全程约23-29小时。",
+      "flightHours": "约23-29小时",
+      "roundTripRmbRange": [
+        10500,
+        19800
+      ],
+      "transferHubs": [
+        "伦敦",
+        "巴巴多斯",
+        "迈阿密(需美签)"
+      ]
+    },
+    "bestSeason": "12-5月",
+    "avgDailyBudgetRmb": 780
+  },
+  {
+    "worker": "americas-carib-south",
+    "slug": "kn-basseterre-brimstone-nevis",
+    "countryIso2": "KN",
+    "countryNameZh": "圣基茨和尼维斯",
+    "countryNameEn": "Saint Kitts and Nevis",
+    "continent": "North America",
+    "collection": "global_flagship",
+    "regionLabel": "圣基茨和尼维斯加勒比双岛·糖厂观光火车与硫磺山要塞",
+    "routeFocus": "核心7日（巴斯特尔独立广场与甘蔗园复古双层观光火车-世界遗产布里姆史东山“西印度直布罗陀”巨堡-提摩太山双海观景与黑岩熔岩崖）+ 延长8日（利亚穆伊加休眠火山口雨林登顶-渡轮45分钟赴尼维斯岛查尔斯敦-汉密尔顿故居/天然温泉池与平尼椰林海滩）",
+    "capitalZh": "巴斯特尔",
+    "capitalEn": "Basseterre",
+    "lat": 17.3026,
+    "lng": -62.7177,
+    "visaForChinaPassport": {
+      "type": "电子签",
+      "summary": "需提前通过官方平台申请电子签证eVisa，通常审理约1-2周。"
+    },
+    "wuhanAccess": {
+      "intro": "经伦敦转机安提瓜/圣基茨，或经美东枢纽衔接SKB机场。",
+      "details": "无直飞航线，通常经2次以上中转（如伦敦—安提瓜—圣基茨SKB），总耗时约24-30小时。",
+      "flightHours": "约24-30小时",
+      "roundTripRmbRange": [
+        11000,
+        21000
+      ],
+      "transferHubs": [
+        "伦敦",
+        "安提瓜",
+        "迈阿密(需美签)"
+      ]
+    },
+    "bestSeason": "12-4月",
+    "avgDailyBudgetRmb": 1020
+  },
+  {
+    "worker": "americas-carib-south",
+    "slug": "lc-castries-pitons-soufriere",
+    "countryIso2": "LC",
+    "countryNameZh": "圣卢西亚",
+    "countryNameEn": "Saint Lucia",
+    "continent": "North America",
+    "collection": "global_flagship",
+    "regionLabel": "圣卢西亚免签双子火山峰·可可庄园与热带硫磺泥浴",
+    "routeFocus": "核心7日（卡斯特里集市与鸽子岛炮台海湾-罗德尼湾与马里戈特碧水港-苏弗里耶尔世界遗产双子皮通峰与可驾车进入的硫磺泉泥浴）+ 延长8日（登大皮通峰俯瞰全岛-金刚石瀑布植物园-可可庄园手工制巧克力-安斯查斯塔内珊瑚浮潜与大安斯夜寻棱皮龟）",
+    "capitalZh": "卡斯特里",
+    "capitalEn": "Castries",
+    "lat": 14.0101,
+    "lng": -60.9875,
+    "visaForChinaPassport": {
+      "type": "免签",
+      "summary": "对持中国普通护照旅游者单方面免签！每次可停留不超过6周（约42天），须提前填电子入境表并备返程机票和住宿证明。"
+    },
+    "wuhanAccess": {
+      "intro": "经伦敦直飞圣卢西亚UVF或经巴巴多斯/迈阿密转机抵达。",
+      "details": "无美签优选武汉直飞伦敦转英航/维珍直达赫瓦诺拉国际机场UVF，全程约22-28小时。",
+      "flightHours": "约22-28小时",
+      "roundTripRmbRange": [
+        10500,
+        19800
+      ],
+      "transferHubs": [
+        "伦敦",
+        "巴巴多斯",
+        "迈阿密(需美签)"
+      ]
+    },
+    "bestSeason": "12-4月",
+    "avgDailyBudgetRmb": 1150
+  },
+  {
+    "worker": "americas-carib-south",
+    "slug": "tt-portofspain-asawright-tobago",
+    "countryIso2": "TT",
+    "countryNameZh": "特立尼达和多巴哥",
+    "countryNameEn": "Trinidad and Tobago",
+    "continent": "North America",
+    "collection": "global_flagship",
+    "regionLabel": "特立尼达和多巴哥狂欢钢鼓·红鹮湿地与多巴哥珊瑚礁",
+    "routeFocus": "核心7日（西班牙港大草坪/钢鼓工坊与马拉卡斯湾鲨鱼饼-卡罗尼沼泽日落舟观千只猩红鹮归巢-阿萨赖特热带观鸟中心与世界最大天然沥青湖）+ 延长8日（渡轮/短飞抵多巴哥岛鸽子角白沙滩-布科珊瑚礁与尼龙浅滩海中泳池-世界最古老主山脊雨林与英格兰人湾）",
+    "capitalZh": "西班牙港",
+    "capitalEn": "Port of Spain",
+    "lat": 10.6549,
+    "lng": -61.5019,
+    "visaForChinaPassport": {
+      "type": "电子签",
+      "summary": "需提前通过官方渠道申请eVisa或联系使馆办理短期旅游签证，行前务必确认获批后再启程。"
+    },
+    "wuhanAccess": {
+      "intro": "经伦敦、阿姆斯特丹或巴拿马/迈阿密转机赴西班牙港POS。",
+      "details": "无美签可经武汉—伦敦/阿姆斯特丹转荷航/英航直航西班牙港，全程约22-28小时。",
+      "flightHours": "约22-28小时",
+      "roundTripRmbRange": [
+        9800,
+        18800
+      ],
+      "transferHubs": [
+        "伦敦",
+        "阿姆斯特丹",
+        "巴拿马城"
+      ]
+    },
+    "bestSeason": "1-5月(含2月狂欢节)",
+    "avgDailyBudgetRmb": 680
+  },
+  {
+    "worker": "americas-carib-south",
+    "slug": "vc-kingstown-bequia-tobago-cays",
+    "countryIso2": "VC",
+    "countryNameZh": "圣文森特和格林纳丁斯",
+    "countryNameEn": "Saint Vincent and the Grenadines",
+    "continent": "North America",
+    "collection": "global_flagship",
+    "regionLabel": "圣文森特和格林纳丁斯帆船跳岛·贝基亚与多巴哥礁海龟海",
+    "routeFocus": "核心7日（金斯敦西半球最老植物园与夏洛特堡-苏弗里耶尔活火山登顶与暗景瀑布-圣文森特黑沙滩与《加勒比海盗》沃拉布湾）+ 延长8日（渡轮跳贝基亚岛渔港与海龟保育中心-梅罗岛盐哨湾-帆船驶入多巴哥礁海洋公园马蹄礁与成群野生绿海龟同游）",
+    "capitalZh": "金斯敦",
+    "capitalEn": "Kingstown",
+    "lat": 13.1587,
+    "lng": -61.2248,
+    "visaForChinaPassport": {
+      "type": "贴纸签",
+      "summary": "需提前向驻外机构核实入境签证/预先许可要求，部分情况下可经代理申请电子许可或贴纸签，出发前务必复核。"
+    },
+    "wuhanAccess": {
+      "intro": "经伦敦/多伦多或巴巴多斯中转飞往圣文森特阿盖尔机场SVD。",
+      "details": "多需2次及以上转机（如伦敦—巴巴多斯—圣文森特），全程约25-32小时。",
+      "flightHours": "约25-32小时",
+      "roundTripRmbRange": [
+        11500,
+        22000
+      ],
+      "transferHubs": [
+        "伦敦",
+        "巴巴多斯",
+        "多伦多(需加签)"
+      ]
+    },
+    "bestSeason": "12-4月",
+    "avgDailyBudgetRmb": 1050
+  },
+  {
+    "worker": "americas-carib-south",
+    "slug": "ar-buenosaires-patagonia-iguazu",
+    "countryIso2": "AR",
+    "countryNameZh": "阿根廷",
+    "countryNameEn": "Argentina",
+    "continent": "South America",
+    "collection": "global_flagship",
+    "regionLabel": "阿根廷探戈之都·莫雷诺冰川·巴塔哥尼亚与伊瓜苏瀑布",
+    "routeFocus": "核心7日（布宜诺斯艾利斯博卡彩街/雅典人书店/雷科莱塔与探戈秀-伊瓜苏瀑布阿根廷侧魔鬼咽喉栈道-飞抵埃尔卡拉法特莫雷诺万年冰川步冰）+ 延长8日（埃尔查腾菲茨罗伊峰与三湖史诗徒步-世界尽头乌斯怀亚火地岛与比格尔海峡企鹅-巴里洛切七湖之路或萨尔塔彩山）",
+    "capitalZh": "布宜诺斯艾利斯",
+    "capitalEn": "Buenos Aires",
+    "lat": -34.6037,
+    "lng": -58.3816,
+    "visaForChinaPassport": {
+      "type": "贴纸签",
+      "summary": "重大利好：持有效美国B1/B2等签证者自2025年7月起可免签/快捷入境阿根廷（单次≤30天，可延一次）；无美签但持申根签可办电子旅行许可AVE，否则须办贴纸签。"
+    },
+    "wuhanAccess": {
+      "intro": "经多哈/迪拜（衔接圣保罗）或马德里/巴黎/亚的斯亚贝巴转机赴布宜诺斯艾利斯。",
+      "details": "东航/汉莎/法航/卡塔尔/埃塞俄比亚航空均有联程赴布市EZE，总航程耗时约24-30小时；注意布市有两个机场（EZE国际与AEP国内），转飞巴塔哥尼亚需预留充裕时间。",
+      "flightHours": "约24-30小时",
+      "roundTripRmbRange": [
+        9800,
+        18800
+      ],
+      "transferHubs": [
+        "马德里",
+        "迪拜/多哈",
+        "亚的斯亚贝巴",
+        "圣保罗"
+      ]
+    },
+    "bestSeason": "10-3月(南半球春夏/巴塔哥尼亚)",
+    "avgDailyBudgetRmb": 560
+  },
+  {
+    "worker": "americas-carib-south",
+    "slug": "bo-lapaz-uyuni-sucre-titicaca",
+    "countryIso2": "BO",
+    "countryNameZh": "玻利维亚",
+    "countryNameEn": "Bolivia",
+    "continent": "South America",
+    "collection": "budget_paradise",
+    "regionLabel": "玻利维亚乌尤尼天空之镜·拉巴斯空中缆车与白城",
+    "routeFocus": "核心7日（拉巴斯世界最高都市缆车网/女巫市场/月亮谷-的喀喀湖太阳岛印加遗址-赴乌尤尼盐湖打卡火车墓地、仙人掌岛与天空之镜日出银河）+ 延长8日（3天2夜西南安第斯高原越野红湖火烈鸟/绿湖/地热泉-波托西银矿城-世界遗产白城苏克雷与萨马伊帕塔红岩）",
+    "capitalZh": "苏克雷",
+    "capitalEn": "Sucre",
+    "lat": -19.0196,
+    "lng": -65.2619,
+    "visaForChinaPassport": {
+      "type": "贴纸签",
+      "summary": "推荐提前赴玻驻华使领馆申请贴纸签最稳妥；部分国际机场口岸（如拉巴斯/圣克鲁斯）历史上提供带邀请/黄热病证明材料的有条件落地签，但现场审核严苛易拒，切勿盲赌！"
+    },
+    "wuhanAccess": {
+      "intro": "经马德里/迈阿密/圣保罗或利马中转飞往拉巴斯LPB或圣克鲁斯VVI。",
+      "details": "常见走武汉—马德里/圣保罗—圣克鲁斯/拉巴斯，亦可飞秘鲁利马后转机或跨提提卡卡湖陆路入境，全程约25-32小时。",
+      "flightHours": "约25-32小时",
+      "roundTripRmbRange": [
+        10200,
+        19500
+      ],
+      "transferHubs": [
+        "圣保罗",
+        "利马",
+        "马德里",
+        "迈阿密(需美签)"
+      ]
+    },
+    "bestSeason": "1-3月(天空之镜) / 5-9月(旱季六边形盐原)",
+    "avgDailyBudgetRmb": 340
+  },
+  {
+    "worker": "americas-carib-south",
+    "slug": "br-rio-iguazu-salvador-lencois",
+    "countryIso2": "BR",
+    "countryNameZh": "巴西",
+    "countryNameEn": "Brazil",
+    "continent": "South America",
+    "collection": "budget_paradise",
+    "regionLabel": "巴西里约耶稣山·伊瓜苏全景·萨尔瓦多与千湖沙漠",
+    "routeFocus": "核心7日（里约热内卢基督山/面包山日落/科帕卡巴纳海滩/塞勒隆彩梯-帕拉蒂世遗殖民港与大岛雨林海滩-伊瓜苏瀑布巴西侧全景栈道与热带鸟园）+ 延长8日（萨尔瓦多佩洛里尼奥巴洛克彩城-圣路易斯与伦索伊斯马拉赫塞斯千湖沙漠白沙碧池-奥鲁普雷图金矿山城或亚马逊玛瑙斯）",
+    "capitalZh": "巴西利亚",
+    "capitalEn": "Brasilia",
+    "lat": -15.7975,
+    "lng": -47.8919,
+    "visaForChinaPassport": {
+      "type": "免签",
+      "summary": "2026年5月起巴西对中国普通护照实施对等免签（已宣布延长至2028年12月31日），每次短期旅游/商务停留不超过30天，需备返程机票和住宿证明。"
+    },
+    "wuhanAccess": {
+      "intro": "经北京（国航经马德里飞圣保罗）或经迪拜/多哈/亚的斯亚贝巴/欧洲转机抵达。",
+      "details": "武汉经京沪穗或中东飞圣保罗GRU/里约GIG，总时长约22-28小时；国航北京—马德里—圣保罗联程无需申根签（过境免签区核验）非常热门。",
+      "flightHours": "约22-28小时",
+      "roundTripRmbRange": [
+        9200,
+        17500
+      ],
+      "transferHubs": [
+        "马德里",
+        "迪拜/多哈",
+        "亚的斯亚贝巴",
+        "巴黎"
+      ]
+    },
+    "bestSeason": "5-9月(千湖沙漠/干爽) / 2月(狂欢节)",
+    "avgDailyBudgetRmb": 460
+  },
+  {
+    "worker": "americas-carib-south",
+    "slug": "co-bogota-medellin-coffee-cartagena",
+    "countryIso2": "CO",
+    "countryNameZh": "哥伦比亚",
+    "countryNameEn": "Colombia",
+    "continent": "South America",
+    "collection": "budget_paradise",
+    "regionLabel": "哥伦比亚咖啡轴心蜡棕谷·麦德林彩村与卡塔赫纳古城",
+    "routeFocus": "核心7日（波哥大黄金博物馆/蒙塞拉特山/锡帕基拉地下盐教堂-咖啡轴心萨伦托科科拉百米蜡棕榈山谷与精品庄园-麦德林13区涂鸦与瓜塔佩巨岩湖）+ 延长8日（卡塔赫纳世界遗产海滨城墙彩巷与罗萨里奥蓝海群岛-圣玛尔塔泰罗纳海滨雨林公园-巴里查拉石头古镇）",
+    "capitalZh": "波哥大",
+    "capitalEn": "Bogota",
+    "lat": 4.711,
+    "lng": -74.0721,
+    "visaForChinaPassport": {
+      "type": "电子签",
+      "summary": "持有效剩余≥180天美国或申根居留/签证（排除过境签）可免签停留90天；否则可在线申请哥伦比亚电子签eVisa，通常审理1-2周。"
+    },
+    "wuhanAccess": {
+      "intro": "经马德里、巴黎、阿姆斯特丹、法兰克福或伊斯坦布尔转机直飞波哥大BOG。",
+      "details": "无需美签有多条欧洲直飞选择（MAD/CDG/AMS/IST直航BOG），全程耗时约21-27小时。",
+      "flightHours": "约21-27小时",
+      "roundTripRmbRange": [
+        8600,
+        16500
+      ],
+      "transferHubs": [
+        "马德里",
+        "巴黎",
+        "阿姆斯特丹",
+        "伊斯坦布尔"
+      ]
+    },
+    "bestSeason": "12-3月 / 7-8月(相对干爽)",
+    "avgDailyBudgetRmb": 340
+  },
+  {
+    "worker": "americas-carib-south",
+    "slug": "ec-quito-cotopaxi-banos-galapagos",
+    "countryIso2": "EC",
+    "countryNameZh": "厄瓜多尔",
+    "countryNameEn": "Ecuador",
+    "continent": "South America",
+    "collection": "budget_paradise",
+    "regionLabel": "厄瓜多尔赤道古城·安第斯火山大道与加拉帕戈斯群岛",
+    "routeFocus": "核心7日（基多世界遗产老城与赤道纪念碑-奥塔瓦洛安第斯大集市-科托帕希雪顶火山与基洛托阿翡翠火山湖-巴尼奥斯云端秋千与魔鬼大锅瀑布）+ 延长8日（昆卡红顶教堂古城-飞抵加拉帕戈斯群岛圣克鲁斯/伊萨贝拉/圣克里斯托瓦尔自助跳岛观巨龟、蓝脚鲣鸟与海鬣蜥）",
+    "capitalZh": "基多",
+    "capitalEn": "Quito",
+    "lat": -0.1807,
+    "lng": -78.4678,
+    "visaForChinaPassport": {
+      "type": "电子签",
+      "summary": "注意：厄瓜多尔已于2024年7月暂停对中国护照免签政策，目前需提前在线申请电子签/领馆签证（务必行前核验最新政策）。"
+    },
+    "wuhanAccess": {
+      "intro": "经马德里或阿姆斯特丹直飞基多UIO/瓜亚基尔GYE最顺畅。",
+      "details": "荷航阿姆斯特丹与伊比利亚航空马德里均有直达航线赴厄瓜多尔，全程约22-28小时。",
+      "flightHours": "约22-28小时",
+      "roundTripRmbRange": [
+        9200,
+        17800
+      ],
+      "transferHubs": [
+        "阿姆斯特丹",
+        "马德里",
+        "巴拿马城"
+      ]
+    },
+    "bestSeason": "6-9月(高原旱季) / 全年(加拉帕戈斯)",
+    "avgDailyBudgetRmb": 580
+  },
+  {
+    "worker": "americas-carib-south",
+    "slug": "gy-georgetown-kaieteur-rupununi",
+    "countryIso2": "GY",
+    "countryNameZh": "圭亚那",
+    "countryNameEn": "Guyana",
+    "continent": "South America",
+    "collection": "global_flagship",
+    "regionLabel": "圭亚那凯厄图尔世界最大单级瀑布与亚马逊原始雨林",
+    "routeFocus": "核心7日（乔治敦圣乔治百年木教堂/斯塔布鲁克铁市集与德梅拉拉河-包机直击凯厄图尔瀑布226米磅礴单级飞瀑-埃塞奎博河殖民古岛）+ 延长8日（伊沃克拉马原始雨林空中树冠吊桥寻金刚鹦鹉与美洲豹-鲁普努尼草原原住民生态村-苏鲁马山观鸡冠伞鸟）",
+    "capitalZh": "乔治敦",
+    "capitalEn": "Georgetown",
+    "lat": 6.8013,
+    "lng": -58.1551,
+    "visaForChinaPassport": {
+      "type": "电子签",
+      "summary": "普通护照可提前在线办理许可批文后办理落地签，或赴圭驻华使馆办贴纸签，出发前须备返程机票、酒店与黄热病证明。"
+    },
+    "wuhanAccess": {
+      "intro": "经伦敦/阿姆斯特丹（接巴拿马/西班牙港）或纽约转机飞抵乔治敦GEO。",
+      "details": "无直飞航线，通常需2次以上中转（如伦敦—巴巴多斯/西班牙港—乔治敦），全程约25-32小时。",
+      "flightHours": "约25-32小时",
+      "roundTripRmbRange": [
+        11000,
+        21000
+      ],
+      "transferHubs": [
+        "西班牙港",
+        "纽约(需美签)",
+        "巴拿马城"
+      ]
+    },
+    "bestSeason": "2-4月 / 8-10月(相对干爽)",
+    "avgDailyBudgetRmb": 780
+  },
+  {
+    "worker": "americas-carib-south",
+    "slug": "py-asuncion-encarnacion-chaco",
+    "countryIso2": "PY",
+    "countryNameZh": "巴拉圭",
+    "countryNameEn": "Paraguay",
+    "continent": "South America",
+    "collection": "budget_paradise",
+    "regionLabel": "巴拉圭瓜拉尼耶稣会遗迹·亚松森与大查科荒野",
+    "routeFocus": "核心7日（亚松森洛佩斯宫/河滨大道与陶瓷湖镇阿雷瓜-伊帕卡拉伊湖-特立尼达与赫苏斯世界遗产红石瓜拉尼耶稣会传教区）+ 延长8日（恩卡纳西翁河滩与东方市衔接伊泰普巨型水电站/星期一瀑布-伊比库伊森林瀑布-大查科盐湖火烈鸟与门诺派小镇）",
+    "capitalZh": "亚松森",
+    "capitalEn": "Asuncion",
+    "lat": -25.2637,
+    "lng": -57.5759,
+    "visaForChinaPassport": {
+      "type": "贴纸签",
+      "summary": "巴拉圭尚未与中国建交，大陆护照办理签证程序相对复杂且须向驻第三国（如巴西、阿根廷等）领馆申请贴纸签，出发前务必确认。"
+    },
+    "wuhanAccess": {
+      "intro": "经马德里（欧罗巴航空直飞）或巴西圣保罗/阿根廷布宜诺斯艾利斯转机抵达。",
+      "details": "也可从伊瓜苏瀑布巴西侧直接跨友谊桥陆路进入东方市，总航程耗时约25-32小时。",
+      "flightHours": "约25-32小时",
+      "roundTripRmbRange": [
+        10500,
+        19800
+      ],
+      "transferHubs": [
+        "圣保罗",
+        "马德里",
+        "布宜诺斯艾利斯"
+      ]
+    },
+    "bestSeason": "5-9月(南半球凉季)",
+    "avgDailyBudgetRmb": 300
+  },
+  {
+    "worker": "americas-carib-south",
+    "slug": "sr-paramaribo-commewijne-brownsberg",
+    "countryIso2": "SR",
+    "countryNameZh": "苏里南",
+    "countryNameEn": "Suriname",
+    "continent": "South America",
+    "collection": "budget_paradise",
+    "regionLabel": "苏里南免签荷式木城·客家人印记与亚马逊上游",
+    "routeFocus": "核心7日（帕拉马里博世界遗产白色木屋老城/泽兰迪亚古堡/客家人百年会馆与清真寺犹太教堂比邻-科默韦讷河单车探旧种植园与海豚湾）+ 延长8日（布朗斯伯格雨林高原瀑布俯瞰巨湖-加利比海滩夜观棱皮龟产卵-苏里南河上游马龙人木舟村落生态营地）",
+    "capitalZh": "帕拉马里博",
+    "capitalEn": "Paramaribo",
+    "lat": 5.852,
+    "lng": -55.2038,
+    "visaForChinaPassport": {
+      "type": "免签",
+      "summary": "中苏互免普通护照签证（单次停留≤30天）！但所有旅客行前须在线缴纳电子旅游入境费（Entry Fee约50美元，以官网最新标准为准）并备黄热病疫苗证明。"
+    },
+    "wuhanAccess": {
+      "intro": "经阿姆斯特丹（荷航/苏里南航空直航）转机直抵帕拉马里博PBM最为便捷。",
+      "details": "武汉经京沪穗或香港飞阿姆斯特丹AMS后转约9.5小时直航苏里南，全程约22-28小时。",
+      "flightHours": "约22-28小时",
+      "roundTripRmbRange": [
+        9800,
+        18800
+      ],
+      "transferHubs": [
+        "阿姆斯特丹",
+        "巴拿马城"
+      ]
+    },
+    "bestSeason": "2-4月(小旱季) / 8-11月(大旱季)",
+    "avgDailyBudgetRmb": 460
+  },
+  {
+    "worker": "americas-carib-south",
+    "slug": "uy-montevideo-colonia-puntadeleste",
+    "countryIso2": "UY",
+    "countryNameZh": "乌拉圭",
+    "countryNameEn": "Uruguay",
+    "continent": "South America",
+    "collection": "global_flagship",
+    "regionLabel": "乌拉圭南美瑞士·科洛尼亚葡式古城与大西洋海岸",
+    "routeFocus": "核心7日（蒙得维的亚老城港口炭烤市场/拉姆布拉滨海长廊-科洛尼亚世界遗产鹅卵石灯塔古城-卡梅洛精品酒庄品丹娜红酒）+ 延长8日（埃斯特角城沙滩巨手与鲸鱼角白色迷宫建筑-何塞伊格纳西奥灯塔-卡沃波洛尼奥无电沙丘海狮保护区与圣特雷莎海滨古堡）",
+    "capitalZh": "蒙得维的亚",
+    "capitalEn": "Montevideo",
+    "lat": -34.9011,
+    "lng": -56.1645,
+    "visaForChinaPassport": {
+      "type": "贴纸签",
+      "summary": "持有效剩余≥1年（或视现行规则≥6个月）的美国、加拿大、英国、申根等签证可免签/快捷入境（经机场/指定口岸）；否则需提前办理乌拉圭贴纸签。"
+    },
+    "wuhanAccess": {
+      "intro": "最顺畅方式为先飞布宜诺斯艾利斯，再乘1-2小时跨河渡轮直达科洛尼亚或蒙得维的亚。",
+      "details": "亦可经马德里直飞蒙得维的亚MVD，总飞行耗时约24-30小时。",
+      "flightHours": "约24-30小时",
+      "roundTripRmbRange": [
+        9800,
+        18800
+      ],
+      "transferHubs": [
+        "布宜诺斯艾利斯",
+        "马德里",
+        "圣保罗"
+      ]
+    },
+    "bestSeason": "11-3月(南半球春夏)",
+    "avgDailyBudgetRmb": 660
+  },
+  {
+    "worker": "americas-carib-south",
+    "slug": "ve-canaima-angelfalls-losroques",
+    "countryIso2": "VE",
+    "countryNameZh": "委内瑞拉",
+    "countryNameEn": "Venezuela",
+    "continent": "South America",
+    "collection": "global_flagship",
+    "regionLabel": "委内瑞拉天使瀑布平顶山与罗克斯群岛玻璃海（含安全合规提示）",
+    "routeFocus": "核心7日（前置安全与换汇合规指引；经加拉加斯转飞世界遗产卡奈马国家公园-乘独木舟逆流丘伦河直击世界最高979米安赫尔天使瀑布与萨波水帘洞）+ 延长8日（大萨瓦纳红岩瀑布群与罗赖马平顶山边缘风光-飞抵洛斯罗克斯珊瑚礁国家公园白沙浅海浮潜与梅里达安第斯缆车）",
+    "capitalZh": "加拉加斯",
+    "capitalEn": "Caracas",
+    "lat": 10.4806,
+    "lng": -66.9036,
+    "visaForChinaPassport": {
+      "type": "贴纸签",
+      "summary": "须提前向委驻华使馆申请贴纸签，材料审核严谨；当前仍须高度关注最新安全预警与航线通畅情况。"
+    },
+    "wuhanAccess": {
+      "intro": "国际直飞选择极少，常经马德里、伊斯坦布尔或巴拿马转机抵达加拉加斯CCS。",
+      "details": "土航伊斯坦布尔与欧罗巴/伊比利亚马德里曾提供连接，受政策波动班次不稳，全程耗时约24-32小时。",
+      "flightHours": "约24-32小时",
+      "roundTripRmbRange": [
+        11000,
+        21500
+      ],
+      "transferHubs": [
+        "马德里",
+        "伊斯坦布尔",
+        "巴拿马城"
+      ]
+    },
+    "bestSeason": "6-11月(天使瀑布丰水) / 12-4月(干爽)",
+    "avgDailyBudgetRmb": 720
+  },
+  {
+    "worker": "americas-carib-south",
+    "slug": "aq-antarctic-peninsula-ushuaia",
+    "countryIso2": "AQ",
+    "countryNameZh": "南极洲",
+    "countryNameEn": "Antarctica",
+    "continent": "Antarctica",
+    "collection": "global_flagship",
+    "regionLabel": "南极半岛史诗探险（乌斯怀亚登船·德雷克海峡·天堂湾与企鹅王国）",
+    "routeFocus": "核心7日（武汉经布市抵阿根廷乌斯怀亚预留缓冲并备极地装备-登IAATO小型抗冰探险船南渡德雷克海峡-南设得兰群岛欺骗岛火山湾与半月岛帽带企鹅首登）+ 延长8日（深入南极半岛库佛维尔岛/尼科港冰崩/天堂湾与勒梅尔冰山水道冲锋舟巡航-洛克罗伊港企鹅邮局与北返乌斯怀亚）",
+    "capitalZh": "麦克默多站（科研）",
+    "capitalEn": "McMurdo Station (Research)",
+    "lat": -64.8255,
+    "lng": -63.497,
+    "visaForChinaPassport": {
+      "type": "贴纸签",
+      "summary": "南极洲本身无签证要求，但须持有登船门户国签证——常规出发地为阿根廷乌斯怀亚（持有效美签可快捷/免签入境阿根廷！）或智利蓬塔阿雷纳斯（持美/加签免签）。"
+    },
+    "wuhanAccess": {
+      "intro": "先从武汉跨洋飞抵阿根廷布宜诺斯艾利斯，再转3.5小时国内航班至乌斯怀亚登船。",
+      "details": "全程武汉—中东/欧洲枢纽—布宜诺斯艾利斯—乌斯怀亚USH，含转机常需30-38小时，强烈建议提前2天抵达乌斯怀亚以防航班延误错过船期！",
+      "flightHours": "约30-38小时(至乌斯怀亚)",
+      "roundTripRmbRange": [
+        13500,
+        26000
+      ],
+      "transferHubs": [
+        "布宜诺斯艾利斯",
+        "乌斯怀亚",
+        "圣地亚哥/蓬塔阿雷纳斯"
+      ]
+    },
+    "bestSeason": "11-3月(南半球夏季通航期)",
+    "avgDailyBudgetRmb": 5500
+  },
+  {
+    "worker": "oceania",
+    "slug": "fj-viti-levu-mamanuca-yasawa",
+    "countryIso2": "FJ",
+    "countryNameZh": "斐济",
+    "countryNameEn": "Fiji",
+    "continent": "Oceania",
+    "collection": "global_flagship",
+    "regionLabel": "斐济免签南太群岛（主岛·玛玛努卡·亚萨瓦群岛跳岛）",
+    "routeFocus": "核心7日（楠迪沉睡巨人兰花园/泥浆温泉-丹娜努港乘船跳玛玛努卡群岛漂浮酒吧与珊瑚浅滩-珊瑚海岸河舟卡瓦仪式与贝卡礁）+ 延长8日（亚萨瓦群岛北上蓝泻湖海洞/与野生魔鬼鱼同游-塔韦乌尼花园岛国际日期变更线与布马三叠瀑布-苏瓦斐济博物馆）",
+    "capitalZh": "苏瓦",
+    "capitalEn": "Suva",
+    "lat": -18.1248,
+    "lng": 178.4501,
+    "visaForChinaPassport": {
+      "type": "免签",
+      "summary": "中斐互免普通护照签证，免签停留最长可达30天-4个月（常规旅游入境批给最高4个月，须备返程机票及住宿订单）。"
+    },
+    "wuhanAccess": {
+      "intro": "经香港直飞斐济楠迪最快，也可经东京、新加坡或悉尼中转。",
+      "details": "武汉飞香港（约2小时）后转斐济航空直飞楠迪（约10小时）；亦可经新加坡或东京成田转机，外岛度假村需另接驳双体船或水飞。",
+      "flightHours": "约14-18小时",
+      "roundTripRmbRange": [
+        5200,
+        9800
+      ],
+      "transferHubs": [
+        "香港国际",
+        "新加坡樟宜",
+        "东京成田"
+      ]
+    },
+    "bestSeason": "5-10月（南半球干季）",
+    "avgDailyBudgetRmb": 1250
+  },
+  {
+    "worker": "oceania",
+    "slug": "pf-tahiti-moorea-borabora-rangiroa",
+    "countryIso2": "PF",
+    "countryNameZh": "法属波利尼西亚",
+    "countryNameEn": "French Polynesia",
+    "continent": "Oceania",
+    "collection": "global_flagship",
+    "regionLabel": "法属波利尼西亚大溪地·茉莉雅与波拉波拉玻璃泻湖",
+    "routeFocus": "核心7日（帕皮提黑沙滩集市与大溪地环岛瀑布-渡轮30分钟登茉莉雅岛与魔鬼鱼鲨鱼浮潜及菠萝山谷-胡阿希内古神庙泻湖岛）+ 延长8日（飞抵波拉波拉岛奥特马努山泻湖选控费精品民宿玩转马蒂拉白沙滩-伦吉拉环礁潜流观海豚粉沙滩与提克豪环礁）",
+    "capitalZh": "帕皮提",
+    "capitalEn": "Papeete",
+    "lat": -17.5516,
+    "lng": -149.5585,
+    "visaForChinaPassport": {
+      "type": "贴纸签",
+      "summary": "属法国海外集体领地，普通申根签不自动通用，须单独申请法国海外领地签（DROM-CTOM，含6个月以上多次法国签豁免条款或通过指定认证旅行社享团队免签，行前务必核实法国签证中心细则）。"
+    },
+    "wuhanAccess": {
+      "intro": "无直飞，主流经东京成田、奥克兰、巴黎或美国西岸转机抵达帕皮提。",
+      "details": "武汉直飞东京成田后转大溪地航空（季节航线）直飞帕皮提最为省心免美签；亦可经奥克兰（需NZ签）或旧金山/洛杉矶（需美签）转飞，再接短航飞波拉波拉。",
+      "flightHours": "约16-24小时",
+      "roundTripRmbRange": [
+        8500,
+        18000
+      ],
+      "transferHubs": [
+        "东京成田",
+        "奥克兰",
+        "洛杉矶/旧金山"
+      ]
+    },
+    "bestSeason": "5-10月（南半球干季）",
+    "avgDailyBudgetRmb": 3200
+  },
+  {
+    "worker": "oceania",
+    "slug": "ck-rarotonga-aitutaki-lagoon",
+    "countryIso2": "CK",
+    "countryNameZh": "库克群岛",
+    "countryNameEn": "Cook Islands",
+    "continent": "Oceania",
+    "collection": "global_flagship",
+    "regionLabel": "库克群岛免签拉罗汤加与艾图塔基“一脚岛”天国泻湖",
+    "routeFocus": "核心7日（拉罗汤加岛环岛巴士玩转穆里泻湖夜市与海鲜-跨岛步道攀尖针峰-阿罗阿海洋保护区浮潜与原住民海岛歌舞盛宴）+ 延长8日（短飞艾图塔基岛乘舟畅游全球最美蓝绿泻湖-“一脚岛”护照盖章与无人白沙洲浮潜-阿蒂乌石灰岩溶洞咖啡生态村）",
+    "capitalZh": "阿瓦鲁阿",
+    "capitalEn": "Avarua",
+    "lat": -21.2075,
+    "lng": -159.7755,
+    "visaForChinaPassport": {
+      "type": "免签",
+      "summary": "库克群岛对中国普通护照实行免签停留31天（须持返程机票及住宿证明）；注意若经新西兰奥克兰中转仍须持有效新西兰过境签或旅游签！"
+    },
+    "wuhanAccess": {
+      "intro": "无直飞，主流经奥克兰或悉尼转飞拉罗汤加（须提前备好澳/新过境或旅游签）。",
+      "details": "武汉飞广州/上海转奥克兰（约13-16小时），再搭新西兰航空/捷星飞拉罗汤加（约4小时）；亦可经悉尼直飞，注意留出充足中转时间。",
+      "flightHours": "约18-24小时",
+      "roundTripRmbRange": [
+        6800,
+        13200
+      ],
+      "transferHubs": [
+        "奥克兰（需NZ签）",
+        "悉尼（需澳签）",
+        "檀香山"
+      ]
+    },
+    "bestSeason": "5-10月（南半球干季）",
+    "avgDailyBudgetRmb": 1450
+  },
+  {
+    "worker": "oceania",
+    "slug": "nc-noumea-isleofpines-lifou",
+    "countryIso2": "NC",
+    "countryNameZh": "新喀里多尼亚",
+    "countryNameEn": "New Caledonia",
+    "continent": "Oceania",
+    "collection": "global_flagship",
+    "regionLabel": "新喀里多尼亚南太小法国·松岛天然泳池与洛亚蒂群岛",
+    "routeFocus": "核心7日（努美阿柠檬湾法棍咖啡/芝巴欧文化中心/阿梅代灯塔环礁-快船/短飞登松岛奥罗湾天然珊瑚泳池与传统独木舟乌皮湾巡航）+ 延长8日（利富岛悬崖白沙滩与香草园-乌韦阿岛25公里新月白沙滩-大主岛西海岸世界著名心形红树林与布拉伊海蚀岩）",
+    "capitalZh": "努美阿",
+    "capitalEn": "Nouméa",
+    "lat": -22.2758,
+    "lng": 166.458,
+    "visaForChinaPassport": {
+      "type": "贴纸签",
+      "summary": "属法国海外特别集体，需申请法国海外领地旅游签（CTOM），或符合持有特定有效法国多次申根签等豁免条件；出行前必查法签中心最新公告。"
+    },
+    "wuhanAccess": {
+      "intro": "无直飞，主流经东京成田、新加坡、悉尼或布里斯班转飞努美阿。",
+      "details": "武汉直飞东京成田或经新加坡中转喀里多尼亚航空（Aircalin）飞努美阿（可避开澳洲签证），也可经悉尼/布里斯班/奥克兰转机（须澳新签证）。",
+      "flightHours": "约14-22小时",
+      "roundTripRmbRange": [
+        6200,
+        12500
+      ],
+      "transferHubs": [
+        "新加坡樟宜",
+        "东京成田",
+        "悉尼"
+      ]
+    },
+    "bestSeason": "9-11月 / 4-5月（南半球春秋）",
+    "avgDailyBudgetRmb": 1650
+  },
+  {
+    "worker": "oceania",
+    "slug": "vu-efate-tanna-yasur-santo",
+    "countryIso2": "VU",
+    "countryNameZh": "瓦努阿图",
+    "countryNameEn": "Vanuatu",
+    "continent": "Oceania",
+    "collection": "global_flagship",
+    "regionLabel": "瓦努阿图免签伊苏尔活火山与圣埃斯皮里图蓝洞",
+    "routeFocus": "核心7日（维拉港海滨市场/海德威海底邮局潜寄明信片/梅莱瀑布与蓝泻湖-飞抵塔纳岛越野夜登伊苏尔火山口近观震撼岩浆烟花）+ 延长8日（塔纳原始部落树屋-飞抵桑托岛南达与马特乌鲁玻璃蓝洞划舟-香槟白沙滩与百万美元角二战海底遗迹浮潜）",
+    "capitalZh": "维拉港",
+    "capitalEn": "Port Vila",
+    "lat": -17.7333,
+    "lng": 168.3273,
+    "visaForChinaPassport": {
+      "type": "免签",
+      "summary": "瓦努阿图对中国普通护照实行免签政策，单次停留最长可达120天，备好往返机票及住宿订单即可。"
+    },
+    "wuhanAccess": {
+      "intro": "无直飞，主流经悉尼、布里斯班、奥克兰或斐济楠迪转飞维拉港。",
+      "details": "武汉飞广州/香港转悉尼或经香港—斐济楠迪再衔接短程航段飞往维拉港鲍尔菲尔德机场；注意部分澳大利亚转机需提前持有有效澳洲过境签/旅游签。",
+      "flightHours": "约16-24小时",
+      "roundTripRmbRange": [
+        6200,
+        11800
+      ],
+      "transferHubs": [
+        "斐济楠迪",
+        "悉尼",
+        "布里斯班"
+      ]
+    },
+    "bestSeason": "5-10月（南半球干季）",
+    "avgDailyBudgetRmb": 1050
+  },
+  {
+    "worker": "oceania",
+    "slug": "ws-upolu-tosua-savaii",
+    "countryIso2": "WS",
+    "countryNameZh": "萨摩亚",
+    "countryNameEn": "Samoa",
+    "continent": "Oceania",
+    "collection": "global_flagship",
+    "regionLabel": "萨摩亚免签苏阿天然海沟泳池与萨瓦伊火山原始岛",
+    "routeFocus": "核心7日（阿皮亚集市/史蒂文森故居-乌波卢岛苏阿30米翡翠海沟泳池跳水-拉洛马努海滩住传统无墙海风草棚Fale与皮乌拉洞穴清泉）+ 延长8日（渡轮赴原始大岛萨瓦伊-阿洛法加巨型喷水岩孔-萨勒奥拉火山熔岩教堂遗址与法莱卢波树冠吊桥及马诺诺无车岛）",
+    "capitalZh": "阿皮亚",
+    "capitalEn": "Apia",
+    "lat": -13.8507,
+    "lng": -171.7514,
+    "visaForChinaPassport": {
+      "type": "免签",
+      "summary": "中萨互免普通护照签证，单次入境免签停留最长30天（每180天累计不超90天），需备返程机票。"
+    },
+    "wuhanAccess": {
+      "intro": "无直飞，通常经香港—斐济楠迪或新西兰奥克兰/布里斯班转机飞抵阿皮亚。",
+      "details": "无澳大利亚/新西兰签证者推荐“武汉—香港—斐济楠迪—阿皮亚”全免签联程路线，避开澳新过境签麻烦；含中转约16-24小时。",
+      "flightHours": "约16-24小时",
+      "roundTripRmbRange": [
+        6200,
+        12000
+      ],
+      "transferHubs": [
+        "斐济楠迪",
+        "奥克兰",
+        "布里斯班"
+      ]
+    },
+    "bestSeason": "5-10月（南半球干季）",
+    "avgDailyBudgetRmb": 920
+  },
+  {
+    "worker": "oceania",
+    "slug": "to-tongatapu-vavau-haapai-whales",
+    "countryIso2": "TO",
+    "countryNameZh": "汤加",
+    "countryNameEn": "Tonga",
+    "continent": "Oceania",
+    "collection": "global_flagship",
+    "regionLabel": "汤加免签南太王国·瓦瓦乌群岛座头鲸共游与哈派环礁",
+    "routeFocus": "核心7日（汤加塔布岛努库阿洛法王宫/数公里喷水岩岸/三石门古遗迹与阿纳胡卢洞穴泳池-艾瓦岛古老雨林绝壁与天然石桥）+ 延长8日（飞抵瓦瓦乌群岛乘持证船下海与座头鲸母子共游/燕子洞浮潜-哈派群岛原生态孤岛白沙滩与卡瓦音乐之夜）",
+    "capitalZh": "努库阿洛法",
+    "capitalEn": "Nukuʻalofa",
+    "lat": -21.1394,
+    "lng": -175.2049,
+    "visaForChinaPassport": {
+      "type": "免签",
+      "summary": "中汤互免普通护照签证，单次入境免签停留最长30天，凭有效护照及返程机票即可入境。"
+    },
+    "wuhanAccess": {
+      "intro": "无直飞，推荐经香港—斐济楠迪免签中转，或经奥克兰/悉尼转机。",
+      "details": "经斐济楠迪衔接斐济航空每周数班飞努库阿洛法（航程约1.5小时）最为免签省心；若去瓦瓦乌观鲸需再转汤加境内短航线。",
+      "flightHours": "约16-24小时",
+      "roundTripRmbRange": [
+        6600,
+        12800
+      ],
+      "transferHubs": [
+        "斐济楠迪",
+        "奥克兰",
+        "悉尼"
+      ]
+    },
+    "bestSeason": "7-10月（座头鲸共游巅峰季）",
+    "avgDailyBudgetRmb": 1100
+  },
+  {
+    "worker": "oceania",
+    "slug": "pw-koror-rockislands-peleliu",
+    "countryIso2": "PW",
+    "countryNameZh": "帕劳",
+    "countryNameEn": "Palau",
+    "continent": "Oceania",
+    "collection": "global_flagship",
+    "regionLabel": "帕劳洛克群岛上帝水族箱·牛奶湖与水母湖浮潜",
+    "routeFocus": "核心7日（科罗尔出海世界遗产洛克群岛西线牛奶湖火山泥/鲨鱼城/大断层/德国水道魔鬼鱼-水母湖与干贝城无人长滩沙洲）+ 延长8日（巴伯尔图阿普大岛安德茂瀑布与古代石柱-佩莱利乌二战历史海岛-红树林独木舟探秘与卡扬埃尔北环礁玻璃海）",
+    "capitalZh": "恩吉鲁穆德",
+    "capitalEn": "Ngerulmud",
+    "lat": 7.5004,
+    "lng": 134.6243,
+    "visaForChinaPassport": {
+      "type": "落地签",
+      "summary": "对所有国籍实行免费30天落地签（入境须签署环保誓词并缴纳离境/环保税，一般含在机票或现场缴纳100美元），自由行散客不受团队限制影响。"
+    },
+    "wuhanAccess": {
+      "intro": "无直飞，主流经香港、台北（需证件合规）、首尔、东京或马尼拉转飞科罗尔。",
+      "details": "最方便路线为武汉飞香港（约2小时）转大湾区/包机或经首尔仁川、马尼拉转飞帕劳罗曼·莫图国际机场，避开关岛即可无需美签。",
+      "flightHours": "约9-14小时",
+      "roundTripRmbRange": [
+        4200,
+        8200
+      ],
+      "transferHubs": [
+        "香港国际",
+        "首尔仁川",
+        "马尼拉"
+      ]
+    },
+    "bestSeason": "11-4月（北半球干季）",
+    "avgDailyBudgetRmb": 1350
+  },
+  {
+    "worker": "oceania",
+    "slug": "fm-pohnpei-nanmadol-chuuk-yap",
+    "countryIso2": "FM",
+    "countryNameZh": "密克罗尼西亚联邦",
+    "countryNameEn": "Micronesia",
+    "continent": "Oceania",
+    "collection": "global_flagship",
+    "regionLabel": "密克罗尼西亚免签南马都尔海上巨石城与楚克沉船泻湖",
+    "routeFocus": "核心7日（波纳佩岛探世界遗产南马都尔玄武岩海上巨石古城-凯皮罗希瀑布/索克斯岩攀登与安特环礁无人岛珊瑚浮潜）+ 延长8日（联航跳岛飞楚克泻湖探世界级二战沉船水下博物馆-雅浦岛探访巨型石币古村与德国水道魔鬼鱼清洁站）",
+    "capitalZh": "帕利基尔",
+    "capitalEn": "Palikir",
+    "lat": 6.9248,
+    "lng": 158.1611,
+    "visaForChinaPassport": {
+      "type": "免签",
+      "summary": "密克罗尼西亚联邦对中国普通护照免签停留30天（可延期至60天），需备返程机票；注意若经关岛中转则必须持有效美国签证！"
+    },
+    "wuhanAccess": {
+      "intro": "绝大多数航线依赖美联航跳岛航班经关岛进出，需美签中转。",
+      "details": "主流经马尼拉/东京/首尔飞关岛（须持美签），再搭著名的“跳岛航线（Island Hopper）”依次飞抵楚克、波纳佩；亦可关注经巴布亚新几内亚莫尔兹比港转波纳佩的免美签选项。",
+      "flightHours": "约18-28小时",
+      "roundTripRmbRange": [
+        7500,
+        14500
+      ],
+      "transferHubs": [
+        "关岛（需美签）",
+        "马尼拉",
+        "莫尔兹比港"
+      ]
+    },
+    "bestSeason": "12-4月（北半球干季）",
+    "avgDailyBudgetRmb": 1080
+  },
+  {
+    "worker": "oceania",
+    "slug": "mh-majuro-arno-bikini-atolls",
+    "countryIso2": "MH",
+    "countryNameZh": "马绍尔群岛",
+    "countryNameEn": "Marshall Islands",
+    "continent": "Oceania",
+    "collection": "global_flagship",
+    "regionLabel": "马绍尔群岛珍珠环礁·马朱罗与阿尔诺无人白沙",
+    "routeFocus": "核心7日（马朱罗狭长珊瑚环礁从劳拉白沙滩到丽塔角-阿莱莱博物馆探波浪星图导航术-埃内科环礁小岛日游浮潜与传统帆船体验）+ 延长8日（快艇横渡至阿尔诺环礁爱之长滩与传统织席渔村-贾卢伊特环礁历史遗迹与红树林蓝水慢生活）",
+    "capitalZh": "马朱罗",
+    "capitalEn": "Majuro",
+    "lat": 7.0897,
+    "lng": 171.3803,
+    "visaForChinaPassport": {
+      "type": "贴纸签",
+      "summary": "须提前向马绍尔群岛驻外使馆或移民局申请入境签证；经关岛/檀香山转机同样必须持有效美国签证。"
+    },
+    "wuhanAccess": {
+      "intro": "无直飞，依赖美联航“跳岛航线”经关岛或夏威夷檀香山转机抵达马朱罗。",
+      "details": "通常经日韩/香港飞关岛或檀香山（均须有效美签），再衔接美联航Island Hopper飞马朱罗，也可经斐济楠迪—基里巴斯塔拉瓦曲折转机。",
+      "flightHours": "约20-30小时",
+      "roundTripRmbRange": [
+        8200,
+        16000
+      ],
+      "transferHubs": [
+        "关岛（需美签）",
+        "檀香山（需美签）",
+        "楠迪/塔拉瓦"
+      ]
+    },
+    "bestSeason": "12-4月（相对干爽季）",
+    "avgDailyBudgetRmb": 1150
+  },
+  {
+    "worker": "oceania",
+    "slug": "pg-portmoresby-mt-hagen-rabaul",
+    "countryIso2": "PG",
+    "countryNameZh": "巴布亚新几内亚",
+    "countryNameEn": "Papua New Guinea",
+    "continent": "Oceania",
+    "collection": "global_flagship",
+    "regionLabel": "巴布亚新几内亚高地部落面具·拉包尔火山与珊瑚海（含安全提示）",
+    "routeFocus": "核心7日（前置治安与本地向导提示；莫尔兹比港自然公园观极乐鸟与议会大厅-飞抵西部高地芒特哈根探访阿萨罗泥人部落与瓦吉谷传统盛装文化）+ 延长8日（塞皮克河独木舟木雕精灵屋-东新不列颠拉包尔活火山湾-图菲峡湾珊瑚悬崖浮潜）",
+    "capitalZh": "莫尔兹比港",
+    "capitalEn": "Port Moresby",
+    "lat": -9.4438,
+    "lng": 147.1803,
+    "visaForChinaPassport": {
+      "type": "贴纸签",
+      "summary": "通常需提前向使领馆申办旅游签（部分时期电子签e-Visa系统对华受理受限或不稳定），出发前务必通过使馆确认最新办理通道。"
+    },
+    "wuhanAccess": {
+      "intro": "无直飞，主流经广州、香港、新加坡或布里斯班转飞莫尔兹比港。",
+      "details": "武汉飞广州/香港/新加坡后转新几内亚航空（Air Niugini）直飞莫尔兹比港（约6-8小时）；国内各省之间全靠小型支线航班接驳。",
+      "flightHours": "约12-19小时",
+      "roundTripRmbRange": [
+        5800,
+        11500
+      ],
+      "transferHubs": [
+        "广州白云",
+        "香港国际",
+        "新加坡樟宜"
+      ]
+    },
+    "bestSeason": "5-10月（南半球干季）",
+    "avgDailyBudgetRmb": 1450
+  },
+  {
+    "worker": "oceania",
+    "slug": "sb-honiara-gizo-marovo-lagoon",
+    "countryIso2": "SB",
+    "countryNameZh": "所罗门群岛",
+    "countryNameEn": "Solomon Islands",
+    "continent": "Oceania",
+    "collection": "global_flagship",
+    "regionLabel": "所罗门群岛免签瓜岛历史·马罗沃双环礁与吉佐潜海",
+    "routeFocus": "核心7日（霍尼亚拉瓜达尔卡纳尔二战纪念地/马塔尼科瀑布与博内吉海岸沉船浮潜-沙岛与萨沃火山岛观海豚及地热煮蛋）+ 延长8日（飞抵西部省蒙达与世界最大咸水双环礁马罗沃泻湖木雕村-吉佐岛肯尼迪岛与澄澈珊瑚潜点）",
+    "capitalZh": "霍尼亚拉",
+    "capitalEn": "Honiara",
+    "lat": -9.4456,
+    "lng": 159.9729,
+    "visaForChinaPassport": {
+      "type": "免签",
+      "summary": "中索互免普通护照签证（2024年12月28日生效），单次停留最长30天（每180天累计不超90天）。"
+    },
+    "wuhanAccess": {
+      "intro": "无直飞，主流经布里斯班、斐济楠迪或莫尔兹比港中转飞抵霍尼亚拉。",
+      "details": "武汉飞广州/香港转布里斯班或经香港—斐济楠迪转飞所罗门航空抵达霍尼亚拉，外岛潜水点需搭螺旋桨小飞机前往。",
+      "flightHours": "约18-26小时",
+      "roundTripRmbRange": [
+        7000,
+        13000
+      ],
+      "transferHubs": [
+        "斐济楠迪",
+        "布里斯班",
+        "莫尔兹比港"
+      ]
+    },
+    "bestSeason": "5-10月（南半球相对干季）",
+    "avgDailyBudgetRmb": 1050
+  },
+  {
+    "worker": "oceania",
+    "slug": "ki-tarawa-abemama-kiritimati",
+    "countryIso2": "KI",
+    "countryNameZh": "基里巴斯",
+    "countryNameEn": "Kiribati",
+    "continent": "Oceania",
+    "collection": "global_flagship",
+    "regionLabel": "基里巴斯免签赤道环礁·塔拉瓦与地球最早日出圣诞岛",
+    "routeFocus": "核心7日（南塔拉瓦贝蒂奥二战岸防遗迹与跨礁长堤-乘独木舟北渡北塔拉瓦探访原始茅草渔村、传统Maneaba议事堂与退潮白沙洲）+ 延长8日（短飞阿贝马马环礁静谧白滩与浮潜-或延伸衔接跨国际日期变更线的圣诞岛看百万海鸟与迎接地球第一缕晨光）",
+    "capitalZh": "塔拉瓦",
+    "capitalEn": "Tarawa",
+    "lat": 1.3382,
+    "lng": 173.0176,
+    "visaForChinaPassport": {
+      "type": "免签",
+      "summary": "基里巴斯对中国普通护照实行免签政策，旅游停留最长30天（实际口径可延展至90天，以边检为准，须备返程机票）。"
+    },
+    "wuhanAccess": {
+      "intro": "无直飞，须经香港—斐济楠迪或布里斯班/瑙鲁中转飞往塔拉瓦。",
+      "details": "最常用路径为“武汉—香港—斐济楠迪—塔拉瓦”（斐济航空执飞楠迪至塔拉瓦约3小时），班次稀少每周仅数班，务必预留充足转机缓冲。",
+      "flightHours": "约20-30小时",
+      "roundTripRmbRange": [
+        8500,
+        15500
+      ],
+      "transferHubs": [
+        "斐济楠迪",
+        "布里斯班",
+        "檀香山（圣诞岛线）"
+      ]
+    },
+    "bestSeason": "5-10月（相对干爽少雨）",
+    "avgDailyBudgetRmb": 980
+  },
+  {
+    "worker": "oceania",
+    "slug": "nr-yaren-anibare-buada-ring",
+    "countryIso2": "NR",
+    "countryNameZh": "瑙鲁",
+    "countryNameEn": "Nauru",
+    "continent": "Oceania",
+    "collection": "global_flagship",
+    "regionLabel": "瑙鲁世界最小岛国·环岛19公里与磷矿尖峰奇岩",
+    "routeFocus": "核心7日（骑行/步行环岛19公里串联亚伦国会与阿尼巴雷珊瑚礁尖峰海湾-司令脊探二战遗迹与外星般的磷矿尖石林-布阿达内陆泻湖椰林）+ 延长8日（莫夸地下溶洞水井-深海海钓与阿尼巴雷日出-磷酸盐悬臂老码头、岛国集市人文慢游及衔接南太回程）",
+    "capitalZh": "亚伦",
+    "capitalEn": "Yaren",
+    "lat": -0.5477,
+    "lng": 166.9209,
+    "visaForChinaPassport": {
+      "type": "贴纸签",
+      "summary": "须提前通过瑙鲁驻华使馆或官方移民邮件渠道提交材料申请签证（附酒店确认与返程机票，审批偏慢需留足1个月以上）。"
+    },
+    "wuhanAccess": {
+      "intro": "无直飞，主流经布里斯班、斐济楠迪或基里巴斯塔拉瓦转瑙鲁航空。",
+      "details": "常见走法为“武汉—香港—楠迪—瑙鲁”或经布里斯班（须澳签）搭瑙鲁航空直飞，航班频次稀疏，通常需配合每周班表规划停留。",
+      "flightHours": "约20-32小时",
+      "roundTripRmbRange": [
+        8500,
+        16000
+      ],
+      "transferHubs": [
+        "斐济楠迪",
+        "布里斯班",
+        "基里巴斯塔拉瓦"
+      ]
+    },
+    "bestSeason": "5-10月（相对干爽）",
+    "avgDailyBudgetRmb": 1100
+  },
+  {
+    "worker": "oceania",
+    "slug": "tv-funafuti-conservation-atoll",
+    "countryIso2": "TV",
+    "countryNameZh": "图瓦卢",
+    "countryNameEn": "Tuvalu",
+    "continent": "Oceania",
+    "collection": "global_flagship",
+    "regionLabel": "图瓦卢环礁明珠·跑道夜市与富纳富提海洋保护区",
+    "routeFocus": "核心7日（经斐济苏瓦飞抵富纳富提-日落漫步与打球纳凉的机场跑道奇景-乘船深入富纳富提海洋保护区6座无人珊瑚小岛浮潜看海龟与巨蚌）+ 延长8日（图瓦卢集邮局/妇女编织工坊与传统Maneapa歌舞夜-南端二战美军基地遗迹与北端退潮珊瑚沙洲气候人文慢游）",
+    "capitalZh": "富纳富提",
+    "capitalEn": "Funafuti",
+    "lat": -8.5211,
+    "lng": 179.1962,
+    "visaForChinaPassport": {
+      "type": "落地签",
+      "summary": "对包括中国在内的多数国家提供机场落地签（停留最长1个月，免费或按最新规定缴费，需备返程机票与住宿证明）。"
+    },
+    "wuhanAccess": {
+      "intro": "无直飞，唯一常规通道为经斐济楠迪/苏瓦转飞富纳富提。",
+      "details": "“武汉—香港—斐济楠迪—苏瓦—富纳富提”全免签衔接，斐济航空每周执飞仅约2-3班ATR小飞机，行李限重严格且易受天气延误。",
+      "flightHours": "约20-32小时",
+      "roundTripRmbRange": [
+        8800,
+        16500
+      ],
+      "transferHubs": [
+        "斐济楠迪",
+        "斐济苏瓦"
+      ]
+    },
+    "bestSeason": "5-10月（南半球相对干季）",
+    "avgDailyBudgetRmb": 980
+  },
+  {
+    "worker": "africa-north-east",
+    "slug": "tn-tunis-sidibousaid-sahara-djerba",
+    "countryIso2": "TN",
+    "countryNameZh": "突尼斯",
+    "countryNameEn": "Tunisia",
+    "continent": "Africa",
+    "collection": "budget_paradise",
+    "regionLabel": "突尼斯免签蓝白小镇·迦太基遗迹与撒哈拉星战沙海",
+    "routeFocus": "核心7日（突尼斯老城麦地那/巴尔多马赛克馆/迦太基遗址-西迪布赛义德地中海蓝白小镇-凯鲁万大清真寺与世界遗产埃尔杰姆古罗马斗兽场）+ 延长8日（马特马塔地下穴居屋-杜兹撒哈拉驼队与托泽尔盐湖海市蜃楼/星球大战片场-杰尔巴岛街头壁画与海滨）",
+    "capitalZh": "突尼斯",
+    "capitalEn": "Tunis",
+    "lat": 36.8065,
+    "lng": 10.1815,
+    "visaForChinaPassport": {
+      "type": "免签",
+      "summary": "突尼斯对中国普通护照实行免签停留最长90天（需备好返程机票、酒店确认单等辅助材料）。"
+    },
+    "wuhanAccess": {
+      "intro": "无直飞，主流经迪拜、多哈或伊斯坦布尔转机抵达突尼斯迦太基机场。",
+      "details": "武汉飞北上广或直飞迪拜后转卡塔尔航空、土耳其航空或阿联酋航空飞突尼斯（TUN），免办欧洲过境签最省心，总耗时约15-21小时。",
+      "flightHours": "约15-21小时",
+      "roundTripRmbRange": [
+        4800,
+        8200
+      ],
+      "transferHubs": [
+        "迪拜国际",
+        "多哈哈马德",
+        "伊斯坦布尔"
+      ]
+    },
+    "bestSeason": "3-5月 / 9-11月",
+    "avgDailyBudgetRmb": 390
+  },
+  {
+    "worker": "africa-north-east",
+    "slug": "dz-algiers-constantine-timgad-tassili",
+    "countryIso2": "DZ",
+    "countryNameZh": "阿尔及利亚",
+    "countryNameEn": "Algeria",
+    "continent": "Africa",
+    "collection": "budget_paradise",
+    "regionLabel": "阿尔及利亚白色之城·天空悬桥君士坦丁与撒哈拉岩画",
+    "routeFocus": "核心7日（阿尔及尔卡斯巴世界遗产白城与蒂帕萨临海罗马古城-君士坦丁百米峡谷七座悬索桥-蒂姆加德与杰米拉北非最完整古罗马城市）+ 延长8日（姆扎卜河谷五座世界遗产沙漠古城-飞抵贾奈特深入塔西利恩阿耶红石林史前岩画与撒哈拉星海露营）",
+    "capitalZh": "阿尔及尔",
+    "capitalEn": "Algiers",
+    "lat": 36.7538,
+    "lng": 3.0588,
+    "visaForChinaPassport": {
+      "type": "贴纸签",
+      "summary": "须提前向阿尔及利亚使领馆递交材料申办贴纸旅游签（常需当地认证旅行社出具邀请函），南部撒哈拉亦需跟正规授权向导；部分时段南部落地政策须提前核实。"
+    },
+    "wuhanAccess": {
+      "intro": "经北京转阿尔及利亚航空直飞，或经迪拜/多哈/伊斯坦布尔中转。",
+      "details": "武汉飞北京首都后转阿尔及利亚航空直飞阿尔及尔（约11-12小时），亦可经多哈/迪拜/伊斯坦布尔转机；南部贾奈特须再转境内航段。",
+      "flightHours": "约15-21小时",
+      "roundTripRmbRange": [
+        5200,
+        9200
+      ],
+      "transferHubs": [
+        "北京首都",
+        "多哈哈马德",
+        "伊斯坦布尔"
+      ]
+    },
+    "bestSeason": "10-4月（撒哈拉探险窗）",
+    "avgDailyBudgetRmb": 480
+  },
+  {
+    "worker": "africa-north-east",
+    "slug": "ly-tripoli-leptis-ghadames-reference",
+    "countryIso2": "LY",
+    "countryNameZh": "利比亚",
+    "countryNameEn": "Libya",
+    "continent": "Africa",
+    "collection": "global_flagship",
+    "regionLabel": "利比亚地中海罗马巨城与撒哈拉珍珠绿洲文化志（高安全风险预警）",
+    "routeFocus": "核心7日（严格前置外交部高安全风险与许可核查预警；地理人文志梳理的黎波里红堡老城-世界遗产大莱普提斯震撼海滨古罗马遗迹-塞卜拉泰临海剧场）+ 延长8日（沙漠珍珠古达米斯世界遗产白泥迷宫古城-昔兰尼古希腊遗址与阿卡库斯撒哈拉岩画档案，附突尼斯安全替代线）",
+    "capitalZh": "的黎波里",
+    "capitalEn": "Tripoli",
+    "lat": 32.8872,
+    "lng": 13.1913,
+    "visaForChinaPassport": {
+      "type": "电子签",
+      "summary": "虽有e-Visa平台及跟团许可试点，但仍须经安全审批与授权机构担保；外交部保持高风险警示，普通旅行者暂勿前往。"
+    },
+    "wuhanAccess": {
+      "intro": "无直飞，国际航线极为受限，通常经伊斯坦布尔、突尼斯或开罗转飞的黎波里。",
+      "details": "航司班次脆弱且随时变动，出行前须核实实时安全与保险承保状况。",
+      "flightHours": "约16-24小时",
+      "roundTripRmbRange": [
+        5800,
+        11500
+      ],
+      "transferHubs": [
+        "伊斯坦布尔",
+        "突尼斯",
+        "开罗"
+      ]
+    },
+    "bestSeason": "10-4月（仅作气候参考）",
+    "avgDailyBudgetRmb": 1100
+  },
+  {
+    "worker": "africa-north-east",
+    "slug": "sd-khartoum-meroe-nubia-reference",
+    "countryIso2": "SD",
+    "countryNameZh": "苏丹",
+    "countryNameEn": "Sudan",
+    "continent": "Africa",
+    "collection": "budget_paradise",
+    "regionLabel": "苏丹黑法老麦罗埃金字塔与努比亚尼罗河文化志（高安全风险预警）",
+    "routeFocus": "核心7日（严格前置外交部战乱极高安全预警与暂勿前往提醒；地理人文志梳理喀土穆青白尼罗河交汇-世界遗产麦罗埃百座沙漠金字塔与穆萨瓦拉特狮神庙）+ 延长8日（卡里马圣山神庙-栋古拉努比亚古镇与红海苏丹港珊瑚礁档案，附埃及阿斯旺安全替代方案）",
+    "capitalZh": "喀土穆",
+    "capitalEn": "Khartoum",
+    "lat": 15.5007,
+    "lng": 32.5599,
+    "visaForChinaPassport": {
+      "type": "贴纸签",
+      "summary": "受内战局势影响领事服务受阻且入境管控极严，中国外交部维持极高安全警告，暂勿前往。"
+    },
+    "wuhanAccess": {
+      "intro": "喀土穆国际机场长期受战事影响，常规商业航线极不稳定。",
+      "details": "仅偶经埃及/埃塞俄比亚转飞苏丹港等应急通道，严禁普通观光客涉足。",
+      "flightHours": "约16-26小时（高度受限）",
+      "roundTripRmbRange": [
+        6000,
+        12500
+      ],
+      "transferHubs": [
+        "开罗",
+        "亚的斯亚贝巴",
+        "迪拜国际"
+      ]
+    },
+    "bestSeason": "11-2月（仅作气候参考）",
+    "avgDailyBudgetRmb": 780
+  },
+  {
+    "worker": "africa-north-east",
+    "slug": "ss-juba-mundari-boma-reference",
+    "countryIso2": "SS",
+    "countryNameZh": "南苏丹",
+    "countryNameEn": "South Sudan",
+    "continent": "Africa",
+    "collection": "global_flagship",
+    "regionLabel": "南苏丹白尼罗河牧牛部落与博马旷野文化志（高安全风险预警）",
+    "routeFocus": "核心7日（严格前置外交部极高安全风险预警与摄影许可说明；人文地理志梳理朱巴白尼罗河风貌-蒙达里安科莱巨角牛牧民营地文化-托里特山地村落）+ 延长8日（博马-巴丁吉洛全球第二大哺乳动物大迁徙生态廊道与苏德大沼泽湿地档案，附乌干达/肯尼亚安全替代线）",
+    "capitalZh": "朱巴",
+    "capitalEn": "Juba",
+    "lat": 4.8594,
+    "lng": 31.5713,
+    "visaForChinaPassport": {
+      "type": "电子签",
+      "summary": "支持官方e-Visa平台在线申办（须备邀请函/酒店担保及缴费），但入境后拍照、出行亦需另办政府摄影与州内旅行许可，审核严且风险高。"
+    },
+    "wuhanAccess": {
+      "intro": "无直飞，主流经亚的斯亚贝巴、内罗毕、开罗或迪拜转飞朱巴。",
+      "details": "武汉飞北上广转亚的斯亚贝巴或迪拜再衔接朱巴国际机场，总耗时约17-25小时。",
+      "flightHours": "约17-25小时",
+      "roundTripRmbRange": [
+        6400,
+        12800
+      ],
+      "transferHubs": [
+        "亚的斯亚贝巴",
+        "内罗毕",
+        "迪拜国际"
+      ]
+    },
+    "bestSeason": "12-3月（旱季，仅作参考）",
+    "avgDailyBudgetRmb": 1400
+  },
+  {
+    "worker": "africa-north-east",
+    "slug": "et-lalibela-simien-danakil-omo",
+    "countryIso2": "ET",
+    "countryNameZh": "埃塞俄比亚",
+    "countryNameEn": "Ethiopia",
+    "continent": "Africa",
+    "collection": "budget_paradise",
+    "regionLabel": "埃塞俄比亚岩石教堂·硫磺火山与东非大裂谷人文",
+    "routeFocus": "核心7日（亚的斯亚贝巴露西化石馆与咖啡起源仪式-巴赫达尔塔纳湖岛修道院与青尼罗河瀑布-贡德尔城堡与塞米恩高原断崖观狮尾狒）+ 延长8日（世界遗产拉利贝拉11座整石凿刻地下教堂-达纳吉尔洼地彩色硫磺盐田与熔岩火山-阿克苏姆石碑或奥莫山谷人文探访）",
+    "capitalZh": "亚的斯亚贝巴",
+    "capitalEn": "Addis Ababa",
+    "lat": 9.032,
+    "lng": 38.7469,
+    "visaForChinaPassport": {
+      "type": "落地签",
+      "summary": "亚的斯亚贝巴博莱机场开放旅游落地签（约82美元现金，停留30-90天），亦可提前通过官方平台办理e-Visa；持埃航联程中转旅客可咨询免费中转酒店/过境游。"
+    },
+    "wuhanAccess": {
+      "intro": "经北京、上海、广州、成都或香港搭埃塞俄比亚航空直飞亚的斯亚贝巴。",
+      "details": "武汉飞北上广/成都（约1.5-2.5小时）后转埃航直飞博莱机场（约10-11小时），此枢纽无缝衔接几乎全非洲50余国。",
+      "flightHours": "约13-17小时",
+      "roundTripRmbRange": [
+        4500,
+        8200
+      ],
+      "transferHubs": [
+        "广州白云",
+        "成都天府",
+        "北京首都"
+      ]
+    },
+    "bestSeason": "10-2月（东非旱季）",
+    "avgDailyBudgetRmb": 460
+  },
+  {
+    "worker": "africa-north-east",
+    "slug": "er-asmara-massawa-dahlak",
+    "countryIso2": "ER",
+    "countryNameZh": "厄立特里亚",
+    "countryNameEn": "Eritrea",
+    "continent": "Africa",
+    "collection": "budget_paradise",
+    "regionLabel": "厄立特里亚阿斯马拉现代主义建筑之城与红海古港",
+    "routeFocus": "核心7日（阿斯马拉世界遗产意式未来主义电影院与老咖啡馆/复古蒸汽窄轨铁路体验-克伦山城骆驼大集与历史遗迹）+ 延长8日（盘山俯降2400米抵红海马萨瓦珊瑚石奥斯曼古城-绿岛与达赫拉克群岛未开发珊瑚海浮潜-科海托高原古商道遗迹）",
+    "capitalZh": "阿斯马拉",
+    "capitalEn": "Asmara",
+    "lat": 15.3229,
+    "lng": 38.9251,
+    "visaForChinaPassport": {
+      "type": "贴纸签",
+      "summary": "须提前向厄立特里亚使馆递交申请且审批周期长、拒签率不低；即便入境后前往马萨瓦等首都外地区亦须申办纸质旅行许可（Travel Permit）。"
+    },
+    "wuhanAccess": {
+      "intro": "无直飞，主流经迪拜、开罗、伊斯坦布尔或亚的斯亚贝巴转飞阿斯马拉。",
+      "details": "武汉直飞迪拜或经广州/北京转埃及航空、土耳其航空、埃航飞往阿斯马拉（ASM），班次稀疏须精准卡表。",
+      "flightHours": "约16-24小时",
+      "roundTripRmbRange": [
+        5800,
+        11500
+      ],
+      "transferHubs": [
+        "迪拜国际",
+        "开罗",
+        "伊斯坦布尔"
+      ]
+    },
+    "bestSeason": "10-3月",
+    "avgDailyBudgetRmb": 650
+  },
+  {
+    "worker": "africa-north-east",
+    "slug": "dj-djibouti-lac-assal-whaleshark",
+    "countryIso2": "DJ",
+    "countryNameZh": "吉布提",
+    "countryNameEn": "Djibouti",
+    "continent": "Africa",
+    "collection": "global_flagship",
+    "regionLabel": "吉布提阿萨勒非洲最低盐湖·阿贝烟囱荒原与鲸鲨海湾",
+    "routeFocus": "核心7日（吉布提市老城市场-塔朱拉湾出海与野生鲸鲨共游-非洲陆地最低点阿萨勒蒂芙尼蓝火山盐湖与东非大裂谷断崖）+ 延长8日（阿贝湖外星石灰岩蒸汽烟囱日出与火烈鸟群-穆沙岛珊瑚浮潜-戈达山黛原始森林与白色海镇塔朱拉）",
+    "capitalZh": "吉布提",
+    "capitalEn": "Djibouti",
+    "lat": 11.588,
+    "lng": 43.1456,
+    "visaForChinaPassport": {
+      "type": "电子签",
+      "summary": "出发前须在官方e-Visa平台在线申办电子签（约12-23美元，按停留期分级），审批约3-5天；建议打印批复随身备查。"
+    },
+    "wuhanAccess": {
+      "intro": "无直飞，主流经迪拜、多哈、伊斯坦布尔或亚的斯亚贝巴转飞吉布提。",
+      "details": "武汉飞北上广或迪拜后转阿联酋航空/卡航/埃航抵达吉布提国际机场（JIB），总耗时约14-20小时。",
+      "flightHours": "约14-20小时",
+      "roundTripRmbRange": [
+        5200,
+        9600
+      ],
+      "transferHubs": [
+        "迪拜国际",
+        "亚的斯亚贝巴",
+        "多哈哈马德"
+      ]
+    },
+    "bestSeason": "11-2月（鲸鲨共游季）",
+    "avgDailyBudgetRmb": 1250
+  },
+  {
+    "worker": "africa-north-east",
+    "slug": "so-hargeisa-laasgeel-mogadishu-reference",
+    "countryIso2": "SO",
+    "countryNameZh": "索马里",
+    "countryNameEn": "Somalia",
+    "continent": "Africa",
+    "collection": "global_flagship",
+    "regionLabel": "索马里拉斯盖尔史前岩画与非洲之角海岸文化志（高安全风险预警）",
+    "routeFocus": "核心7日（严格前置外交部极高安全风险与分区域管控预警；人文地理志聚焦相对独立管控的哈尔格萨骆驼市集-拉斯盖尔五千年彩绘洞窟史前岩画-柏培拉红海古港沉船）+ 延长8日（谢赫山隘古道与摩加迪沙丽都海滩及印度洋古商道建筑档案，附吉布提/阿曼安全替代线）",
+    "capitalZh": "摩加迪沙",
+    "capitalEn": "Mogadishu",
+    "lat": 2.0469,
+    "lng": 45.3182,
+    "visaForChinaPassport": {
+      "type": "电子签",
+      "summary": "索马里推行e-Visa/担保许可体系（需授权担保，且索马里兰实行独立入境签注规则）；外交部保持最高级别安全预警，强烈不建议普通旅行。"
+    },
+    "wuhanAccess": {
+      "intro": "无直飞，常规经迪拜、亚的斯亚贝巴、伊斯坦布尔或内罗毕转飞摩加迪沙/哈尔格萨。",
+      "details": "须持全套担保与安保预案方能登机，普通旅游保险一概拒保。",
+      "flightHours": "约17-26小时",
+      "roundTripRmbRange": [
+        6800,
+        14000
+      ],
+      "transferHubs": [
+        "迪拜国际",
+        "亚的斯亚贝巴",
+        "伊斯坦布尔"
+      ]
+    },
+    "bestSeason": "12-3月（仅作气候参考）",
+    "avgDailyBudgetRmb": 1600
+  },
+  {
+    "worker": "africa-north-east",
+    "slug": "ke-masaimara-amboseli-naivasha-lamu",
+    "countryIso2": "KE",
+    "countryNameZh": "肯尼亚",
+    "countryNameEn": "Kenya",
+    "continent": "Africa",
+    "collection": "global_flagship",
+    "regionLabel": "肯尼亚马赛马拉大迁徙·乞力马扎罗象群与拉穆古城",
+    "routeFocus": "核心7日（内罗毕国家公园与长颈鹿庄园-安博塞利远眺乞力马扎罗雪顶拍象群-纳瓦沙湖乘舟观河马与地狱之门骑行-纳库鲁湖寻白犀牛）+ 延长8日（马赛马拉草原拼车深度追踪非洲五霸与天河之渡-乘中建蒙内铁路抵蒙巴萨-世界遗产无车斯瓦希里古城拉穆岛）",
+    "capitalZh": "内罗毕",
+    "capitalEn": "Nairobi",
+    "lat": -1.2921,
+    "lng": 36.8219,
+    "visaForChinaPassport": {
+      "type": "电子签",
+      "summary": "实行全球统一的电子旅行授权（eTA），须出发前至少数日在线填报缴费（约30美元，批复后打印随身）；亦可留意黄热病疫苗小黄本核查。"
+    },
+    "wuhanAccess": {
+      "intro": "经广州/长沙直飞内罗毕，或经迪拜、多哈、亚的斯亚贝巴中转。",
+      "details": "武汉飞广州/长沙（约1.5小时）后转南航直飞内罗毕乔莫·肯雅塔机场（约11小时），总耗时约14-18小时；亦可经多哈/亚的斯亚贝巴舒适转机。",
+      "flightHours": "约14-18小时",
+      "roundTripRmbRange": [
+        4600,
+        8800
+      ],
+      "transferHubs": [
+        "广州白云",
+        "长沙黄花",
+        "多哈哈马德"
+      ]
+    },
+    "bestSeason": "7-10月（大迁徙旺季）/ 1-2月",
+    "avgDailyBudgetRmb": 1180
+  },
+  {
+    "worker": "africa-north-east",
+    "slug": "tz-serengeti-ngorongoro-zanzibar",
+    "countryIso2": "TZ",
+    "countryNameZh": "坦桑尼亚",
+    "countryNameEn": "Tanzania",
+    "continent": "Africa",
+    "collection": "global_flagship",
+    "regionLabel": "坦桑尼亚塞伦盖蒂大草原·恩戈罗火山口与桑给巴尔香料海",
+    "routeFocus": "核心7日（阿鲁沙集结-塔兰吉雷百年猴面包树象群-恩戈罗恩戈罗火山口伊甸园-塞伦盖蒂草原拼团营地追踪狮群猎豹与大迁徙）+ 延长8日（莫希远望乞力马扎罗与马泰鲁尼咖啡瀑布-飞抵桑给巴尔世界遗产石头城/巨龟岛/帕杰果冻海风筝冲浪与香料园）",
+    "capitalZh": "多多马",
+    "capitalEn": "Dodoma",
+    "lat": -6.163,
+    "lng": 35.7516,
+    "visaForChinaPassport": {
+      "type": "落地签",
+      "summary": "支持机场办理落地签（50美元现金，停留90天）或提前在线申办e-Visa；前往桑给巴尔岛另须按最新政策购买当地强制旅游保险（约44美元，行前核实）。"
+    },
+    "wuhanAccess": {
+      "intro": "无直飞，主流经广州、上海或迪拜/多哈/亚的斯亚贝巴转飞乞力马扎罗/达累斯萨拉姆/桑给巴尔。",
+      "details": "多飞多哈、迪拜或亚的斯亚贝巴转卡航/埃塞航空直达乞力马扎罗机场（JRO，最靠近塞伦盖蒂）或桑给巴尔（ZNZ）；亦可先飞内罗毕再转陆路/短飞衔接。",
+      "flightHours": "约15-21小时",
+      "roundTripRmbRange": [
+        5200,
+        9800
+      ],
+      "transferHubs": [
+        "多哈哈马德",
+        "亚的斯亚贝巴",
+        "迪拜国际"
+      ]
+    },
+    "bestSeason": "6-10月（旱季）/ 1-2月（产仔季）",
+    "avgDailyBudgetRmb": 1480
+  },
+  {
+    "worker": "africa-north-east",
+    "slug": "ug-bwindi-gorilla-murchison-jinja",
+    "countryIso2": "UG",
+    "countryNameZh": "乌干达",
+    "countryNameEn": "Uganda",
+    "continent": "Africa",
+    "collection": "global_flagship",
+    "regionLabel": "乌干达非洲明珠·山地大猩猩追踪与尼罗河源头",
+    "routeFocus": "核心7日（恩德培/坎帕拉-齐瓦保护区步行观白犀牛-默奇森大瀑布国家公园尼罗河游船与原野追踪-基巴莱热带雨林寻黑猩猩）+ 延长8日（伊丽莎白女王公园卡津加水道与伊沙沙爬树狮-布温迪雨林追踪极危山地大猩猩-布尼奥尼百岛湖与金贾白尼罗河源头）",
+    "capitalZh": "坎帕拉",
+    "capitalEn": "Kampala",
+    "lat": 0.3476,
+    "lng": 32.5825,
+    "visaForChinaPassport": {
+      "type": "电子签",
+      "summary": "须在线申办乌干达e-Visa（单次约50美元；若联游肯尼亚、卢旺达可申办东非三国联合签East Africa Tourist Visa约100美元），入境强制查验黄热病疫苗证书。"
+    },
+    "wuhanAccess": {
+      "intro": "无直飞，主流经多哈、迪拜或亚的斯亚贝巴转飞恩德培国际机场。",
+      "details": "武汉飞北上广后转卡塔尔航空、阿联酋航空或埃塞航空飞抵恩德培（EBB，维多利亚湖畔），总耗时约16-22小时；亦可经内罗毕转机。",
+      "flightHours": "约16-22小时",
+      "roundTripRmbRange": [
+        5200,
+        9600
+      ],
+      "transferHubs": [
+        "亚的斯亚贝巴",
+        "多哈哈马德",
+        "迪拜国际"
+      ]
+    },
+    "bestSeason": "6-9月 / 12-2月",
+    "avgDailyBudgetRmb": 980
+  },
+  {
+    "worker": "africa-north-east",
+    "slug": "rw-kigali-volcanoes-nyungwe-kivu",
+    "countryIso2": "RW",
+    "countryNameZh": "卢旺达",
+    "countryNameEn": "Rwanda",
+    "continent": "Africa",
+    "collection": "global_flagship",
+    "regionLabel": "卢旺达千丘之国·火山国家公园与基伍翡翠湖",
+    "routeFocus": "核心7日（非洲最洁净首都基加利与和平纪念馆-火山国家公园追踪金丝猴/山地大猩猩与布雷拉双子火山湖-吉塞尼基伍湖岸温泉）+ 延长8日（乘船纵览基伍湖卡龙吉千岛翠影-纽格威古老山地雨林高空树冠吊桥与黑猩猩追踪-阿卡盖拉草原湖泊寻非洲五霸）",
+    "capitalZh": "基加利",
+    "capitalEn": "Kigali",
+    "lat": -1.9441,
+    "lng": 30.0619,
+    "visaForChinaPassport": {
+      "type": "落地签",
+      "summary": "基加利机场支持落地签（50美元，停留30天）或提前办e-Visa/东非三国联合签；须备黄热病疫苗证书备查（尤其自疫区入境）。"
+    },
+    "wuhanAccess": {
+      "intro": "经广州/北京转卢旺达航空、埃塞航空或卡航飞抵基加利。",
+      "details": "武汉飞广州（约1.5小时）转卢旺达航空经迪拜/直航航段或经多哈/亚的斯亚贝巴衔接基加利国际机场，总耗时约16-22小时。",
+      "flightHours": "约16-22小时",
+      "roundTripRmbRange": [
+        5200,
+        9600
+      ],
+      "transferHubs": [
+        "多哈哈马德",
+        "亚的斯亚贝巴",
+        "广州白云"
+      ]
+    },
+    "bestSeason": "6-9月 / 12-2月",
+    "avgDailyBudgetRmb": 1150
+  },
+  {
+    "worker": "africa-north-east",
+    "slug": "bi-bujumbura-tanganyika-gishora",
+    "countryIso2": "BI",
+    "countryNameZh": "布隆迪",
+    "countryNameEn": "Burundi",
+    "continent": "Africa",
+    "collection": "budget_paradise",
+    "regionLabel": "布隆迪坦噶尼喀最深湖岸·皇家圣鼓与卡雷拉瀑布",
+    "routeFocus": "核心7日（布琼布拉坦噶尼喀湖白沙滩日落/鲁西济三角洲观河马/利文斯通史坦利巨石-尼罗河最南源头纪念碑）+ 延长8日（基特加国家博物馆与吉绍拉人类非遗皇家圣鼓表演-卡雷拉四级翠谷瀑布-基比拉云雾茶山森林与地道湖鱼炭烤体验）",
+    "capitalZh": "基特加",
+    "capitalEn": "Gitega",
+    "lat": -3.4271,
+    "lng": 29.9246,
+    "visaForChinaPassport": {
+      "type": "落地签",
+      "summary": "布琼布拉机场开放旅游落地签（约40美元/3天或90美元/30天），亦可提前向使馆确认最新政策；入境必查黄热病疫苗证书。"
+    },
+    "wuhanAccess": {
+      "intro": "无直飞，主流经亚的斯亚贝巴、基加利或内罗毕转飞布琼布拉。",
+      "details": "武汉飞北上广后经亚的斯亚贝巴转埃塞航空或经基加利短飞至布琼布拉国际机场，总耗时约18-24小时。",
+      "flightHours": "约18-24小时",
+      "roundTripRmbRange": [
+        6200,
+        11800
+      ],
+      "transferHubs": [
+        "亚的斯亚贝巴",
+        "基加利",
+        "内罗毕"
+      ]
+    },
+    "bestSeason": "6-8月（干季）",
+    "avgDailyBudgetRmb": 560
+  },
+  {
+    "worker": "africa-north-east",
+    "slug": "mg-baobab-tsingy-isalo-nosybe",
+    "countryIso2": "MG",
+    "countryNameZh": "马达加斯加",
+    "countryNameEn": "Madagascar",
+    "continent": "Africa",
+    "collection": "budget_paradise",
+    "regionLabel": "马达加斯加猴面包树大道·针状石林与狐猴秘境",
+    "routeFocus": "核心7日（塔那那利佛女王宫-昂达西贝雨林听大狐猴合唱-安齐拉贝与穆龙达瓦千年猴面包树大道日落银河-奇灵地干林寻窝灵猫）+ 延长8日（贝马拉哈世界遗产大针状石林吊桥或南部伊萨卢峡谷国家公园-北飞诺西贝岛跳伊朗贾拖尾白沙滩与环尾狐猴岛）",
+    "capitalZh": "塔那那利佛",
+    "capitalEn": "Antananarivo",
+    "lat": -18.8792,
+    "lng": 47.5079,
+    "visaForChinaPassport": {
+      "type": "落地签",
+      "summary": "塔那那利佛机场开放旅游落地签（停留15天约10欧元/30天约35欧元/60天约40欧元现金），亦可提前办e-Visa，手续便捷。"
+    },
+    "wuhanAccess": {
+      "intro": "无直飞，主流经广州—亚的斯亚贝巴、迪拜或毛里求斯中转飞抵塔那那利佛。",
+      "details": "常见路线为武汉飞广州转埃塞航空经亚的斯亚贝巴飞TNR，或经香港—毛里求斯顺游再飞马达加斯加（约1.5小时），总耗时约16-24小时。",
+      "flightHours": "约16-24小时",
+      "roundTripRmbRange": [
+        5800,
+        10800
+      ],
+      "transferHubs": [
+        "亚的斯亚贝巴",
+        "毛里求斯",
+        "迪拜国际"
+      ]
+    },
+    "bestSeason": "5-10月（南半球干季）",
+    "avgDailyBudgetRmb": 560
+  },
+  {
+    "worker": "africa-north-east",
+    "slug": "mu-portlouis-lemorne-chamarel-rodrigues",
+    "countryIso2": "MU",
+    "countryNameZh": "毛里求斯",
+    "countryNameEn": "Mauritius",
+    "continent": "Africa",
+    "collection": "global_flagship",
+    "regionLabel": "毛里求斯免签海底瀑布·七色土与罗德里格斯静岛",
+    "routeFocus": "核心7日（路易港中央市场与庞普勒穆斯大王莲植物园-鹿岛双色泻湖-攀世界遗产莫纳山俯瞰“海底瀑布”视觉奇观与夏玛尔七色土瀑布）+ 延长8日（黑河谷雨林与圣水湖-塔马兰清晨出海追海豚-南部自然桥与蓝湾浮潜-短飞小众罗德里格斯珊瑚岛）",
+    "capitalZh": "路易港",
+    "capitalEn": "Port Louis",
+    "lat": -20.1609,
+    "lng": 57.5012,
+    "visaForChinaPassport": {
+      "type": "免签",
+      "summary": "中毛互免普通护照签证，停留最长30-60天；出发前建议填报免费All-in-One数字入境申报表，备妥返程机票与酒店预订单。"
+    },
+    "wuhanAccess": {
+      "intro": "经香港/广州/上海转毛里求斯航空直飞，或经迪拜一程中转。",
+      "details": "武汉飞香港/广州/上海（约1.5-2.5小时）后转直飞毛里求斯普莱桑斯机场（约10小时），亦可直飞迪拜转机阿联酋航空（总耗时约14-19小时）。",
+      "flightHours": "约14-19小时",
+      "roundTripRmbRange": [
+        5200,
+        9800
+      ],
+      "transferHubs": [
+        "迪拜国际",
+        "香港国际",
+        "吉隆坡KLIA"
+      ]
+    },
+    "bestSeason": "5-11月（南半球干凉季）",
+    "avgDailyBudgetRmb": 1350
+  },
+  {
+    "worker": "africa-north-east",
+    "slug": "sc-mahe-praslin-ladigue",
+    "countryIso2": "SC",
+    "countryNameZh": "塞舌尔",
+    "countryNameEn": "Seychelles",
+    "continent": "Africa",
+    "collection": "global_flagship",
+    "regionLabel": "塞舌尔免签印度洋伊甸园·海椰子谷与拉迪格花岗岩沙滩",
+    "routeFocus": "核心7日（马埃岛维多利亚小本钟/博瓦隆日落海滩/莫恩山茶园步道-快渡登普拉兰岛世界遗产五月谷双瓣海椰子林与拉齐奥顶级白滩）+ 延长8日（库里厄斯岛与百岁野生陆龟漫步及圣皮埃尔浮潜-骑单车慢游拉迪格岛德阿让银泉花岗岩巨石海滩与大湾三连秘境湾）",
+    "capitalZh": "维多利亚",
+    "capitalEn": "Victoria",
+    "lat": -4.6191,
+    "lng": 55.4513,
+    "visaForChinaPassport": {
+      "type": "免签",
+      "summary": "中塞互免普通护照签证，停留最长30天；出发前必须在线付费办理塞舌尔电子旅行授权（Seychelles ETA，约10欧元，批复极快）。"
+    },
+    "wuhanAccess": {
+      "intro": "无直飞，主流经迪拜、多哈、阿布扎比或亚的斯亚贝巴中转飞抵马埃岛。",
+      "details": "武汉直飞迪拜（约8小时）后转阿联酋航空飞塞舌尔（约4.5小时），全程极顺畅；亦可经多哈/成都—亚的斯亚贝巴联运。",
+      "flightHours": "约14-18小时",
+      "roundTripRmbRange": [
+        5400,
+        10200
+      ],
+      "transferHubs": [
+        "迪拜国际",
+        "多哈哈马德",
+        "亚的斯亚贝巴"
+      ]
+    },
+    "bestSeason": "4-5月 / 10-11月（季风转换静风期）",
+    "avgDailyBudgetRmb": 1950
+  },
+  {
+    "worker": "africa-north-east",
+    "slug": "re-piton-fournaise-cirques-lagon",
+    "countryIso2": "RE",
+    "countryNameZh": "留尼汪",
+    "countryNameEn": "Réunion",
+    "continent": "Africa",
+    "collection": "global_flagship",
+    "regionLabel": "留尼汪免签法属火山冰斗·徒步天堂与印度洋珊瑚岸",
+    "routeFocus": "核心7日（圣但尼克里奥尔老宅-萨拉济冰斗新娘面纱瀑布与地狱堡彩村-西拉奥斯400弯盘山公路与冰斗峰-徒步探无公路秘境马法特冰斗）+ 延长8日（富尔奈斯活火山火星红沙原与火山口登顶-圣吉尔泻湖透明独木舟浮潜与南岸朗姆香草庄园熔岩海崖）",
+    "capitalZh": "圣但尼",
+    "capitalEn": "Saint-Denis",
+    "lat": -20.8821,
+    "lng": 55.4507,
+    "visaForChinaPassport": {
+      "type": "免签",
+      "summary": "通过留尼汪官方认证的中国旅行社预订行程（含机酒）可享最长15天团队/自由行免签入境；若纯DIY非认证渠道则须单独申办法国海外省签（DROM）或符合6个月以上多次法签豁免。"
+    },
+    "wuhanAccess": {
+      "intro": "无直飞，主流经香港/广州/迪拜转毛里求斯（短飞45分钟）或经巴黎转机。",
+      "details": "武汉经毛里求斯衔接毛航/法属南方航空仅45分钟直抵留尼汪圣但尼（无需申根签最为方便）；亦可经巴黎戴高乐直飞。",
+      "flightHours": "约15-22小时",
+      "roundTripRmbRange": [
+        6000,
+        11200
+      ],
+      "transferHubs": [
+        "毛里求斯",
+        "巴黎戴高乐",
+        "迪拜国际"
+      ]
+    },
+    "bestSeason": "5-11月（南半球干凉季）",
+    "avgDailyBudgetRmb": 1280
+  },
+  {
+    "worker": "africa-north-east",
+    "slug": "km-moroni-karthala-moheli",
+    "countryIso2": "KM",
+    "countryNameZh": "科摩罗",
+    "countryNameEn": "Comoros",
+    "continent": "Africa",
+    "collection": "global_flagship",
+    "regionLabel": "科摩罗印度洋香水群岛·卡塔拉巨火山与莫埃利海龟滩",
+    "routeFocus": "核心7日（大科摩罗岛莫罗尼阿拉伯风老麦地那与星期五清真寺-攀登卡塔拉巨大活火山口-拉库萨尔火山盐湖/巨龙背熔岩崖与伊桑德拉白滩）+ 延长8日（短飞莫埃利岛海洋国家公园在伊萨米亚夜观绿海龟产卵、探巨型果蝠与无人岛浮潜-昂儒昂依兰香水工坊）",
+    "capitalZh": "莫罗尼",
+    "capitalEn": "Moroni",
+    "lat": -11.7172,
+    "lng": 43.2473,
+    "visaForChinaPassport": {
+      "type": "落地签",
+      "summary": "莫罗尼哈哈亚国际机场开放旅游落地签（约30欧元现金，停留最长45天，须备返程机票与住宿地址）。"
+    },
+    "wuhanAccess": {
+      "intro": "无直飞，主流经亚的斯亚贝巴、内罗毕或迪拜/达累斯萨拉姆转飞莫罗尼。",
+      "details": "武汉飞北上广转埃塞航空经亚的斯亚贝巴飞莫罗尼（HAH）最为可靠，总耗时约17-24小时。",
+      "flightHours": "约17-24小时",
+      "roundTripRmbRange": [
+        6200,
+        11800
+      ],
+      "transferHubs": [
+        "亚的斯亚贝巴",
+        "内罗毕",
+        "达累斯萨拉姆"
+      ]
+    },
+    "bestSeason": "5-10月（南半球干凉季）",
+    "avgDailyBudgetRmb": 680
+  },
+  {
+    "worker": "africa-west",
+    "slug": "sn-dakar-goree-saintlouis-saloum",
+    "countryIso2": "SN",
+    "countryNameZh": "塞内加尔",
+    "countryNameEn": "Senegal",
+    "continent": "Africa",
+    "collection": "global_flagship",
+    "regionLabel": "塞内加尔玫瑰湖·戈雷世界遗产岛与圣路易爵士古城",
+    "routeFocus": "核心7日（达喀尔非洲复兴巨像/世界遗产戈雷岛彩屋记忆-雷特巴粉红玫瑰湖-隆普尔沙漠星空帐篷-圣路易法式河岛老城与朱杰百万候鸟湿地）+ 延长8日（西纳-萨卢姆三角洲贝壳岛与红树林划舟-班迪亚野生动物保护区-南部卡萨芒斯椰林河网与海滩慢游）",
+    "capitalZh": "达喀尔",
+    "capitalEn": "Dakar",
+    "lat": 14.7167,
+    "lng": -17.4677,
+    "visaForChinaPassport": {
+      "type": "贴纸签",
+      "summary": "须提前向塞内加尔驻华使领馆申请贴纸签证（或按最新双边安排确认是否恢复机场落地签），备齐机票酒店及黄热病疫苗证明。"
+    },
+    "wuhanAccess": {
+      "intro": "无直飞，主流经巴黎、迪拜、伊斯坦布尔或卡萨布兰卡转飞达喀尔。",
+      "details": "武汉经广州/北京转土耳其航空、摩洛哥航空或阿联酋航空飞抵布莱斯·迪亚涅国际机场（DSS），避开申根签最为省心。",
+      "flightHours": "约18-26小时",
+      "roundTripRmbRange": [
+        6400,
+        12200
+      ],
+      "transferHubs": [
+        "伊斯坦布尔",
+        "迪拜国际",
+        "卡萨布兰卡"
+      ]
+    },
+    "bestSeason": "11-4月（干凉季）",
+    "avgDailyBudgetRmb": 680
+  },
+  {
+    "worker": "africa-west",
+    "slug": "gm-banjul-kunta-kinteh-abuko",
+    "countryIso2": "GM",
+    "countryNameZh": "冈比亚",
+    "countryNameEn": "Gambia",
+    "continent": "Africa",
+    "collection": "budget_paradise",
+    "regionLabel": "冈比亚微笑海岸·河岛世遗与西非观鸟天堂",
+    "routeFocus": "核心7日（班珠尔阿尔伯特大集市与拱门22-巴考卡奇卡利神圣鳄鱼池与塞雷昆达海岸-阿布科雨林保护区与坦吉彩船归港渔市）+ 延长8日（乘木舟溯冈比亚河访世界遗产昆塔金特岛与朱富雷村-瓦苏史前巨石阵与巴邦河岛黑猩猩康复中心湿地观鸟）",
+    "capitalZh": "班珠尔",
+    "capitalEn": "Banjul",
+    "lat": 13.4549,
+    "lng": -16.579,
+    "visaForChinaPassport": {
+      "type": "贴纸签",
+      "summary": "须提前向冈比亚驻华使领馆申请贴纸签证（或行前核实最新电子/口岸许可政策），入境常查黄热病疫苗证书及返程票。"
+    },
+    "wuhanAccess": {
+      "intro": "无直飞，主流经伊斯坦布尔、卡萨布兰卡或先飞塞内加尔达喀尔陆路入境。",
+      "details": "土耳其航空直飞班珠尔（BJL）是避开欧洲签证最便捷的航路，武汉经北京/广州—伊斯坦布尔转机约19-26小时。",
+      "flightHours": "约19-26小时",
+      "roundTripRmbRange": [
+        6400,
+        12200
+      ],
+      "transferHubs": [
+        "伊斯坦布尔",
+        "卡萨布兰卡",
+        "达喀尔（陆路）"
+      ]
+    },
+    "bestSeason": "11-4月（干凉季）",
+    "avgDailyBudgetRmb": 560
+  },
+  {
+    "worker": "africa-west",
+    "slug": "gw-bissau-bijagos-orango",
+    "countryIso2": "GW",
+    "countryNameZh": "几内亚比绍",
+    "countryNameEn": "Guinea-Bissau",
+    "continent": "Africa",
+    "collection": "global_flagship",
+    "regionLabel": "几内亚比绍比热戈斯秘境群岛与海水河马奇观",
+    "routeFocus": "核心7日（比绍旧城葡式老港与堡垒-乘快船驶入世界生物圈比热戈斯群岛布巴克岛-探访鲁巴内与若昂维埃拉海龟产卵无人白沙环礁）+ 延长8日（奥朗戈国家公园寻全球罕见“海中漫步河马”与母系氏族传统村落-博拉马昔日葡属遗城与巴法塔彩屋河镇）",
+    "capitalZh": "比绍",
+    "capitalEn": "Bissau",
+    "lat": 11.8817,
+    "lng": -15.6178,
+    "visaForChinaPassport": {
+      "type": "贴纸签",
+      "summary": "须提前向驻外使领馆申办签证（部分时期比绍机场对持有效邀请函或线上预批者提供落地签，行前须与使馆核实最新规则）；强制备黄热病疫苗证。"
+    },
+    "wuhanAccess": {
+      "intro": "无直飞，主流经里斯本、卡萨布兰卡或先飞塞内加尔达喀尔转机/陆路过境。",
+      "details": "无申根签者推荐经伊斯坦布尔/多哈飞达喀尔后转飞比绍（OXB）或从冈比亚/塞内加尔卡萨芒斯陆路进入。",
+      "flightHours": "约20-30小时",
+      "roundTripRmbRange": [
+        7000,
+        13800
+      ],
+      "transferHubs": [
+        "卡萨布兰卡",
+        "里斯本",
+        "达喀尔"
+      ]
+    },
+    "bestSeason": "11-4月（干季）",
+    "avgDailyBudgetRmb": 660
+  },
+  {
+    "worker": "africa-west",
+    "slug": "gn-conakry-fouta-djallon-iles-loos",
+    "countryIso2": "GN",
+    "countryNameZh": "几内亚",
+    "countryNameEn": "Guinea",
+    "continent": "Africa",
+    "collection": "budget_paradise",
+    "regionLabel": "几内亚富塔贾隆高原瀑布群与洛斯群岛",
+    "routeFocus": "核心7日（科纳克里国家博物馆/大清真寺与快船登洛斯群岛鲁姆与卡萨白沙滩-金迪亚新娘面纱瀑布与草原猴面包树）+ 延长8日（深入“西非水塔”富塔贾隆高原拉贝与达拉巴-徒步坎巴达加三叠飞瀑/迪廷峡谷瀑布与富拉尼山间传统圆屋村）",
+    "capitalZh": "科纳克里",
+    "capitalEn": "Conakry",
+    "lat": 9.6412,
+    "lng": -13.5784,
+    "visaForChinaPassport": {
+      "type": "电子签",
+      "summary": "须在几内亚官方e-Visa系统在线申办电子旅游签（缴费约80美元，批复后打印入境核验），强制查验黄热病疫苗证书。"
+    },
+    "wuhanAccess": {
+      "intro": "无直飞，主流经亚的斯亚贝巴、伊斯坦布尔、卡萨布兰卡或迪拜转飞科纳克里。",
+      "details": "武汉经广州/成都转埃航经亚的斯亚贝巴直达科纳克里国际机场（CKY），总耗时约19-26小时。",
+      "flightHours": "约19-26小时",
+      "roundTripRmbRange": [
+        6600,
+        12800
+      ],
+      "transferHubs": [
+        "亚的斯亚贝巴",
+        "卡萨布兰卡",
+        "伊斯坦布尔"
+      ]
+    },
+    "bestSeason": "11-3月（旱季）",
+    "avgDailyBudgetRmb": 650
+  },
+  {
+    "worker": "africa-west",
+    "slug": "sl-freetown-river2-tiwai-bunce",
+    "countryIso2": "SL",
+    "countryNameZh": "塞拉利昂",
+    "countryNameEn": "Sierra Leone",
+    "continent": "Africa",
+    "collection": "budget_paradise",
+    "regionLabel": "塞拉利昂自由城白沙滩·铁瓦伊岛侏儒河马与香蕉群岛",
+    "routeFocus": "核心7日（弗里敦国家铁路博物馆与塔库加黑猩猩山谷保护区-乘舟访邦斯岛历史遗迹-二号河与托克翠山环抱的西非顶级白沙滩）+ 延长8日（乘船登香蕉群岛古迹潜海与鲜烤龙虾-内陆铁瓦伊岛野生动物保护区在莫阿河雨林寻稀有侏儒河马与灵长类）",
+    "capitalZh": "弗里敦",
+    "capitalEn": "Freetown",
+    "lat": 8.4657,
+    "lng": -13.2317,
+    "visaForChinaPassport": {
+      "type": "落地签",
+      "summary": "支持弗里敦隆吉机场落地签（约80美元，停留30天，需备黄热病疫苗证及往返机票）或提前在线申办e-Visa，行前核实最新缴费标准。"
+    },
+    "wuhanAccess": {
+      "intro": "无直飞，主流经伊斯坦布尔、卡萨布兰卡、亚的斯亚贝巴或布鲁塞尔转飞弗里敦。",
+      "details": "隆吉国际机场（FNA）与弗里敦市区隔河相望，落地后需搭快艇/水上出租车（约35分钟）或直升机进城；经伊斯坦布尔/卡萨布兰卡转机最免申根签。",
+      "flightHours": "约19-28小时",
+      "roundTripRmbRange": [
+        6600,
+        12800
+      ],
+      "transferHubs": [
+        "伊斯坦布尔",
+        "卡萨布兰卡",
+        "亚的斯亚贝巴"
+      ]
+    },
+    "bestSeason": "11-4月（干季）",
+    "avgDailyBudgetRmb": 640
+  },
+  {
+    "worker": "africa-west",
+    "slug": "lr-monrovia-robertsport-sapo",
+    "countryIso2": "LR",
+    "countryNameZh": "利比里亚",
+    "countryNameEn": "Liberia",
+    "continent": "Africa",
+    "collection": "global_flagship",
+    "regionLabel": "利比里亚罗伯茨波特海湾冲浪与萨波古老雨林",
+    "routeFocus": "核心7日（蒙罗维亚普罗维登斯历史起点岛/国家博物馆与西非海风-马歇尔红树林泛舟远观黑猩猩岛-皮索湖畔静谧生态营地）+ 延长8日（罗伯茨波特世界级左跑长浪冲浪海湾与山丘老灯塔-内陆宁巴山云雾徒步或萨波国家公园低地热带雨林生态探访）",
+    "capitalZh": "蒙罗维亚",
+    "capitalEn": "Monrovia",
+    "lat": 6.3005,
+    "lng": -10.7969,
+    "visaForChinaPassport": {
+      "type": "贴纸签",
+      "summary": "通常须提前向利比里亚驻华使馆递交申请并获批贴纸签（部分口岸预批准落地通道变动频繁）；入境强制查验黄热病小黄本。"
+    },
+    "wuhanAccess": {
+      "intro": "无直飞，主流经阿克拉、卡萨布兰卡、布鲁塞尔或亚的斯亚贝巴转飞蒙罗维亚。",
+      "details": "武汉经广州/成都转埃航至阿克拉或经摩航/卡航衔接罗伯茨国际机场（ROB），总耗时约19-28小时。",
+      "flightHours": "约19-28小时",
+      "roundTripRmbRange": [
+        6800,
+        13400
+      ],
+      "transferHubs": [
+        "卡萨布兰卡",
+        "阿克拉",
+        "亚的斯亚贝巴"
+      ]
+    },
+    "bestSeason": "11-4月（干季）",
+    "avgDailyBudgetRmb": 720
+  },
+  {
+    "worker": "africa-west",
+    "slug": "ci-abidjan-grandbassam-yamoussoukro-man",
+    "countryIso2": "CI",
+    "countryNameZh": "科特迪瓦",
+    "countryNameEn": "Côte d'Ivoire",
+    "continent": "Africa",
+    "collection": "global_flagship",
+    "regionLabel": "科特迪瓦大巴萨姆海滨世遗·和平圣母大教堂与曼山瀑布",
+    "routeFocus": "核心7日（阿比让高原区“西非曼哈顿”与班科城中雨林-世界遗产大巴萨姆法式海滨老城-阿西尼泻湖沙滩-亚穆苏克罗全球最大教堂和平圣母大教堂）+ 延长8日（西部山城曼镇登丹特峰/古藤桥与瀑布-科霍戈塞努福布画工艺村与科莫埃生态边缘探访）",
+    "capitalZh": "亚穆苏克罗",
+    "capitalEn": "Yamoussoukro",
+    "lat": 6.8276,
+    "lng": -5.2893,
+    "visaForChinaPassport": {
+      "type": "电子签",
+      "summary": "须提前在官方SNEDAI平台申办电子签（费用约73欧元，凭预批准单在阿比让机场指纹贴签），入境强制查验黄热病疫苗证书。"
+    },
+    "wuhanAccess": {
+      "intro": "无直飞，主流经亚的斯亚贝巴、伊斯坦布尔、迪拜或卡萨布兰卡转飞阿比让。",
+      "details": "武汉经广州/成都转埃航经亚的斯亚贝巴直达阿比让机场（ABJ）最省心，总耗时约18-26小时。",
+      "flightHours": "约18-26小时",
+      "roundTripRmbRange": [
+        6400,
+        12200
+      ],
+      "transferHubs": [
+        "亚的斯亚贝巴",
+        "伊斯坦布尔",
+        "迪拜国际"
+      ]
+    },
+    "bestSeason": "11-3月（旱季）",
+    "avgDailyBudgetRmb": 720
+  },
+  {
+    "worker": "africa-west",
+    "slug": "gh-accra-capecoast-kakum-mole",
+    "countryIso2": "GH",
+    "countryNameZh": "加纳",
+    "countryNameEn": "Ghana",
+    "continent": "Africa",
+    "collection": "global_flagship",
+    "regionLabel": "加纳黄金海岸古堡·卡库姆雨林吊桥与莫莱草原步观象",
+    "routeFocus": "核心7日（阿克拉黑星独立广场/詹姆斯敦灯塔与艺术棺材工坊-海岸角与埃尔米纳世界遗产海滨城堡-卡库姆国家公园40米高空树冠吊桥）+ 延长8日（库马西阿散蒂王宫与肯特彩布织村-北上拉拉班加六百年泥清真寺-莫莱国家公园步行近观野生象群）",
+    "capitalZh": "阿克拉",
+    "capitalEn": "Accra",
+    "lat": 5.6037,
+    "lng": -0.187,
+    "visaForChinaPassport": {
+      "type": "电子签",
+      "summary": "通常须提前申办签证（加纳近年加速推进e-Visa系统，出行前请核实驻华使馆最新是否全面线上办理）；入境强制查验黄热病疫苗证书。"
+    },
+    "wuhanAccess": {
+      "intro": "无直飞，主流经迪拜、多哈、伊斯坦布尔或亚的斯亚贝巴转飞阿克拉。",
+      "details": "武汉经广州/成都转埃航经亚的斯亚贝巴或经多哈/迪拜衔接阿克拉科托卡机场（ACC），总耗时约17-23小时。",
+      "flightHours": "约17-23小时",
+      "roundTripRmbRange": [
+        5800,
+        11000
+      ],
+      "transferHubs": [
+        "亚的斯亚贝巴",
+        "多哈哈马德",
+        "迪拜国际"
+      ]
+    },
+    "bestSeason": "11-3月（旱季）",
+    "avgDailyBudgetRmb": 680
+  },
+  {
+    "worker": "africa-west",
+    "slug": "tg-lome-kpalime-koutammakou",
+    "countryIso2": "TG",
+    "countryNameZh": "多哥",
+    "countryNameEn": "Togo",
+    "continent": "Africa",
+    "collection": "budget_paradise",
+    "regionLabel": "多哥洛美风物·克帕利梅雨林蝴蝶谷与塔基恩塔泥堡世遗",
+    "routeFocus": "核心7日（洛美大市场/独立纪念碑与多哥湖独木舟抵托戈维尔传统灵性古镇-阿内霍双水交汇海岸-克帕利梅群山徒步沃梅瀑布与蝴蝶谷）+ 延长8日（阿塔克帕梅与卡拉山城-探访世界遗产库塔马库巴塔马里巴人童话般的双层圆锥土堡村落与阿莱乔岩隙）",
+    "capitalZh": "洛美",
+    "capitalEn": "Lomé",
+    "lat": 6.1375,
+    "lng": 1.2123,
+    "visaForChinaPassport": {
+      "type": "电子签",
+      "summary": "须提前在官方Voyage Togo平台在线申办电子旅游签（通常单次15-30天，缴费约25000西非法郎起），入境强制查验黄热病疫苗证书。"
+    },
+    "wuhanAccess": {
+      "intro": "无直飞，主流经亚的斯亚贝巴、巴黎或卡萨布兰卡转飞洛美。",
+      "details": "埃塞航空已将洛美（LFW）打造为西非核心中转枢纽，武汉经北上广转埃航经亚的斯亚贝巴直抵洛美最为高效，亦可从加纳阿克拉陆路东行约3.5小时入境。",
+      "flightHours": "约17-24小时",
+      "roundTripRmbRange": [
+        6000,
+        11600
+      ],
+      "transferHubs": [
+        "亚的斯亚贝巴",
+        "卡萨布兰卡",
+        "阿克拉（陆路）"
+      ]
+    },
+    "bestSeason": "11-2月（旱季）",
+    "avgDailyBudgetRmb": 560
+  },
+  {
+    "worker": "africa-west",
+    "slug": "bj-cotonou-ouidah-ganvie-abomey",
+    "countryIso2": "BJ",
+    "countryNameZh": "贝宁",
+    "countryNameEn": "Benin",
+    "continent": "Africa",
+    "collection": "budget_paradise",
+    "regionLabel": "贝宁免签水上威尼斯甘维埃·维达海岸与阿波美古王宫",
+    "routeFocus": "核心7日（科托努丹托克帕大市集与波多诺伏博物馆-乘木舟畅游400年历史“非洲威尼斯”甘维埃水上村庄-维达不归门海滩/巨蟒神庙与伏都文化圣地）+ 延长8日（阿波美世界遗产达荷美古王宫浮雕墙-格朗波波海滨红树林-北上阿塔科拉山探塔塔索姆巴传统泥楼）",
+    "capitalZh": "波多诺伏",
+    "capitalEn": "Porto-Novo",
+    "lat": 6.4969,
+    "lng": 2.6289,
+    "visaForChinaPassport": {
+      "type": "免签",
+      "summary": "贝宁对中国普通护照实行免签政策（每90天内累计停留最长30天），备齐护照、黄热病疫苗证及返程机票即可顺畅飞抵科托努或经洛美陆路入境。"
+    },
+    "wuhanAccess": {
+      "intro": "无直飞，主流经亚的斯亚贝巴、伊斯坦布尔、卡萨布兰卡或先飞多哥洛美陆路入境。",
+      "details": "武汉经广州/成都转埃塞航空飞科托努（COO），或先飞洛美再乘车约3小时经陆路免签进入维达与科托努，总耗时约18-24小时。",
+      "flightHours": "约18-24小时",
+      "roundTripRmbRange": [
+        6000,
+        11800
+      ],
+      "transferHubs": [
+        "亚的斯亚贝巴",
+        "洛美（陆路）",
+        "伊斯坦布尔"
+      ]
+    },
+    "bestSeason": "11-2月（含1月伏都节巅峰）",
+    "avgDailyBudgetRmb": 540
+  },
+  {
+    "worker": "africa-west",
+    "slug": "ng-lagos-abeokuta-abuja-calabar",
+    "countryIso2": "NG",
+    "countryNameZh": "尼日利亚",
+    "countryNameEn": "Nigeria",
+    "continent": "Africa",
+    "collection": "global_flagship",
+    "regionLabel": "尼日利亚拉各斯艺术浪潮·奥卢莫巨岩与阿布贾祖玛石",
+    "routeFocus": "核心7日（拉各斯莱基非洲最长树冠吊桥/耐克艺术画廊/巴达格里历史港与塔克瓦海湾-阿贝奥库塔奥卢莫圣岩与奥孙-奥索博世界遗产圣林）+ 延长8日（飞抵阿布贾远观祖玛巨石/阿索岩与古拉拉瀑布-卡拉巴尔克罗斯河雨林灵长类保护区与苏库尔文化景观档案）",
+    "capitalZh": "阿布贾",
+    "capitalEn": "Abuja",
+    "lat": 9.0765,
+    "lng": 7.3986,
+    "visaForChinaPassport": {
+      "type": "电子签",
+      "summary": "已推出升级版e-Visa平台（商务/旅游电子签在线递交邀请担保及资金证明，审批速度大幅改善，亦可办传统贴签），入境强制查验黄热病小黄本。"
+    },
+    "wuhanAccess": {
+      "intro": "无直飞，主流经迪拜、多哈、伊斯坦布尔或亚的斯亚贝巴转飞拉各斯/阿布贾。",
+      "details": "武汉直飞迪拜或经广州/北京转埃航、卡航、土耳其航空抵达拉各斯（LOS）或阿布贾（ABV），总耗时约16-22小时。",
+      "flightHours": "约16-22小时",
+      "roundTripRmbRange": [
+        5800,
+        11200
+      ],
+      "transferHubs": [
+        "亚的斯亚贝巴",
+        "多哈哈马德",
+        "迪拜国际"
+      ]
+    },
+    "bestSeason": "11-2月（旱季）",
+    "avgDailyBudgetRmb": 780
+  },
+  {
+    "worker": "africa-west",
+    "slug": "ne-niamey-agadez-air-reference",
+    "countryIso2": "NE",
+    "countryNameZh": "尼日尔",
+    "countryNameEn": "Niger",
+    "continent": "Africa",
+    "collection": "global_flagship",
+    "regionLabel": "尼日尔阿加德兹撒哈拉泥塔与尼日尔河文化志（高安全风险预警）",
+    "routeFocus": "核心7日（严格前置外交部极高安全风险预警；地理人文志梳理尼亚美国家博物馆/尼日尔河独木舟日落-库雷保护区最后一批西非野生长颈鹿）+ 延长8日（W国家公园湿地边界-世界遗产撒哈拉商道明珠阿加德兹大泥砖宣礼塔与艾尔山特内雷荒漠档案，附贝宁/塞内加尔安全替代线）",
+    "capitalZh": "尼亚美",
+    "capitalEn": "Niamey",
+    "lat": 13.5116,
+    "lng": 2.1254,
+    "visaForChinaPassport": {
+      "type": "贴纸签",
+      "summary": "须提前向驻外使领馆申请签证且门槛极高；因安全局势严峻，外交部提醒暂勿前往。"
+    },
+    "wuhanAccess": {
+      "intro": "无直飞，常规经亚的斯亚贝巴、伊斯坦布尔或摩洛哥卡萨布兰卡转飞尼亚美。",
+      "details": "区域航线与口岸偶受外交摩擦影响停飞或关闭，常规观光不可行。",
+      "flightHours": "约20-30小时",
+      "roundTripRmbRange": [
+        7400,
+        14500
+      ],
+      "transferHubs": [
+        "伊斯坦布尔",
+        "卡萨布兰卡",
+        "亚的斯亚贝巴"
+      ]
+    },
+    "bestSeason": "11-2月（仅作气候参考）",
+    "avgDailyBudgetRmb": 780
+  },
+  {
+    "worker": "africa-west",
+    "slug": "bf-ouagadougou-tiebele-sindou-reference",
+    "countryIso2": "BF",
+    "countryNameZh": "布基纳法索",
+    "countryNameEn": "Burkina Faso",
+    "continent": "Africa",
+    "collection": "budget_paradise",
+    "regionLabel": "布基纳法索彩绘泥屋与辛杜石峰文化志（高安全风险预警）",
+    "routeFocus": "核心7日（严格前置外交部高安全风险预警；人文地理志梳理瓦加杜古非洲电影节之都与拉翁戈露天花岗岩雕塑谷-世界遗产蒂耶贝莱卡塞纳彩绘皇家泥屋群）+ 延长8日（博博迪乌拉索百年泥清真寺-班福拉卡菲格拉瀑布-辛杜尖峰石林与腾格雷拉河马湖档案，附加纳安全替代线）",
+    "capitalZh": "瓦加杜古",
+    "capitalEn": "Ouagadougou",
+    "lat": 12.3714,
+    "lng": -1.5197,
+    "visaForChinaPassport": {
+      "type": "电子签",
+      "summary": "虽有e-Visa在线申办通道，但因局势紧张审批严格且外交部保持安全警告，暂不建议普通游客前往。"
+    },
+    "wuhanAccess": {
+      "intro": "无直飞，主流经亚的斯亚贝巴、伊斯坦布尔或卡萨布兰卡转飞瓦加杜古。",
+      "details": "国际航线受局势影响偶有调整，须核实航班与保险有效性。",
+      "flightHours": "约19-27小时",
+      "roundTripRmbRange": [
+        6800,
+        13400
+      ],
+      "transferHubs": [
+        "亚的斯亚贝巴",
+        "伊斯坦布尔",
+        "卡萨布兰卡"
+      ]
+    },
+    "bestSeason": "11-2月（仅作气候参考）",
+    "avgDailyBudgetRmb": 650
+  },
+  {
+    "worker": "africa-west",
+    "slug": "ml-bamako-djenne-dogon-timbuktu-reference",
+    "countryIso2": "ML",
+    "countryNameZh": "马里",
+    "countryNameEn": "Mali",
+    "continent": "Africa",
+    "collection": "global_flagship",
+    "regionLabel": "马里杰内大泥清真寺·多贡悬崖与廷巴克图文化志（高安全风险预警）",
+    "routeFocus": "核心7日（严格前置外交部极高安全风险预警；地理人文志梳理巴马科尼日尔河岸与西非科拉琴音乐-世界遗产杰内全球最大泥砖大清真寺与周一集市）+ 延长8日（邦贾加拉多贡悬崖神圣村落-莫普提内陆三角洲-传奇撒哈拉古书城廷巴克图人文档案，附塞内加尔安全替代线）",
+    "capitalZh": "巴马科",
+    "capitalEn": "Bamako",
+    "lat": 12.6392,
+    "lng": -8.0029,
+    "visaForChinaPassport": {
+      "type": "贴纸签",
+      "summary": "须提前向马里驻外使领馆申办签证且审核严苛；受严峻反恐与安全形势影响，外交部提示暂勿前往高风险区域。"
+    },
+    "wuhanAccess": {
+      "intro": "无直飞，主流经亚的斯亚贝巴、卡萨布兰卡或伊斯坦布尔转飞巴马科。",
+      "details": "常规仅飞抵首都巴马科（BKO），前往外省交通高度受限且安全风险极高。",
+      "flightHours": "约19-28小时",
+      "roundTripRmbRange": [
+        7000,
+        13800
+      ],
+      "transferHubs": [
+        "亚的斯亚贝巴",
+        "卡萨布兰卡",
+        "伊斯坦布尔"
+      ]
+    },
+    "bestSeason": "11-2月（仅作气候参考）",
+    "avgDailyBudgetRmb": 780
+  },
+  {
+    "worker": "africa-west",
+    "slug": "mr-nouakchott-chinguetti-bancdarguin",
+    "countryIso2": "MR",
+    "countryNameZh": "毛里塔尼亚",
+    "countryNameEn": "Mauritania",
+    "continent": "Africa",
+    "collection": "budget_paradise",
+    "regionLabel": "毛里塔尼亚沙漠古书城欣盖提·撒哈拉之眼与大西洋候鸟滩",
+    "routeFocus": "核心7日（努瓦克肖特数百彩船归港鱼市-世界遗产阿尔金浅滩国家公园百万候鸟与伊姆拉根古法帆船渔村-努瓦迪布白角半岛）+ 延长8日（阿塔尔阿德拉尔红沙高原与世界遗产欣盖提千年沙漠手稿古书城-瓦丹遗城与太空可见奇观“撒哈拉之眼”理查特结构-铁矿列车合规观察指南）",
+    "capitalZh": "努瓦克肖特",
+    "capitalEn": "Nouakchott",
+    "lat": 18.0735,
+    "lng": -15.9582,
+    "visaForChinaPassport": {
+      "type": "电子签",
+      "summary": "2025年起毛里塔尼亚全面推行强制电子签（e-Visa，出发前须在线获批并打印批复，取消原先大部分口岸直接免预约落地签），常规约55欧元。"
+    },
+    "wuhanAccess": {
+      "intro": "无直飞，主流经卡萨布兰卡、伊斯坦布尔、突尼斯或巴黎转飞努瓦克肖特。",
+      "details": "无申根签者推荐经伊斯坦布尔或迪拜/多哈—卡萨布兰卡转摩航飞努瓦克肖特（NKC），也可从摩洛哥南线陆路入境。",
+      "flightHours": "约19-28小时",
+      "roundTripRmbRange": [
+        6600,
+        12800
+      ],
+      "transferHubs": [
+        "卡萨布兰卡",
+        "伊斯坦布尔",
+        "突尼斯"
+      ]
+    },
+    "bestSeason": "11-3月（旱凉季）",
+    "avgDailyBudgetRmb": 580
+  },
+  {
+    "worker": "africa-west",
+    "slug": "cv-sal-santiago-santoantao-fogo",
+    "countryIso2": "CV",
+    "countryNameZh": "佛得角",
+    "countryNameEn": "Cabo Verde",
+    "continent": "Africa",
+    "collection": "global_flagship",
+    "regionLabel": "佛得角免签大西洋音乐群岛·圣安唐绿崖徒步与福古活火山",
+    "routeFocus": "核心7日（萨尔岛圣玛丽亚金沙滩/蓝眼洞与火山盐池漂浮-圣地亚哥岛普拉亚与世界遗产旧城大里贝拉-圣维森特敏德卢莫尔纳爵士之夜）+ 延长8日（渡轮登“大西洋徒步天堂”圣安唐岛保罗绿谷与绝壁海道-短飞福古岛住活火山口村落登峰品火山红酒）",
+    "capitalZh": "普拉亚",
+    "capitalEn": "Praia",
+    "lat": 14.9331,
+    "lng": -23.5133,
+    "visaForChinaPassport": {
+      "type": "免签",
+      "summary": "佛得角对中国普通护照实行免签停留最长30天；出发前至少5天须在线完成EASE行前电子预登记并缴纳机场安全税（约3400埃斯库多/约31欧元）。"
+    },
+    "wuhanAccess": {
+      "intro": "无直飞，主流经里斯本、卡萨布兰卡或欧洲城市转飞萨尔岛/普拉亚。",
+      "details": "无申根签者推荐经伊斯坦布尔/多哈—卡萨布兰卡转摩航飞萨尔岛（SID）或普拉亚（RAI）；亦可经里斯本衔接TAP航线，总耗时约20-28小时。",
+      "flightHours": "约20-28小时",
+      "roundTripRmbRange": [
+        7200,
+        13800
+      ],
+      "transferHubs": [
+        "卡萨布兰卡",
+        "里斯本",
+        "阿姆斯特丹"
+      ]
+    },
+    "bestSeason": "11-6月（干凉晴朗期）",
+    "avgDailyBudgetRmb": 780
+  },
+  {
+    "worker": "africa-central-south",
+    "slug": "za-capetown-gardenroute-kruger",
+    "countryIso2": "ZA",
+    "countryNameZh": "南非",
+    "countryNameEn": "South Africa",
+    "continent": "Africa",
+    "collection": "global_flagship",
+    "regionLabel": "南非开普敦好望角·花园大道与克鲁格五大兽全景",
+    "routeFocus": "核心7日（开普敦桌山缆车/波卡普彩屋/企鹅滩/好望角双洋悬崖-斯泰伦博斯与弗朗斯胡克酒庄电车-赫尔马努斯海岸观鲸）+ 延长8日（花园大道克尼斯纳泻湖生蚝/齐齐卡马海崖吊桥-飞赴约堡转布莱德河大峡谷全景线-克鲁格国家公园三日追寻非洲五霸）",
+    "capitalZh": "比勒陀利亚",
+    "capitalEn": "Pretoria",
+    "lat": -25.7479,
+    "lng": 28.2293,
+    "visaForChinaPassport": {
+      "type": "电子签",
+      "summary": "南非已逐步试点推行电子签（e-Visa）与“可信旅行社计划（TTOS）”简化通道；常规个人亦可经签证中心递签，出行前请核查最新e-Visa开放范围与审批进度。"
+    },
+    "wuhanAccess": {
+      "intro": "无直飞，主流经深圳/香港/广州或迪拜、多哈、新加坡转飞约翰内斯堡/开普敦。",
+      "details": "武汉飞深圳转国航直飞约堡，或经香港转国泰/直飞迪拜、多哈、新加坡衔接约堡（JNB）或开普敦（CPT），总耗时约15-21小时。",
+      "flightHours": "约15-21小时",
+      "roundTripRmbRange": [
+        5200,
+        9600
+      ],
+      "transferHubs": [
+        "迪拜国际",
+        "多哈哈马德",
+        "新加坡樟宜"
+      ]
+    },
+    "bestSeason": "10-3月（开普敦）/ 5-9月（克鲁格观兽）",
+    "avgDailyBudgetRmb": 680
+  },
+  {
+    "worker": "africa-central-south",
+    "slug": "na-sossusvlei-swakopmund-etosha",
+    "countryIso2": "NA",
+    "countryNameZh": "纳米比亚",
+    "countryNameEn": "Namibia",
+    "continent": "Africa",
+    "collection": "global_flagship",
+    "regionLabel": "纳米比亚死亡谷红沙丘·倒沙入海与埃托沙盐沼兽群",
+    "routeFocus": "核心7日（温得和克德式风情启程-苏丝斯黎红沙漠45号沙丘日出与死亡谷千年枯树奇观-斯瓦科普蒙德鲸湾巡航海豹火烈鸟与三明治湾倒沙入海）+ 延长8日（十字角十万海豹群与斯皮茨科普花岗岩拱门银河-达马拉兰岩画与辛巴红泥部落-埃托沙国家公园水塘夜观黑犀牛狮群）",
+    "capitalZh": "温得和克",
+    "capitalEn": "Windhoek",
+    "lat": -22.5597,
+    "lng": 17.0832,
+    "visaForChinaPassport": {
+      "type": "贴纸签",
+      "summary": "须提前向纳米比亚使领馆申请旅游签证（近年虽有落地签/电子签试行政策变动，对华普通护照仍建议行前办妥贴纸签并核实最新使馆公告）。"
+    },
+    "wuhanAccess": {
+      "intro": "无直飞，主流经约堡、亚的斯亚贝巴或法兰克福/迪拜中转飞抵温得和克。",
+      "details": "武汉经多哈/迪拜/新加坡飞约堡转飞温得和克，或搭埃航经亚的斯亚贝巴直达温得和克（WDH），总耗时约18-24小时。",
+      "flightHours": "约18-24小时",
+      "roundTripRmbRange": [
+        6200,
+        11500
+      ],
+      "transferHubs": [
+        "亚的斯亚贝巴",
+        "约翰内斯堡",
+        "多哈哈马德"
+      ]
+    },
+    "bestSeason": "5-10月（南半球旱季）",
+    "avgDailyBudgetRmb": 980
+  },
+  {
+    "worker": "africa-central-south",
+    "slug": "bw-okavango-chobe-makgadikgadi",
+    "countryIso2": "BW",
+    "countryNameZh": "博茨瓦纳",
+    "countryNameEn": "Botswana",
+    "continent": "Africa",
+    "collection": "global_flagship",
+    "regionLabel": "博茨瓦纳奥卡万戈内陆三角洲·乔贝象群天堂与盐沼星空",
+    "routeFocus": "核心7日（马翁乘传统独木舟Mokoro深入世界遗产奥卡万戈内陆三角洲湿地徒步观兽-莫雷米保护区四驱露营-观光小飞机航拍沙漠绿洲水网）+ 延长8日（马卡迪卡迪广袤盐沼追寻猫鼬家族与千年猴面包树露营-卡萨内乔贝国家公园水岸数千头大象日落游船）",
+    "capitalZh": "哈博罗内",
+    "capitalEn": "Gaborone",
+    "lat": -24.6282,
+    "lng": 25.9231,
+    "visaForChinaPassport": {
+      "type": "电子签",
+      "summary": "须提前在博茨瓦纳官方e-Visa系统在线申办旅游签（审核周期约1-2周，需附行程、住宿预订单与返程机票）。"
+    },
+    "wuhanAccess": {
+      "intro": "无直飞，主流经约堡、亚的斯亚贝巴或维多利亚瀑布城飞抵马翁/卡萨内。",
+      "details": "武汉经迪拜/多哈/新加坡至约堡转飞奥卡万戈门户马翁（MUB），或经埃航飞津巴布韦维多利亚瀑布城后陆路约1.5小时过境至乔贝卡萨内。",
+      "flightHours": "约18-24小时",
+      "roundTripRmbRange": [
+        6200,
+        11800
+      ],
+      "transferHubs": [
+        "约翰内斯堡",
+        "亚的斯亚贝巴",
+        "维多利亚瀑布"
+      ]
+    },
+    "bestSeason": "5-10月（南半球旱季/洪水倒灌巅峰）",
+    "avgDailyBudgetRmb": 2600
+  },
+  {
+    "worker": "africa-central-south",
+    "slug": "zw-victoriafalls-hwange-greatzimbabwe",
+    "countryIso2": "ZW",
+    "countryNameZh": "津巴布韦",
+    "countryNameEn": "Zimbabwe",
+    "continent": "Africa",
+    "collection": "global_flagship",
+    "regionLabel": "津巴布韦维多利亚大瀑布·万基象群与大津巴布韦石头城",
+    "routeFocus": "核心7日（维多利亚瀑布津巴布韦侧16观景台全览与赞比西河日落巡航-万基国家公园水塘追踪大象与野犬-马托博山平衡巨岩步行寻白犀牛）+ 延长8日（马斯温戈世界遗产大津巴布韦千年干砌石城-东部高地尼扬加山脉与马纳波尔斯赞比西河谷步行猎游）",
+    "capitalZh": "哈拉雷",
+    "capitalEn": "Harare",
+    "lat": -17.8252,
+    "lng": 31.0335,
+    "visaForChinaPassport": {
+      "type": "落地签",
+      "summary": "支持哈拉雷及维多利亚瀑布机场办理落地签（约30美元单次/45美元两次），若同游赞比亚推荐办理KAZA两国通用落地签（50美元）。"
+    },
+    "wuhanAccess": {
+      "intro": "无直飞，主流经约堡、亚的斯亚贝巴或迪拜转飞维多利亚瀑布城/哈拉雷。",
+      "details": "埃塞航空可经亚的斯亚贝巴直达哈拉雷及维多利亚瀑布机场（VFA），也可经多哈/迪拜至约堡短飞约1.5小时衔接瀑布城。",
+      "flightHours": "约17-23小时",
+      "roundTripRmbRange": [
+        6000,
+        11400
+      ],
+      "transferHubs": [
+        "亚的斯亚贝巴",
+        "约翰内斯堡",
+        "迪拜国际"
+      ]
+    },
+    "bestSeason": "5-10月（南半球干季）",
+    "avgDailyBudgetRmb": 920
+  },
+  {
+    "worker": "africa-central-south",
+    "slug": "zm-livingstone-southluangwa-kafue",
+    "countryIso2": "ZM",
+    "countryNameZh": "赞比亚",
+    "countryNameEn": "Zambia",
+    "continent": "Africa",
+    "collection": "global_flagship",
+    "regionLabel": "赞比亚免签雷鸣之雾魔鬼池·南卢安瓜步行猎游与卡富埃",
+    "routeFocus": "核心7日（利文斯通维多利亚瀑布赞比亚侧/旱季利文斯通岛魔鬼池体验与赞比西河泛舟-卢萨卡中转下赞比西河谷独木舟观象）+ 延长8日（全球步行猎游发源地南卢安瓜国家公园昼夜追踪花豹与长颈鹿-卡富埃大草原与巴桑加湿地日出）",
+    "capitalZh": "卢萨卡",
+    "capitalEn": "Lusaka",
+    "lat": -15.3875,
+    "lng": 28.3228,
+    "visaForChinaPassport": {
+      "type": "免签",
+      "summary": "赞比亚对中国普通护照实行单方面免签，旅游停留最长90天/年；备妥返程机票及住宿确认即可经利文斯通或卢萨卡入境。"
+    },
+    "wuhanAccess": {
+      "intro": "无直飞，主流经约堡、亚的斯亚贝巴、迪拜或内罗毕转飞卢萨卡/利文斯通。",
+      "details": "武汉经广州/成都转埃塞航空直达卢萨卡（LUN）或利文斯通（LVI）；亦可从津巴布韦维多利亚瀑布镇步行跨桥免签进入赞比亚利文斯通。",
+      "flightHours": "约17-23小时",
+      "roundTripRmbRange": [
+        5800,
+        11200
+      ],
+      "transferHubs": [
+        "亚的斯亚贝巴",
+        "约翰内斯堡",
+        "迪拜国际"
+      ]
+    },
+    "bestSeason": "6-11月（南半球旱季）",
+    "avgDailyBudgetRmb": 880
+  },
+  {
+    "worker": "africa-central-south",
+    "slug": "mw-lakemalawi-liwonge-mulanje",
+    "countryIso2": "MW",
+    "countryNameZh": "马拉维",
+    "countryNameEn": "Malawi",
+    "continent": "Africa",
+    "collection": "budget_paradise",
+    "regionLabel": "马拉维温暖非洲之心·马拉维淡水潜海与姆兰杰云山",
+    "routeFocus": "核心7日（利隆圭-萨利马与世界遗产马拉维湖国家公园麦克拉角浮潜看千种色彩斑斓慈鲷鱼-姆姆博岛独木舟露营）+ 延长8日（利翁代国家公园希雷河游船观大象河马黑犀牛-宗巴高原云雾观景台-姆兰杰花岗岩茶山徒步与利科马岛百年大教堂）",
+    "capitalZh": "利隆圭",
+    "capitalEn": "Lilongwe",
+    "lat": -13.9626,
+    "lng": 33.7741,
+    "visaForChinaPassport": {
+      "type": "电子签",
+      "summary": "须在马拉维官方e-Visa平台在线申办电子旅游签（单次约50美元，常规5个工作日出签，行前打印批复件）。"
+    },
+    "wuhanAccess": {
+      "intro": "无直飞，主流经亚的斯亚贝巴、内罗毕或约堡转飞利隆圭/布兰太尔。",
+      "details": "武汉飞北上广转埃塞航空经亚的斯亚贝巴直达利隆圭（LLW），总耗时约17-24小时。",
+      "flightHours": "约17-24小时",
+      "roundTripRmbRange": [
+        6000,
+        11400
+      ],
+      "transferHubs": [
+        "亚的斯亚贝巴",
+        "内罗毕",
+        "约翰内斯堡"
+      ]
+    },
+    "bestSeason": "5-10月（南半球旱季）",
+    "avgDailyBudgetRmb": 520
+  },
+  {
+    "worker": "africa-central-south",
+    "slug": "mz-maputo-tofo-bazaruto-ilhadomoz",
+    "countryIso2": "MZ",
+    "countryNameZh": "莫桑比克",
+    "countryNameEn": "Mozambique",
+    "continent": "Africa",
+    "collection": "global_flagship",
+    "regionLabel": "莫桑比克托福鲸鲨海·巴扎鲁托沙丘群岛与莫桑比克世遗岛",
+    "routeFocus": "核心7日（马普托埃菲尔铁屋与百年车站-伊尼扬巴内与托福海滩全年出海寻鲸鲨及魔鬼鱼-维兰库洛传统三角帆船闯入巴扎鲁托群岛沙丘玻璃海）+ 延长8日（戈龙戈萨国家公园生态复苏-北飞楠普拉登世界遗产莫桑比克岛探南半球最老葡式石堡与斯瓦希里海巷）",
+    "capitalZh": "马普托",
+    "capitalEn": "Maputo",
+    "lat": -25.9692,
+    "lng": 32.5732,
+    "visaForChinaPassport": {
+      "type": "电子签",
+      "summary": "须在莫桑比克官方e-Visa平台在线预注册并获取旅行授权（支持单次旅游30天，批复后携打印件在口岸缴费贴签，政策变动请行前核实）。"
+    },
+    "wuhanAccess": {
+      "intro": "无直飞，主流经约堡、亚的斯亚贝巴或迪拜/多哈转飞马普托/维兰库洛斯。",
+      "details": "最顺畅走法为武汉经多哈/迪拜/新加坡飞约堡，再转机约1.5小时至马普托（MPM）或海岛门户维兰库洛斯（VNX）；亦可经埃航飞马普托。",
+      "flightHours": "约18-24小时",
+      "roundTripRmbRange": [
+        6000,
+        11500
+      ],
+      "transferHubs": [
+        "约翰内斯堡",
+        "多哈哈马德",
+        "亚的斯亚贝巴"
+      ]
+    },
+    "bestSeason": "5-11月（南半球干凉季）",
+    "avgDailyBudgetRmb": 780
+  },
+  {
+    "worker": "africa-central-south",
+    "slug": "ao-luanda-kalandula-miradouro-tundavala",
+    "countryIso2": "AO",
+    "countryNameZh": "安哥拉",
+    "countryNameEn": "Angola",
+    "continent": "Africa",
+    "collection": "global_flagship",
+    "regionLabel": "安哥拉免签卡兰杜拉飞瀑·月球峡谷与坦达瓦拉大裂谷",
+    "routeFocus": "核心7日（罗安达圣米格尔古堡/穆苏卢沙洲与城南米拉杜罗月球海岸峡谷-马兰热彭戈安东戈黑石山与非洲最大瀑布之一卡兰杜拉飞瀑）+ 延长8日（飞抵本格拉/卢班戈基督像-塞拉达莱巴盘山发卡天路-坦达瓦拉千米裂谷绝壁与纳米贝大西洋红沙漠）",
+    "capitalZh": "罗安达",
+    "capitalEn": "Luanda",
+    "lat": -8.839,
+    "lng": 13.2894,
+    "visaForChinaPassport": {
+      "type": "免签",
+      "summary": "安哥拉对中国普通护照实行单方面免签政策，单次旅游停留最长30天（每年累计不超90天）；入境须查验黄热病疫苗证书。"
+    },
+    "wuhanAccess": {
+      "intro": "无直飞，主流经迪拜、亚的斯亚贝巴、多哈或里斯本转飞罗安达。",
+      "details": "武汉经广州/成都转埃航经亚的斯亚贝巴或经迪拜直飞罗安达二月四日国际机场（LAD），总耗时约17-24小时。",
+      "flightHours": "约17-24小时",
+      "roundTripRmbRange": [
+        6200,
+        11800
+      ],
+      "transferHubs": [
+        "亚的斯亚贝巴",
+        "迪拜国际",
+        "多哈哈马德"
+      ]
+    },
+    "bestSeason": "5-9月（南半球干凉季）",
+    "avgDailyBudgetRmb": 920
+  },
+  {
+    "worker": "africa-central-south",
+    "slug": "ls-maseru-sani-maletsunyane",
+    "countryIso2": "LS",
+    "countryNameZh": "莱索托",
+    "countryNameEn": "Lesotho",
+    "continent": "Africa",
+    "collection": "budget_paradise",
+    "regionLabel": "莱索托天空王国·马莱楚尼亚内飞瀑与萨尼山口骑马",
+    "routeFocus": "核心7日（马塞卢入境-塔巴博修巴索托圣山与莫里亚文化古镇-塞蒙孔骑巴索托矮马深入高原峡谷观192米马莱楚尼亚内单级飞瀑）+ 延长8日（卡采高山巨坝与博科恩自然保护区-马莱莱亚峡谷草帽村徒步-塞赫拉巴泰贝世界遗产高原岩石公园与非洲最高酒吧萨尼山口）",
+    "capitalZh": "马塞卢",
+    "capitalEn": "Maseru",
+    "lat": -29.3167,
+    "lng": 27.4833,
+    "visaForChinaPassport": {
+      "type": "电子签",
+      "summary": "须提前在莱索托官方e-Visa平台在线申办电子旅游签（常规约150美元，出签较慢需预留2-3周）；另因全境被南非环抱，务必确保持有有效南非多次入境签！"
+    },
+    "wuhanAccess": {
+      "intro": "无直飞，主流经南非约堡或德班转飞马塞卢，或从南非陆路过境萨尼山口。",
+      "details": "通常在南非自驾/参团路线中顺游，从约翰内斯堡自驾约4.5小时抵马塞卢，或从德班乘四驱越野车经萨尼山口攀登进入。",
+      "flightHours": "约18-24小时（含南非转进）",
+      "roundTripRmbRange": [
+        5600,
+        10600
+      ],
+      "transferHubs": [
+        "约翰内斯堡",
+        "德班（陆路）"
+      ]
+    },
+    "bestSeason": "10-4月（南半球温暖季）",
+    "avgDailyBudgetRmb": 560
+  },
+  {
+    "worker": "africa-central-south",
+    "slug": "sz-mbabane-mlilwane-hlane-sibebe",
+    "countryIso2": "SZ",
+    "countryNameZh": "斯威士兰",
+    "countryNameEn": "Eswatini",
+    "continent": "Africa",
+    "collection": "budget_paradise",
+    "regionLabel": "斯威士兰袖珍王国·徒步犀牛草原与西贝贝全球第二大独石",
+    "routeFocus": "核心7日（姆巴巴纳蜡烛工艺与埃祖尔韦尼山谷-米利瓦内保护区无大型猛兽骑行徒步亲近斑马角马-攀全球第二大花岗岩独石西贝贝巨岩）+ 延长8日（马洛洛贾高山雾林索道瀑布-赫拉内皇家国家公园近距守望白犀牛狮群-姆卡亚保护区与马坦加文化村传统歌舞）",
+    "capitalZh": "姆巴巴纳",
+    "capitalEn": "Mbabane",
+    "lat": -26.3054,
+    "lng": 31.1367,
+    "visaForChinaPassport": {
+      "type": "贴纸签",
+      "summary": "目前斯威士兰与中国无外交关系且无免签待遇，须经驻第三国使领馆（如南非比勒陀利亚）事前申办贴纸签证，且需注意南非多次签衔接。"
+    },
+    "wuhanAccess": {
+      "intro": "通常经南非约翰内斯堡自驾约4小时陆路过境，或转飞曼齐尼。",
+      "details": "多嵌入“约堡—克鲁格—斯威士兰—德班”自驾环线之中，从约堡机场出发经奥斯胡克口岸最为便利。",
+      "flightHours": "约18-24小时（含南非中转）",
+      "roundTripRmbRange": [
+        5600,
+        10800
+      ],
+      "transferHubs": [
+        "约翰内斯堡",
+        "迪拜国际"
+      ]
+    },
+    "bestSeason": "5-9月（南半球旱季）",
+    "avgDailyBudgetRmb": 580
+  },
+  {
+    "worker": "africa-central-south",
+    "slug": "cm-yaounde-kribi-mountcameroon-waza",
+    "countryIso2": "CM",
+    "countryNameZh": "喀麦隆",
+    "countryNameEn": "Cameroon",
+    "continent": "Africa",
+    "collection": "budget_paradise",
+    "regionLabel": "喀麦隆微缩非洲·克里比入海瀑布与西非最高火山",
+    "routeFocus": "核心7日（杜阿拉与雅温得梅福灵长类森林救护地-克里比白沙滩与罕见的洛贝瀑布直接坠入大西洋奇观-洛贝河独木舟探俾格米森林村）+ 延长8日（林贝黑沙滩野生动物园-布埃亚攀登海拔4040米喀麦隆活火山-西部巴富萨姆与丰班苏丹王宫及草地酋长国文化）",
+    "capitalZh": "雅温得",
+    "capitalEn": "Yaoundé",
+    "lat": 3.848,
+    "lng": 11.5021,
+    "visaForChinaPassport": {
+      "type": "电子签",
+      "summary": "须提前在喀麦隆官方e-Visa平台在线申办电子旅游签（缴费后预批准再赴领馆/口岸贴签），入境强制查验黄热病疫苗接种证书。"
+    },
+    "wuhanAccess": {
+      "intro": "无直飞，主流经亚的斯亚贝巴、巴黎、伊斯坦布尔或布鲁塞尔转飞杜阿拉/雅温得。",
+      "details": "武汉飞北上广后经亚的斯亚贝巴转埃塞航空直达杜阿拉或雅温得最为免签省心，总耗时约18-25小时。",
+      "flightHours": "约18-25小时",
+      "roundTripRmbRange": [
+        6400,
+        12000
+      ],
+      "transferHubs": [
+        "亚的斯亚贝巴",
+        "伊斯坦布尔",
+        "巴黎戴高乐"
+      ]
+    },
+    "bestSeason": "11-2月（旱季）",
+    "avgDailyBudgetRmb": 640
+  },
+  {
+    "worker": "africa-central-south",
+    "slug": "ga-libreville-loango-lope-pongara",
+    "countryIso2": "GA",
+    "countryNameZh": "加蓬",
+    "countryNameEn": "Gabon",
+    "continent": "Africa",
+    "collection": "global_flagship",
+    "regionLabel": "加蓬最后伊甸园·洛安戈冲浪河马与洛佩原始雨林",
+    "routeFocus": "核心7日（利伯维尔海岸与乘舟抵蓬加拉国家公园红树林白沙滩-跨加蓬铁路深入世界双遗洛佩国家公园追寻千只山魈群与林象）+ 延长8日（飞抵让蒂尔港乘船入“非洲最后伊甸园”洛安戈国家公园-在白沙滩与泻湖邂逅海边冲浪河马、森林象与低地大猩猩）",
+    "capitalZh": "利伯维尔",
+    "capitalEn": "Libreville",
+    "lat": 0.4162,
+    "lng": 9.4673,
+    "visaForChinaPassport": {
+      "type": "电子签",
+      "summary": "须提前在加蓬官方e-Visa系统申办电子签（约70欧元，仅限乘机抵达利伯维尔机场使用），入境强制查验黄热病疫苗证书。"
+    },
+    "wuhanAccess": {
+      "intro": "无直飞，主流经亚的斯亚贝巴、巴黎或伊斯坦布尔转飞利伯维尔。",
+      "details": "武汉飞北上广转埃塞航空经亚的斯亚贝巴直达利伯维尔机场（LBV）最免签省心，前往卢安果公园须再接支线航班或船运。",
+      "flightHours": "约18-25小时",
+      "roundTripRmbRange": [
+        6600,
+        12800
+      ],
+      "transferHubs": [
+        "亚的斯亚贝巴",
+        "伊斯坦布尔",
+        "巴黎戴高乐"
+      ]
+    },
+    "bestSeason": "6-9月（干季）",
+    "avgDailyBudgetRmb": 1480
+  },
+  {
+    "worker": "africa-central-south",
+    "slug": "cg-brazzaville-odzala-diosso",
+    "countryIso2": "CG",
+    "countryNameZh": "刚果共和国",
+    "countryNameEn": "Republic of the Congo",
+    "continent": "Africa",
+    "collection": "global_flagship",
+    "regionLabel": "刚果共和国布拉柴维尔·奥扎拉低地大猩猩与红岩峡谷",
+    "routeFocus": "核心7日（布拉柴维尔圣安妮绿瓦大教堂/刚果河奔腾急流与时尚萨佩尔文化-勒菲尼自然保护区蓝湖岸近观西部低地大猩猩放归保护区）+ 延长8日（飞赴黑角大西洋岸与迪奥索赤红海崖大峡谷及康库阿蒂黑猩猩-或深入北境奥扎拉-科库阿原始雨林盐渍滩看森林象）",
+    "capitalZh": "布拉柴维尔",
+    "capitalEn": "Brazzaville",
+    "lat": -4.2634,
+    "lng": 15.2429,
+    "visaForChinaPassport": {
+      "type": "贴纸签",
+      "summary": "须提前向刚果（布）驻华使馆申办贴纸签证（需官方酒店邀请函/担保函与黄热病疫苗证），审理需预留2-3周。"
+    },
+    "wuhanAccess": {
+      "intro": "无直飞，主流经亚的斯亚贝巴、巴黎或迪拜转飞布拉柴维尔/黑角。",
+      "details": "武汉飞北上广后经亚的斯亚贝巴转埃航直达布拉柴维尔（BZV）或黑角最为顺畅，总耗时约18-25小时。",
+      "flightHours": "约18-25小时",
+      "roundTripRmbRange": [
+        6600,
+        12600
+      ],
+      "transferHubs": [
+        "亚的斯亚贝巴",
+        "巴黎戴高乐",
+        "伊斯坦布尔"
+      ]
+    },
+    "bestSeason": "6-9月（南半球干季）",
+    "avgDailyBudgetRmb": 1150
+  },
+  {
+    "worker": "africa-central-south",
+    "slug": "cd-kinshasa-virunga-nyiragongo-reference",
+    "countryIso2": "CD",
+    "countryNameZh": "刚果民主共和国",
+    "countryNameEn": "Democratic Republic of the Congo",
+    "continent": "Africa",
+    "collection": "global_flagship",
+    "regionLabel": "刚果（金）刚果河奔流·维龙加熔岩湖与倭黑猩猩文化志（高安全风险预警）",
+    "routeFocus": "核心7日（严格前置东部边境极高安全预警与安保规则；金沙萨洛拉亚全球唯一倭黑猩猩保护区/刚果河利文斯通瀑布与基桑图百年植物园）+ 延长8日（马塔迪河谷与东部世界遗产生态档案：卡胡兹-比埃加低地大猩猩与维龙加尼拉贡戈熔岩湖，附卢旺达/乌干达安全替代线）",
+    "capitalZh": "金沙萨",
+    "capitalEn": "Kinshasa",
+    "lat": -4.4419,
+    "lng": 15.2663,
+    "visaForChinaPassport": {
+      "type": "电子签",
+      "summary": "须提前申办电子签或使馆贴纸签（需当地正规邀请担保函、黄热病疫苗证），部分口岸核验严苛须预留充足时间。"
+    },
+    "wuhanAccess": {
+      "intro": "无直飞，主流经亚的斯亚贝巴、伊斯坦布尔、布鲁塞尔或迪拜转飞金沙萨。",
+      "details": "武汉经广州/成都转埃航经亚的斯亚贝巴直达金沙萨恩吉利机场（FIH），总耗时约18-26小时；亦可从对岸布拉柴维尔乘渡轮跨河。",
+      "flightHours": "约18-26小时",
+      "roundTripRmbRange": [
+        6800,
+        13000
+      ],
+      "transferHubs": [
+        "亚的斯亚贝巴",
+        "伊斯坦布尔",
+        "迪拜国际"
+      ]
+    },
+    "bestSeason": "6-9月（南半球干季）",
+    "avgDailyBudgetRmb": 1250
+  },
+  {
+    "worker": "africa-central-south",
+    "slug": "cf-bangui-dzanga-sangha-reference",
+    "countryIso2": "CF",
+    "countryNameZh": "中非共和国",
+    "countryNameEn": "Central African Republic",
+    "continent": "Africa",
+    "collection": "global_flagship",
+    "regionLabel": "中非共和国尚加森林象聚落与乌班吉河文化志（高安全风险预警）",
+    "routeFocus": "核心7日（严格前置外交部极高安全风险预警；地理生态志梳理班吉乌班吉河风貌与博阿里瀑布-西南三边世界遗产赞加-桑加原始雨林保护区）+ 延长8日（著名的赞加盐渍旷野高台守望数十头森林象齐聚、追踪西部低地大猩猩与巴阿卡雨林原住民文化档案，附加蓬安全替代线）",
+    "capitalZh": "班吉",
+    "capitalEn": "Bangui",
+    "lat": 4.3947,
+    "lng": 18.5582,
+    "visaForChinaPassport": {
+      "type": "贴纸签",
+      "summary": "须提前向中非驻华使馆申请贴纸签证（审批严且常需邀请担保）；强制查验黄热病疫苗证书，出行前必须核实外交部高风险提醒。"
+    },
+    "wuhanAccess": {
+      "intro": "无直飞，常规经巴黎、卡萨布兰卡或亚的斯亚贝巴转飞班吉。",
+      "details": "班次极稀疏且国内段前往雨林保护区几乎完全依赖昂贵小型包机，耗时动辄24小时以上。",
+      "flightHours": "约22-32小时",
+      "roundTripRmbRange": [
+        8500,
+        16500
+      ],
+      "transferHubs": [
+        "巴黎戴高乐",
+        "卡萨布兰卡",
+        "杜阿拉"
+      ]
+    },
+    "bestSeason": "12-2月（旱季，仅作参考）",
+    "avgDailyBudgetRmb": 1600
+  },
+  {
+    "worker": "africa-central-south",
+    "slug": "td-ndjamena-zakouma-ennedi",
+    "countryIso2": "TD",
+    "countryNameZh": "乍得",
+    "countryNameEn": "Chad",
+    "continent": "Africa",
+    "collection": "global_flagship",
+    "regionLabel": "乍得恩内迪沙漠拱门石林·乌尼昂加蓝湖与扎库马象群（含安全提示）",
+    "routeFocus": "核心7日（前置安全局势与许可核查；恩贾梅纳国家博物馆与大象岩-南赴扎库马国家公园见证非洲最震撼的野生大象群与数万织布鸟遮天蔽日奇景）+ 延长8日（四驱探险北入撒哈拉秘境世界遗产恩内迪高原阿尔巴巨型拱门与盖尔塔鳄鱼泉-乌尼昂加18座撒哈拉碧绿湖群）",
+    "capitalZh": "恩贾梅纳",
+    "capitalEn": "N'Djamena",
+    "lat": 12.1348,
+    "lng": 15.0557,
+    "visaForChinaPassport": {
+      "type": "电子签",
+      "summary": "须提前办理纸质/电子签证（常须正式邀请函与使馆贴签核准，政策动态变化请查驻华使馆）；入境须查验黄热病小黄本及完成当地登记。"
+    },
+    "wuhanAccess": {
+      "intro": "无直飞，主流经亚的斯亚贝巴、伊斯坦布尔、巴黎或开罗转飞恩贾梅纳。",
+      "details": "武汉经广州/成都转埃塞航空经亚的斯亚贝巴飞恩贾梅纳（NDJ）最为省心免欧洲过境签，总耗时约18-26小时。",
+      "flightHours": "约18-26小时",
+      "roundTripRmbRange": [
+        6800,
+        13000
+      ],
+      "transferHubs": [
+        "亚的斯亚贝巴",
+        "伊斯坦布尔",
+        "开罗"
+      ]
+    },
+    "bestSeason": "11-2月（干凉季）",
+    "avgDailyBudgetRmb": 1450
+  },
+  {
+    "worker": "africa-central-south",
+    "slug": "gq-malabo-bioko-pico-basile-bata",
+    "countryIso2": "GQ",
+    "countryNameZh": "赤道几内亚",
+    "countryNameEn": "Equatorial Guinea",
+    "continent": "Africa",
+    "collection": "global_flagship",
+    "regionLabel": "赤道几内亚马拉博火山岛·比奥科云雾峰与大陆海滨",
+    "routeFocus": "核心7日（比奥科岛马拉博西班牙红瓦老城与主教堂-巴塞莱峰海拔3011米云雾山道远眺喀麦隆火山-莫卡高地火山湖与乌雷卡海龟瀑布海滩）+ 延长8日（卢巴火山口雨林寻稀世鬼狒-飞赴大陆滨海城巴塔海滨广场与蒙特阿伦国家公园低地雨林生态探索）",
+    "capitalZh": "马拉博",
+    "capitalEn": "Malabo",
+    "lat": 3.7504,
+    "lng": 8.7371,
+    "visaForChinaPassport": {
+      "type": "电子签",
+      "summary": "已推行e-Visa电子签证系统（在线提交酒店预订、往返机票及黄热病证明，审批周期约1-2周），行前务必复核口岸要求。"
+    },
+    "wuhanAccess": {
+      "intro": "无直飞，主流经亚的斯亚贝巴、马德里、卡萨布兰卡或伊斯坦布尔转飞马拉博。",
+      "details": "武汉经北上广转埃航经亚的斯亚贝巴直抵马拉博机场（SSG）最便捷，总耗时约18-26小时。",
+      "flightHours": "约18-26小时",
+      "roundTripRmbRange": [
+        7000,
+        13600
+      ],
+      "transferHubs": [
+        "亚的斯亚贝巴",
+        "伊斯坦布尔",
+        "卡萨布兰卡"
+      ]
+    },
+    "bestSeason": "12-2月（旱季）",
+    "avgDailyBudgetRmb": 1150
+  },
+  {
+    "worker": "africa-central-south",
+    "slug": "st-saotome-oca-principe-equator",
+    "countryIso2": "ST",
+    "countryNameZh": "圣多美和普林西比",
+    "countryNameEn": "São Tomé and Príncipe",
+    "continent": "Africa",
+    "collection": "global_flagship",
+    "regionLabel": "圣多美和普林西比可可岛国·赤道石碑与针峰雨林",
+    "routeFocus": "核心7日（圣多美城圣塞巴斯蒂安古堡与百年可可庄园Roça-奥博国家公园仰望地球奇观“大狗峰”663米玄武岩巨针-乘舟登罗拉斯岛跨南北半球赤道碑）+ 延长8日（短飞世界生物圈普林西比岛-圣安东尼奥袖珍彩屋港-香蕉海滩翡翠半月湾与可可雨林慢旅行）",
+    "capitalZh": "圣多美",
+    "capitalEn": "São Tomé",
+    "lat": 0.3365,
+    "lng": 6.7273,
+    "visaForChinaPassport": {
+      "type": "电子签",
+      "summary": "须在官方e-VisaST平台申请电子签授权（或持有效美国/申根签享受短时免签便利，行前核实最新政策）；须备黄热病疫苗证。"
+    },
+    "wuhanAccess": {
+      "intro": "无直飞，主流经里斯本、罗安达（安哥拉）或阿克拉转飞圣多美岛。",
+      "details": "无申根签者推荐先免签飞安哥拉罗安达，再转TAAG安哥拉航空直飞圣多美（约2小时）；或经里斯本/阿克拉衔接。",
+      "flightHours": "约20-28小时",
+      "roundTripRmbRange": [
+        7400,
+        14000
+      ],
+      "transferHubs": [
+        "安哥拉罗安达",
+        "里斯本",
+        "阿克拉"
+      ]
+    },
+    "bestSeason": "6-9月（干凉季）",
+    "avgDailyBudgetRmb": 980
+  }
+]
