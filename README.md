@@ -165,15 +165,7 @@ npm run test-engines   # 运行校验、KML 导出、天气风险与索引引擎
 
 ## Android App 安装与源码构建
 
-### 方式一：直接下载 APK 安装（推荐）
-
-前往 [GitHub Releases `v1.0.0`](https://github.com/JasonCoool-G/wuhan-global-atlas/releases/tag/v1.0.0) 下载 **`wuhan-global-atlas-debug.apk`**（约 25 MB，Android 8.0 / API 26+，`targetSdk 35`）：
-
-- 已离线内置全部 **206 个国家/地区** 与 **45 套 7~15 天小时级深度方案**（无网络也可完整浏览与算费）。
-- 内置 OSMDroid 交互地图免 Key 开箱即用，所有景点/酒店/餐厅可一键唤起 Google Maps 导航。
-- 在「设置」页填入 Gemini API Key（或 OpenAI / DeepSeek 兼容 Key）即可解锁按需生成、旅行副驾驶与拍照多模态识图。
-
-### 方式二：从源码自行构建
+### 方式一：从源码构建 Debug APK（推荐）
 
 仓库默认不提交重复的 Android 离线 JSON（约 20 MB），构建前请先执行资源同步：
 
@@ -183,7 +175,15 @@ cd apps/android
 gradle assembleDebug
 ```
 
-输出文件位于 `apps/android/app/build/outputs/apk/debug/app-debug.apk`（也可直接用 Android Studio 打开 `apps/android` 构建；命令行构建需准备 JDK 17+ 与 Android SDK `compileSdk 35`）。
+输出文件位于 `apps/android/app/build/outputs/apk/debug/app-debug.apk`（约 25 MB，Android 8.0 / API 26+，`targetSdk 35`；也可直接用 Android Studio 打开 `apps/android` 构建，命令行构建需准备 JDK 17+ 与 Android SDK `compileSdk 35`）：
+
+- 构建时自动打包全部 **206 个国家/地区** 与 **45 套 7~15 天小时级深度方案**（无网络也可完整浏览与算费）。
+- 内置 OSMDroid 交互地图免 Key 开箱即用，所有景点/酒店/餐厅可一键唤起 Google Maps 导航。
+- 在「设置」页填入 Gemini API Key（或 OpenAI / DeepSeek 兼容 Key）即可解锁按需生成、旅行副驾驶与拍照多模态识图。
+
+### 方式二：GitHub Release 页面
+
+发布说明见 [GitHub Releases `v1.0.0`](https://github.com/JasonCoool-G/wuhan-global-atlas/releases/tag/v1.0.0)。如仓库维护者已手动补传预构建包 `wuhan-global-atlas-debug.apk`（构建产物 `dist/wuhan-global-atlas-debug.apk`），可直接下载安装；否则请按上方方式一本地构建。
 
 ---
 
