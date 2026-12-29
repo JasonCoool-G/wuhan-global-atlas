@@ -1,6 +1,6 @@
 {
   "name": "wuhan-global-atlas",
-  "version": "1.0.0",
+  "version": "2.0.0",
   "private": true,
   "description": "武汉出发全球旅行图鉴与深度行程规划平台（Web + API + Android）",
   "type": "module",

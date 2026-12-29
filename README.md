@@ -1,12 +1,23 @@
 # 寰宇行迹 · Wuhan Global Travel Atlas
 
 > **以中国武汉（天河机场 WUH / 武汉站 / 汉口站）为统一出发点的全球旅行规划三位一体系统**  
-> 全球 **206 个国家/地区**交互式图谱 · **45 套精雕 7~15 天小时级深度方案** · **全栈 Web 应用** · **原生 Kotlin/Compose Gemini Android App** · **Antigravity Skill**
+> 全球 **206 个国家/地区**交互式图谱 · **205/206 国覆盖 · 228 套精雕 7~15 天小时级深度方案（含东南亚 11 国 26 条多线路）** · **全栈 Web 应用** · **原生 Kotlin/Compose Gemini Android App** · **Antigravity Skill**
 
-[![Release v1.0.0](https://img.shields.io/badge/Release-v1.0.0-0f766e.svg)](https://github.com/JasonCoool-G/wuhan-global-atlas/releases/tag/v1.0.0)
-[![Countries](https://img.shields.io/badge/Countries-206-1d4ed8.svg)](#数据规模一览)
-[![Curated Plans](https://img.shields.io/badge/Curated_Plans-45_(15+15+15)-c2410c.svg)](#完整-45-套深度方案目录)
+[![Release v2.0.0](https://img.shields.io/badge/Release-v2.0.0-0f766e.svg)](https://github.com/JasonCoool-G/wuhan-global-atlas/releases/tag/v2.0.0)
+[![Countries](https://img.shields.io/badge/Countries-205%2F206-1d4ed8.svg)](#数据规模一览)
+[![Curated Plans](https://img.shields.io/badge/Curated_Plans-228_(35+81+112)-c2410c.svg)](#首批-45-套核心旗舰方案目录v100-精选)
 [![Android APK](https://img.shields.io/badge/Android-Kotlin%20%2B%20Compose-3ddc84.svg)](#android-app-安装与源码构建)
+
+---
+
+## 版本管理（Releases）
+
+| 版本 | 状态 | 说明 | 入口 |
+| :--- | :--- | :--- | :--- |
+| **v2.0.0** | 当前最新（`main`） | 全球 **205 / 206** 国（除朝鲜 `KP`）深度覆盖、**228** 套 7~15 天小时级方案、东南亚 11 国 26 条多线路，附预构建离线 Debug APK（`wuhan-global-atlas-debug.apk`） | [`v2.0.0` Release](https://github.com/JasonCoool-G/wuhan-global-atlas/releases/tag/v2.0.0) |
+| **v1.0.0** | 历史首发 | 初始首发版，206 国图谱（36 国挂载深度方案）与首批 45 套核心精选方案 | [`v1.0.0` Release](https://github.com/JasonCoool-G/wuhan-global-atlas/releases/tag/v1.0.0) |
+
+> 原独立仓库 `wuhan-global-atlas-v2` 已合并至本仓库统一维护，可通过 GitHub Releases / Git Tags 随时切换查看历史版本。
 
 ---
 
@@ -15,19 +26,19 @@
 **寰宇行迹（Wuhan Global Travel Atlas）** 是一套面向中国武汉出发自由行与自驾玩家的开源全球旅行规划平台，将「国家/地区筛选 → 交通签证摸底 → 住宿比价 → 餐馆点菜 → 小时级导航 → 离线随身应用 → AI 持续扩充」打通为三位一体的完整工作流：
 
 1. **全栈 Web 应用（`apps/web` + `apps/server`）**：React 19 + MapLibre GL + Recharts + Express/TypeScript，提供全球交互式图谱、国家/地区抽屉、模块化行程工作室、实时天气风险引擎、Wikimedia 图片画廊、KML 2.2 导出与 AI 副驾驶/行程生成器。
-2. **原生 Android App（`apps/android`）**：Kotlin + Jetpack Compose + Material 3 + OSMDroid，离线内置全部 **206 个国家/地区** 与 **45 套深度方案 JSON**（无需联网或 API Key 即可完整浏览），并内置 **Gemini 三合一 AI 中心（含拍照多模态识图）**。
+2. **原生 Android App（`apps/android`）**：Kotlin + Jetpack Compose + Material 3 + OSMDroid，离线内置全部 **206 个国家/地区** 与 **228 套深度方案 JSON**（无需联网或 API Key 即可完整浏览），并内置 **Gemini 三合一 AI 中心（含拍照多模态识图）**。
 3. **Antigravity Skill（`skills/wuhan-global-travel-planner/`）**：遵循严格 Schema 校验的旅行规划技能与 `upsert_plan.mjs` 工具脚本，可让 AI 一键生成、校验、入库、建立索引、导出 KML 并同步至 Android 离线资源。
 
 ### 数据规模一览
 
 | 维度 | 数量 | 说明 |
 | :--- | ---: | :--- |
-| 覆盖国家/地区 | **206** | 亚洲 48 · 欧洲 45 · 非洲 55 · 北美 28 · 大洋洲 17 · 南美 12 · 南极洲 1（其中 **36** 国已挂载深度方案） |
-| 精雕深度方案 | **45** | 三大合集各 15 套（`asia_wuhan` 15 + `budget_paradise` 15 + `global_flagship` 15），其中 **11** 套含自驾双模式指南 |
-| 模块化行程总天数 | **675 天** | 每套方案严格 15 天（Day 1–7 `core` 核心环线 + Day 8–15 `extension` 延伸段） |
-| 小时级活动卡片 | **4,793 个** | 每天 ≥ 7 个时段，含精确坐标、费用备注、交通指南与 Google Maps 直达导航 |
-| 住宿片区 / 精选酒店 | **274 区 / 1,659 家** | 每晚片区优先精选 50–300 RMB 高评分住宿，配四平台 12 个月参考走势 |
-| 当地特色餐馆 | **1,837 家** | 均价 ≤ 100 RMB/人，内置 1~4 人分档点菜方案与评价来源 |
+| 覆盖国家/地区 | **206** | 亚洲 48 · 欧洲 45 · 非洲 55 · 北美 28 · 大洋洲 17 · 南美 12 · 南极洲 1（其中 **205** 国已挂载深度方案，仅排除朝鲜 `KP`） |
+| 精雕深度方案 | **228** | 三大合集全覆盖（`asia_wuhan` 35 + `budget_paradise` 81 + `global_flagship` 112），含东南亚 11 国 26 条线路及 **11** 套自驾双模式指南 |
+| 模块化行程总天数 | **3,420 天** | 每套方案严格 15 天（Day 1–7 `core` 核心环线 + Day 8–15 `extension` 延伸段） |
+| 小时级活动卡片 | **24,064 个** | 每天 ≥ 7 个时段，含精确坐标、费用备注、交通指南与 Google Maps 直达导航 |
+| 住宿片区 / 精选酒店 | **1,099 区 / 5,807 家** | 每晚片区优先精选 50–300 RMB 高评分住宿，配四平台 12 个月参考走势 |
+| 当地特色餐馆 | **6,590 家** | 均价 ≤ 100 RMB/人，内置 1~4 人分档点菜方案与评价来源 |
 
 ---
 
@@ -60,11 +71,13 @@ wuhan-global-atlas/
 ├── data/
 │   ├── world-countries.json   # 全球 206 个国家/地区图谱与方案关联索引
 │   ├── world-parts/           # 东西半球原始分区数据
-│   └── plans/                 # 45 套精雕 15 天方案 JSON 与 index.json
+│   └── plans/                 # 228 套精雕 15 天方案 JSON 与 index.json
 ├── packages/
 │   └── schema/         # TypeScript 类型、校验器、索引构建、KML 与天气风险引擎 + 单测
 ├── scripts/
-│   └── sync-android-assets.mjs  # 同步图谱与 45 套方案至 Android assets/data/
+│   ├── sync-android-assets.mjs  # 同步图谱与 228 套方案至 Android assets/data/
+│   ├── generators/              # 自动化方案生成工具链（含东南亚多线路扩充脚本）
+│   └── audit/                   # 全量方案独立审核脚本
 ├── skills/
 │   └── wuhan-global-travel-planner/  # Antigravity Skill 与 upsert_plan.mjs 脚本
 └── package.json        # npm workspaces 根配置
@@ -72,9 +85,11 @@ wuhan-global-atlas/
 
 ---
 
-## 完整 45 套深度方案目录
+## 首批 45 套核心旗舰方案目录（v1.0.0 精选）
 
 > 参考价为**单人武汉往返起步估算**（`estimated7DayTotalRmb` / `estimated15DayTotalRmb`，均基于方案内 50–300 RMB 住宿带与 ≤ 100 RMB/餐预算计算），随出发季节与实时机票波动。
+>
+> **v2.0.0 说明**：自 `v2.0.0` 起已扩展至 **228 套**方案（含东南亚 11 国 26 条多线路，覆盖 **205 / 206** 国），完整列表见 `data/plans/index.json` 及 [`v2.0.0` Release Notes](https://github.com/JasonCoool-G/wuhan-global-atlas/releases/tag/v2.0.0)。
 
 ### 合集一：亚洲与武汉高频精选（`asia_wuhan`，15 套）
 
@@ -156,7 +171,7 @@ npm run start --workspace=apps/server
 
 ```bash
 npm run dev            # 同时启动前后端热重载开发服务（Web: 5173, Server: 3456）
-npm run validate       # 校验 206 个国家与全部 45 套方案 Schema
+npm run validate       # 校验 206 个国家与全部 228 套方案 Schema
 npm run build-index    # 重新生成 data/plans/index.json 并回填 world-countries.json 的 planSlugs
 npm run test-engines   # 运行校验、KML 导出、天气风险与索引引擎测试
 ```
@@ -175,21 +190,21 @@ cd apps/android
 gradle assembleDebug
 ```
 
-输出文件位于 `apps/android/app/build/outputs/apk/debug/app-debug.apk`（约 25 MB，Android 8.0 / API 26+，`targetSdk 35`；也可直接用 Android Studio 打开 `apps/android` 构建，命令行构建需准备 JDK 17+ 与 Android SDK `compileSdk 35`）：
+输出文件位于 `apps/android/app/build/outputs/apk/debug/app-debug.apk`（约 40 MB，Android 8.0 / API 26+，`targetSdk 35`；也可直接用 Android Studio 打开 `apps/android` 构建，命令行构建需准备 JDK 17+ 与 Android SDK `compileSdk 35`）：
 
-- 构建时自动打包全部 **206 个国家/地区** 与 **45 套 7~15 天小时级深度方案**（无网络也可完整浏览与算费）。
+- 构建时自动打包全部 **206 个国家/地区** 与 **228 套 7~15 天小时级深度方案**（无网络也可完整浏览与算费）。
 - 内置 OSMDroid 交互地图免 Key 开箱即用，所有景点/酒店/餐厅可一键唤起 Google Maps 导航。
 - 在「设置」页填入 Gemini API Key（或 OpenAI / DeepSeek 兼容 Key）即可解锁按需生成、旅行副驾驶与拍照多模态识图。
 
 ### 方式二：GitHub Release 页面
 
-发布说明见 [GitHub Releases `v1.0.0`](https://github.com/JasonCoool-G/wuhan-global-atlas/releases/tag/v1.0.0)。如仓库维护者已手动补传预构建包 `wuhan-global-atlas-debug.apk`（构建产物 `dist/wuhan-global-atlas-debug.apk`），可直接下载安装；否则请按上方方式一本地构建。
+最新版本与预构建离线 Debug APK（`wuhan-global-atlas-debug.apk`，约 40 MB）请前往 [GitHub Releases `v2.0.0`](https://github.com/JasonCoool-G/wuhan-global-atlas/releases/tag/v2.0.0) 下载；历史首发版见 [`v1.0.0` Release](https://github.com/JasonCoool-G/wuhan-global-atlas/releases/tag/v1.0.0)。
 
 ---
 
 ## 可选 API Key 配置说明
 
-核心地图浏览、45 套深度方案、预算滑块、酒店比价走势、餐馆点菜方案、KML 导出与 Wikimedia 图库均**无需任何 API Key**即可使用。如需开启 AI 对话/生成/识图或实时增强检索，可在 Web / Android「设置」页填写（仅保存于本地浏览器 `localStorage` 或 Android 应用私有目录，不会上传至第三方服务器）：
+核心地图浏览、228 套深度方案、预算滑块、酒店比价走势、餐馆点菜方案、KML 导出与 Wikimedia 图库均**无需任何 API Key**即可使用。如需开启 AI 对话/生成/识图或实时增强检索，可在 Web / Android「设置」页填写（仅保存于本地浏览器 `localStorage` 或 Android 应用私有目录，不会上传至第三方服务器）：
 
 | 配置项 | Web 环境变量（可选） | 默认值 / 说明 |
 | :--- | :--- | :--- |
